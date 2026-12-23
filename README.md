@@ -86,3 +86,8 @@ and individual oral explanation remain to be performed.
 
 See the [benchmark and packet evidence index](docs/BENCHMARK_EVIDENCE.md) for
 raw results, charts, annotated captures, and the exact frames to inspect.
+
+## Assignment documents
+
+- [Project description](docs/MCT431%20Project%20Fall%2026.pdf)
+- [Bonus requirements](docs/MCT431%20Bonus%20Requirements.pdf)
