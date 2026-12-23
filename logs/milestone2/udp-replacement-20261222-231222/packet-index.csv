@@ -1,0 +1,15 @@
+frame_number,comment
+1,"Normal run 63726, sequence 10. One UDP datagram holds one 74-byte ATR with 64 payload bytes."
+2,ESP32 B echoes the complete application record. The ATR matches the request.
+1179,Controlled-fault run 38839. Sequence 99 precedes the scheduled omission.
+1181,Sequence 101 follows 99. The gateway deliberately skipped sequence 100.
+1379,First application send of sequence 200.
+1380,Second application send of sequence 200. The bytes match the first datagram.
+1381,First valid echo for sequence 200.
+1382,Duplicate echo for sequence 200. The gateway counts its payload only once toward goodput.
+1581,Sequence 300 has a flipped payload bit and the original ATR CRC. B discards it and the trace contains no echo.
+1583,"B echoes the next valid record, sequence 301."
+1778,Last request before the controlled socket closure. Gateway UDP source port 60598.
+1780,Sequence 400 starts from a new socket and gateway source port 57186.
+1781,First valid reply after the socket reopens. Gateway-monotonic recovery time 256.0 ms including the 250 ms hold.
+2852,"Normal run 21917, sequence 437. The gateway capture shows a correct outgoing request and no matching echo in the captured trial. It cannot locate the drop."

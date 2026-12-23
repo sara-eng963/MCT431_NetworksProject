@@ -1,0 +1,14 @@
+frame_number,comment
+343,Wireshark flags a TCP retransmission during an interrupted early attempt.
+508,ESP32 closes this connection with a TCP FIN during that interrupted attempt.
+2268,"Trial 23966, sequence 0. FC16 writes the ATR into holding registers starting at offset 0."
+2269,FC03 requests the application result from holding register offset 100.
+2319,FC16 acknowledges the register write. The application reply is read separately.
+2320,"FC03 returns status 1 and the ATR. The gateway matches the test ID, sequence, payload and CRC."
+6886,"Fault trial 23053, sequence 300. The write carries the changed payload and original CRC."
+6887,The gateway reads the application status with FC03.
+6889,The FC16 write is acknowledged even though the ATR has a bad CRC.
+6890,The result contains status 2 and a cleared ATR area. The server rejected the damaged record.
+7465,Final write before the planned 250 ms pause and TCP reconnect.
+7477,The gateway resumes at sequence 400 on a new Modbus TCP connection.
+7480,First checked register read on the reopened connection.

@@ -80,8 +80,10 @@ Enter the 2.4 GHz network name and password in the local window. Credentials are
 stored on B, not in source. Only B's IP/port are saved to ignored
 `.tools/inspection-network.json`. Current provisioning limits are SSID 1–31 UTF-8
 bytes and password 0–63 bytes. Close the serial evidence logger before provisioning
-or flashing B. For incorrectly saved credentials, erase B's NVS partition using
-the verified board/partition map and provision again; do not erase A.
+or flashing B. The updated firmware permits replacing saved credentials in a
+five-second USB setup window after reset. The GUI resets B and sends the new
+network; no NVS erase is needed. `scripts/start_project.ps1` opens the GUI every
+time before launching the gateway and live results terminal.
 
 ### One-laptop operation
 

@@ -1,0 +1,15 @@
+frame_number,comment
+1,"QoS 0 normal trial 28953, sequence 0. Broker sends the ATR to ESP32 B in a PUBLISH."
+2,ESP32 B sends the matching QoS 0 application reply. QoS 0 has no MQTT PUBACK.
+990,"QoS 1 normal trial 51787, sequence 0. Broker-to-board PUBLISH has MQTT packet identifier 3."
+991,ESP32 B sends PUBACK for MQTT packet identifier 3. This confirms MQTT delivery to B.
+993,"ESP32 B publishes the separate application reply for test 51787, sequence 0. The response payload matches frame 990."
+994,"The broker acknowledges B's reply PUBLISH, using reply packet identifier 15952."
+2592,"QoS 1 fault trial 60108, sequence 99. Sequence 100 is deliberately omitted."
+2598,"The next application sequence is 101, confirming the planned omission."
+2855,"One TCP packet contains three MQTT request PUBLISH messages. Two carry identical copies of sequence 200, sent deliberately."
+2858,ESP32 B publishes two matching echoes for sequence 200. Goodput counts its payload once.
+3098,"Fault trial 60108, sequence 300. PUBLISH identifier 378 contains a flipped payload bit and the original ATR CRC."
+3099,B replies with MQTT PUBACK for identifier 378 even though the application rejects the ATR. There is no application echo for sequence 300.
+3100,"The broker forwards the next intact request, sequence 301."
+3102,ESP32 B returns a correct application echo for sequence 301.

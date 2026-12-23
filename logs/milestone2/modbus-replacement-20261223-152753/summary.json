@@ -1,0 +1,69 @@
+{
+  "normal": {
+    "unique_sent": 9000,
+    "wire_sends": 9000,
+    "valid": 8360,
+    "late": 335,
+    "unanswered": 305,
+    "write_acks": 8695,
+    "result_reads": 8695,
+    "rejected_records": 0,
+    "stale_results": 0,
+    "duplicate_replies": 0,
+    "out_of_order": 0,
+    "invalid_replies": 0,
+    "success_pct": 92.88888888888889
+  },
+  "fault": {
+    "unique_sent": 8982,
+    "wire_sends": 9000,
+    "valid": 8459,
+    "late": 115,
+    "unanswered": 408,
+    "write_acks": 8610,
+    "result_reads": 8608,
+    "rejected_records": 17,
+    "stale_results": 0,
+    "duplicate_replies": 17,
+    "out_of_order": 0,
+    "invalid_replies": 0,
+    "success_pct": 94.17724337564017
+  },
+  "recovered": 17,
+  "median_recovery_ms": 277.7352,
+  "duplicate_fault_sequences": 17,
+  "interrupted_attempts": [
+    {
+      "test_id": 14525,
+      "workload": "016B-50pps-fault-r1",
+      "send_count": 500,
+      "replies": 385,
+      "reason": "timed out",
+      "path": "interrupted/016B-50pps-fault-r1-1798032647785192400"
+    },
+    {
+      "test_id": 31046,
+      "workload": "064B-50pps-fault-r1",
+      "send_count": 149,
+      "replies": 0,
+      "reason": "timed out",
+      "path": "interrupted/064B-50pps-fault-r1-1798032506555556200"
+    },
+    {
+      "test_id": 3073,
+      "workload": "064B-50pps-normal-r1",
+      "send_count": 226,
+      "replies": 68,
+      "reason": "Unexpected EOF from the Modbus server.",
+      "path": "interrupted/064B-50pps-normal-r1-1798032481790209300"
+    },
+    {
+      "test_id": 2298,
+      "workload": "064B-50pps-normal-r1",
+      "send_count": 214,
+      "replies": 14,
+      "reason": "Unexpected EOF from the Modbus server.",
+      "path": "interrupted/064B-50pps-normal-r1-1798032489088806700"
+    }
+  ]
+}

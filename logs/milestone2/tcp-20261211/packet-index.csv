@@ -1,0 +1,21 @@
+frame_number,comment
+264,Normal trial 57880. Gateway sends record 0 with 64 payload bytes. The two-byte length 0x004A covers the 74-byte ATR.
+265,ESP32 B echoes trial 57880 record 0. The full validated ATR matches frame 264.
+1766,"Controlled faults, trial 40010 at 10 messages/s. First request on this connection."
+1767,First application echo for trial 40010. Match the run ID and sequence in the payload.
+2064,"Trial 40010, sequence 99. The next scheduled sequence, 100, was deliberately omitted."
+2067,Sequence 101 follows 99. There is a 200 ms application gap with contiguous TCP byte positions.
+2337,First send of sequence 200 in trial 40010. Its relative TCP byte offset is 15125.
+2338,"Deliberate second send of the full sequence 200 record at a new TCP offset, 15201."
+2339,Wireshark flags a TCP retransmission that overlaps earlier byte positions. The two application copies of sequence 200 were already sent in frames 2337 and 2338.
+2372,Echo of sequence 200. The analysis counts each valid sequence once toward goodput.
+2660,"Trial 40010, sequence 300. The first payload byte changed from 0x2C to 0x2D after CRC calculation. The CRC fails and the board sends no echo for this sequence."
+2663,Valid echo for sequence 301 after the corrupted request. The connection stayed open.
+2953,Controlled disconnect. The gateway closes its TCP connection after sequence 399 and waits 250 ms before reconnecting.
+2957,Reconnection starts with a fresh TCP handshake on a new local port.
+2960,Sequence 400 is the first request on the new TCP connection. The trial ID is still 40010.
+2961,First valid echo after reconnection. Gateway monotonic timestamps give 0.290 s recovery including the deliberate hold.
+3261,"Last valid echo of trial 40010, sequence 499."
+3270,Trial 45380 starts. This normal run uses 16-byte payloads at 50 messages/s.
+4430,Wireshark flags a retransmission starting at application sequence 465. The gateway observed replies only through 464 before the collection window closed.
+5939,"Later TCP retransmission on the same stream, carrying sequence 464. The application metrics use replies delivered within the observation window."

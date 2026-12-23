@@ -10,6 +10,20 @@ classroom requirements.
 
 ## Start the operator interface
 
+For startup with Wi-Fi setup every time, connect B by USB and run:
+
+```powershell
+.\scripts\start_project.ps1
+```
+
+Enter the phone hotspot or router name/password and select B's USB port. Use
+2.4 GHz mode and connect both laptops to that network. After the popup reports
+Connected, close it. The launcher starts or reuses the gateway, opens a results
+terminal and opens the local panel. Use the gateway PC's new network IP on the
+separate operator laptop. Enter A's USB port and B's new IP, connect stations,
+apply settings and Start. The popup can replace saved credentials without erasing
+firmware, after uploading the updated inspection firmware once.
+
 PowerShell in this repository:
 
 ```powershell
@@ -24,6 +38,19 @@ For a fresh environment, install `requirements.txt`; firmware tooling is in
 `requirements-build.txt`. Build/flash with `scripts/build.ps1` (the full guide
 explains Windows path handling). For a separate operator PC, bind to `0.0.0.0`
 and open the gateway's LAN address from that PC.
+
+## Gateway terminal results
+
+In a second terminal, run the read-only live view:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/gateway_monitor.py
+```
+
+It shows the same WebSocket status as the browser: batch outcome, counts, faults
+and the latest ten parts with their job IDs and verdicts. It does not open either
+ESP32 connection or start another server. Ctrl+C closes only the monitor. Start
+the gateway server once; error 10048 on port 8000 means a server already owns it.
 
 ## Verify
 
@@ -54,3 +81,8 @@ The six-case hardware suite used one laptop. A later separate operator laptop
 connected over the LAN and controlled a completed 30-part batch (25 accepted,
 5 rejected). Both PCs and B use the same router. The classroom demonstration
 and individual oral explanation remain to be performed.
+
+## Benchmark results and Wireshark evidence
+
+See the [benchmark and packet evidence index](docs/BENCHMARK_EVIDENCE.md) for
+raw results, charts, annotated captures, and the exact frames to inspect.

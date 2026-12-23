@@ -1,0 +1,12 @@
+{"time_ns": 1794859157988734000, "monotonic_ns": 299276828245400, "event": "rx", "atr_hex": "00000000015000120103988164fb1b18ce39000000030000001834d5"}
+{"time_ns": 1794859157988985300, "monotonic_ns": 299276828496200, "event": "status", "boot_id": 2558616827, "batch_id": 454610489, "state": "FAULT", "produced": 3}
+{"time_ns": 1794859157989268900, "monotonic_ns": 299276828779700, "event": "tx", "wire_hex": "c0000000000000000506988164fb7024c0"}
+{"time_ns": 1794859158007642500, "monotonic_ns": 299276847153700, "event": "tx", "wire_hex": "c0000000000001001602988164fb000000191b18ce39050000000000000000284dc0"}
+{"time_ns": 1794859158009662000, "monotonic_ns": 299276849173100, "event": "command_requested", "cmd_id": 25, "operation": "stop", "batch_id": 454610489}
+{"time_ns": 1794859158018894500, "monotonic_ns": 299276858405500, "event": "rx", "atr_hex": "000000000151000c03988164fb000000190100037a88"}
+{"time_ns": 1794859158018954000, "monotonic_ns": 299276858464800, "event": "delivery", "cmd_id": 25, "result": "OK", "state": "FAULT"}
+{"time_ns": 1794859158021710000, "monotonic_ns": 299276861221000, "event": "rx", "atr_hex": "000000000152000c03988164fb00000019020003c0fd"}
+{"time_ns": 1794859158021768800, "monotonic_ns": 299276861279600, "event": "acceptance", "cmd_id": 25, "result": "OK", "state": "FAULT"}
+{"time_ns": 1794859158024526600, "monotonic_ns": 299276864038400, "event": "rx", "atr_hex": "000000000153000c03988164fb000000190300006952"}
+{"time_ns": 1794859158024636000, "monotonic_ns": 299276864146900, "event": "completion", "cmd_id": 25, "result": "OK", "state": "IDLE"}
+{"time_ns": 1794859158024835500, "monotonic_ns": 299276864346800, "event": "batch_aborted", "batch_id": 454610489}

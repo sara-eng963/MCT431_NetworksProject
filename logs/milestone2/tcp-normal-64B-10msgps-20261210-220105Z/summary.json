@@ -1,0 +1,33 @@
+{
+  "protocol": "TCP",
+  "condition": "normal",
+  "started_at_utc": "2026-12-10T22:01:05.579580+00:00",
+  "test_id": 13416,
+  "target": "172.20.10.2:9001",
+  "payload_bytes": 64,
+  "requested_messages": 500,
+  "sent": 500,
+  "requested_rate_messages_per_s": 10,
+  "achieved_rate_messages_per_s": 9.1903,
+  "reply_deadline_ms": 1000.0,
+  "valid_within_deadline": 500,
+  "delivery_success_pct": 100.0,
+  "goodput_payload_bytes_per_s": 588.8645337584729,
+  "rtt_mean_ms": 16.216352,
+  "rtt_median_ms": 11.04375,
+  "rtt_p95_ms": 46.7954,
+  "rtt_stddev_ms": 16.256924674534726,
+  "jitter_ms": 11.83561382765531,
+  "missing": 0,
+  "corrupt_or_invalid": 0,
+  "duplicate": 0,
+  "out_of_order": 0,
+  "late": 0,
+  "connection_error": null,
+  "definitions": {
+    "rtt_clock": "Gateway monotonic clock from just before send to receipt of application reply",
+    "jitter": "Mean absolute change in RTT between consecutive valid requests in sequence order",
+    "goodput_window": "First send through the last on-time reply or deadline for a missing or late request, whichever is latest",
+    "reply_observation_window": "Through one second after the final request was sent"
+  }
+}

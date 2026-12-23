@@ -1,0 +1,70 @@
+{
+  "0": {
+    "normal_valid": 8790,
+    "normal_unique_sent": 9000,
+    "normal_late": 173,
+    "normal_unanswered": 37,
+    "fault_valid": 7996,
+    "fault_unique_sent": 8982,
+    "fault_late": 229,
+    "fault_unanswered": 757,
+    "recovered_out_of_18": 16,
+    "median_recovery_ms": 410.8282,
+    "normal_duplicate_replies": 0,
+    "fault_duplicate_replies": 18,
+    "stale_replies": 319,
+    "invalid_replies": 0,
+    "omission_observed": 18,
+    "intentional_duplicate_observed": 18,
+    "corrupt_no_echo": 18
+  },
+  "1": {
+    "normal_valid": 7817,
+    "normal_unique_sent": 9000,
+    "normal_late": 696,
+    "normal_unanswered": 487,
+    "fault_valid": 7850,
+    "fault_unique_sent": 8982,
+    "fault_late": 575,
+    "fault_unanswered": 557,
+    "recovered_out_of_18": 17,
+    "median_recovery_ms": 474.67379999999997,
+    "normal_duplicate_replies": 33,
+    "fault_duplicate_replies": 107,
+    "stale_replies": 85,
+    "invalid_replies": 0,
+    "omission_observed": 18,
+    "intentional_duplicate_observed": 17,
+    "corrupt_no_echo": 18
+  },
+  "interrupted_attempts": [
+    {
+      "qos": 0,
+      "test_id": 34184,
+      "mode": "normal",
+      "payload_bytes": 16,
+      "rate": 50,
+      "transmitted": 500,
+      "reply_frames": 0,
+      "reason": "No replies recorded",
+      "folder": "qos0/interrupted/016B-50pps-normal-r2-1797985022760729400"
+    },
+    {
+      "qos": 1,
+      "test_id": 60360,
+      "mode": "fault",
+      "payload_bytes": 16,
+      "rate": 10,
+      "transmitted": 500,
+      "reply_frames": 74,
+      "reason": "Unexpected broker disconnect: Unspecified error.",
+      "folder": "qos1/interrupted/016B-10pps-fault-r3-1797987625071585200"
+    }
+  ],
+  "timing_anomalies": [
+    {
+      "folder": "timing-anomalies/016B-10pps-fault-r3-test-11770",
+      "reason": "The 10-message/s trial had an unplanned 63.741 s publish gap between sequences 282 and 283. The achieved rate was 4.884 messages/s. It was retained here and repeated for the scheduled matrix."
+    }
+  ]
+}

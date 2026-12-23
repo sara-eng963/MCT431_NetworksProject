@@ -60,10 +60,13 @@ After building and flashing B on its separately identified port:
 .\.venv\Scripts\python.exe scripts/provision_inspector.py --port COM6
 ```
 
-COM6 is an example: discover the actual new USB port first. The provisioning tool
-prompts locally; press B's EN/RESET button once the tool says it is waiting. It
-prints B's IP address. Stored credentials are reused on subsequent boots; to change
-them, erase B's `nvs` partition and provision again. Never erase A by mistake.
+COM6 is an example: discover the actual B USB port first. On each boot the updated
+firmware offers a five-second USB setup window if credentials already exist;
+without saved credentials it waits for setup. A valid setup replaces the saved
+network. If no setup arrives, B reuses its saved network. No flash erase is needed.
+The GUI resets B automatically, sends the entered credentials and reports its IP.
+Run `scripts/start_project.ps1` to open this GUI on every project startup. B must
+be attached by USB for setup; afterward that USB can supply power from either PC.
 
 Verify B with:
 

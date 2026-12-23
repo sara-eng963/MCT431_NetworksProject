@@ -1,0 +1,14 @@
+{
+  "host": "192.168.1.47",
+  "port": 18883,
+  "transport": "mqtt-q1",
+  "test_id": 60360,
+  "payload_bytes": 16,
+  "requested_rate": 10,
+  "mode": "fault",
+  "repeat": 3,
+  "slots": 500,
+  "deadline_ms": 1000,
+  "started_utc": "2026-12-23T00:39:54.805588+00:00",
+  "error": "Unexpected broker disconnect: Unspecified error."
+}

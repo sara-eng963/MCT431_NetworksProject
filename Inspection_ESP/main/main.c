@@ -1,4 +1,6 @@
 #include "inspection.h"
+#include "network_benchmark.h"
+#include "mqtt_benchmark.h"
 #include <errno.h>
 #include <string.h>
 #include <stdio.h>
@@ -33,19 +35,25 @@ static void serial_line(const char *line) {
     uart_write_bytes(UART_NUM_0,line,strlen(line));
     uart_write_bytes(UART_NUM_0,"\n",1);
 }
-static void provision(wifi_config_t *config) {
+static void provision(wifi_config_t *config, mqtt_benchmark_config_t *mqtt) {
     nvs_handle_t storage;
     ESP_ERROR_CHECK(nvs_open("inspection",NVS_READWRITE,&storage));
+    mqtt_benchmark_load(storage,mqtt);
     size_t ssid_len=sizeof(config->sta.ssid),pass_len=sizeof(config->sta.password);
     esp_err_t ssid_result=nvs_get_str(storage,"ssid",(char *)config->sta.ssid,&ssid_len);
     esp_err_t pass_result=nvs_get_str(storage,"password",(char *)config->sta.password,&pass_len);
-    if (ssid_result==ESP_OK && pass_result==ESP_OK && config->sta.ssid[0]) {
-        nvs_close(storage);return;
-    }
-    memset(config,0,sizeof(*config));
-    serial_line("{\"setup_required\":true}");
-    char line[256];size_t used=0;bool discard=false;
+    bool saved=ssid_result==ESP_OK && pass_result==ESP_OK && config->sta.ssid[0];
+    if (!saved) memset(config,0,sizeof(*config));
+    /* A short USB setup window permits replacing credentials without erasing
+       flash. Without a setup client, normal boots reuse the saved network. */
+    serial_line(saved ? "{\"setup_required\":true,\"saved_network\":true}" :
+                        "{\"setup_required\":true,\"saved_network\":false}");
+    int64_t setup_deadline=esp_timer_get_time()+5000000;
+    char line[352];size_t used=0;bool discard=false;
     while (1) {
+        if (saved && esp_timer_get_time()>=setup_deadline) {
+            nvs_close(storage);return;
+        }
         uint8_t ch;
         if (uart_read_bytes(UART_NUM_0,&ch,1,pdMS_TO_TICKS(100))!=1) continue;
         if (ch=='\r') continue;
@@ -56,12 +64,26 @@ static void provision(wifi_config_t *config) {
         }
         line[used]=0;
         cJSON *root=discard?NULL:cJSON_Parse(line);
+        const cJSON *broker=cJSON_GetObjectItemCaseSensitive(root,"mqtt_benchmark");
+        if (broker) {
+            bool configured=saved && mqtt_benchmark_save(storage,broker,mqtt);
+            cJSON_Delete(root);memset(line,0,sizeof(line));used=0;discard=false;
+            if (configured) {
+                nvs_close(storage);
+                serial_line("{\"mqtt_benchmark_configured\":true}");
+                return;
+            }
+            serial_line(saved ? "{\"error\":\"invalid_mqtt_benchmark_configuration\"}" :
+                                "{\"error\":\"wifi_configuration_required\"}");
+            continue;
+        }
         const cJSON *ssid=cJSON_GetObjectItemCaseSensitive(root,"ssid");
         const cJSON *password=cJSON_GetObjectItemCaseSensitive(root,"password");
         bool valid=cJSON_IsString(ssid) && cJSON_IsString(password) &&
             strlen(ssid->valuestring)>0 && strlen(ssid->valuestring)<sizeof(config->sta.ssid) &&
             strlen(password->valuestring)<sizeof(config->sta.password);
         if (valid) {
+            memset(config,0,sizeof(*config));
             memcpy(config->sta.ssid,ssid->valuestring,strlen(ssid->valuestring));
             memcpy(config->sta.password,password->valuestring,strlen(password->valuestring));
             ESP_ERROR_CHECK(nvs_set_str(storage,"ssid",ssid->valuestring));
@@ -160,7 +182,8 @@ void app_main(void) {
         ESP_ERROR_CHECK(nvs_flash_erase());err=nvs_flash_init();
     }
     ESP_ERROR_CHECK(err);
-    wifi_config_t config={0};provision(&config);
+    static mqtt_benchmark_config_t mqtt;
+    wifi_config_t config={0};provision(&config,&mqtt);
     wifi_events=xEventGroupCreate();
     ESP_ERROR_CHECK(esp_netif_init());
     ESP_ERROR_CHECK(esp_event_loop_create_default());
@@ -175,6 +198,10 @@ void app_main(void) {
     ESP_ERROR_CHECK(esp_wifi_set_ps(WIFI_PS_NONE));
     uint32_t boot;do { boot=esp_random(); } while (!boot);
     inspection_init(&station,boot,send_message,NULL);
+    if (!tcp_benchmark_start()) serial_line("{\"error\":\"benchmark_task\"}");
+    if (!udp_benchmark_start()) serial_line("{\"error\":\"udp_benchmark_task\"}");
+    if (!modbus_benchmark_start()) serial_line("{\"error\":\"modbus_benchmark_task\"}");
+    if (!mqtt_benchmark_start(&mqtt)) serial_line("{\"error\":\"mqtt_benchmark_task\"}");
     int server=socket(AF_INET,SOCK_STREAM,IPPROTO_IP);
     if (server<0) { serial_line("{\"error\":\"socket\"}");return; }
     int reuse=1;setsockopt(server,SOL_SOCKET,SO_REUSEADDR,&reuse,sizeof(reuse));

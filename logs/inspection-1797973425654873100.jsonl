@@ -1,0 +1,122 @@
+{"event": "tcp_rx", "time_ns": 1797973425690627400, "monotonic_ns": 1006501453823300, "payload_hex": "1402e48e362e000000000000000000000000000000000000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973425690754200, "monotonic_ns": 1006501453949200, "state": 2, "boot_id": 3834525230, "batch_id": 0, "last_id": 0, "inspection_ms": 0, "n": 0, "k": 0}
+{"event": "tcp_tx", "time_ns": 1797973425690874100, "monotonic_ns": 1006501454068900, "payload_hex": "15e48e362e00000001"}
+{"event": "tcp_tx", "time_ns": 1797973425690932000, "monotonic_ns": 1006501454126800, "payload_hex": "13e48e362e"}
+{"event": "tcp_rx", "time_ns": 1797973425707588000, "monotonic_ns": 1006501470782400, "payload_hex": "12e48e362e000000010100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973425707647200, "monotonic_ns": 1006501470841100, "identifier": 1, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973425708198800, "monotonic_ns": 1006501471392800, "payload_hex": "12e48e362e000000010200000000000000000000"}
+{"event": "acceptance", "time_ns": 1797973425708217800, "monotonic_ns": 1006501471411700, "identifier": 1, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973425708380800, "monotonic_ns": 1006501471576000, "payload_hex": "12e48e362e000000010300000000000000000000"}
+{"event": "tcp_rx", "time_ns": 1797973425708423000, "monotonic_ns": 1006501471617000, "payload_hex": "1400e48e362e000000000000000100000000000000000000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973425708440300, "monotonic_ns": 1006501471634200, "state": 0, "boot_id": 3834525230, "batch_id": 0, "last_id": 1, "inspection_ms": 0, "n": 0, "k": 0}
+{"event": "completion", "time_ns": 1797973425708453800, "monotonic_ns": 1006501471647700, "identifier": 1, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_tx", "time_ns": 1797973425708541400, "monotonic_ns": 1006501471735400, "payload_hex": "10e48e362e00000002e2b19426000000640000000500000000"}
+{"event": "tcp_rx", "time_ns": 1797973425715601800, "monotonic_ns": 1006501478796000, "payload_hex": "12e48e362e000000020100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973425715650200, "monotonic_ns": 1006501478843900, "identifier": 2, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973425720030100, "monotonic_ns": 1006501483224100, "payload_hex": "12e48e362e000000020200000000000000000000"}
+{"event": "acceptance", "time_ns": 1797973425720089300, "monotonic_ns": 1006501483282700, "identifier": 2, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973425720303500, "monotonic_ns": 1006501483497100, "payload_hex": "12e48e362e000000020300000000000000000000"}
+{"event": "completion", "time_ns": 1797973425720325100, "monotonic_ns": 1006501483518500, "identifier": 2, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_tx", "time_ns": 1797973425720422600, "monotonic_ns": 1006501483616500, "payload_hex": "11e48e362e00000003e2b194260000000000000001"}
+{"event": "tcp_rx", "time_ns": 1797973425720954800, "monotonic_ns": 1006501484148500, "payload_hex": "1400e48e362ee2b194260000000200000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973425720982100, "monotonic_ns": 1006501484175600, "state": 0, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 2, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973425728091700, "monotonic_ns": 1006501491284900, "payload_hex": "12e48e362e000000030100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973425728117900, "monotonic_ns": 1006501491310900, "identifier": 3, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973425728904300, "monotonic_ns": 1006501492097500, "payload_hex": "12e48e362e000000030200000000000000000001"}
+{"event": "acceptance", "time_ns": 1797973425728928500, "monotonic_ns": 1006501492121600, "identifier": 3, "result": 0, "verdict": 0, "part_id": 1}
+{"event": "tcp_rx", "time_ns": 1797973425729853600, "monotonic_ns": 1006501493046800, "payload_hex": "1401e48e362ee2b194260000000300000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973425729940200, "monotonic_ns": 1006501493133300, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 3, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973425829535500, "monotonic_ns": 1006501592725400, "payload_hex": "12e48e362e000000030300010000000000000001"}
+{"event": "completion", "time_ns": 1797973425829624800, "monotonic_ns": 1006501592813400, "identifier": 3, "result": 0, "verdict": 1, "part_id": 1}
+{"event": "tcp_tx", "time_ns": 1797973425829771600, "monotonic_ns": 1006501592960600, "payload_hex": "11e48e362e00000004e2b194260000000000000002"}
+{"event": "tcp_rx", "time_ns": 1797973425843115700, "monotonic_ns": 1006501606304800, "payload_hex": "12e48e362e000000040100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973425843181000, "monotonic_ns": 1006501606369000, "identifier": 4, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973425843468100, "monotonic_ns": 1006501606656800, "payload_hex": "12e48e362e000000040200000000000000000002"}
+{"event": "acceptance", "time_ns": 1797973425843530300, "monotonic_ns": 1006501606718300, "identifier": 4, "result": 0, "verdict": 0, "part_id": 2}
+{"event": "tcp_rx", "time_ns": 1797973425844544800, "monotonic_ns": 1006501607733000, "payload_hex": "1401e48e362ee2b194260000000400000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973425844581300, "monotonic_ns": 1006501607769300, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 4, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973425968574100, "monotonic_ns": 1006501731757500, "payload_hex": "12e48e362e000000040300010000000000000002"}
+{"event": "completion", "time_ns": 1797973425968661300, "monotonic_ns": 1006501731843800, "identifier": 4, "result": 0, "verdict": 1, "part_id": 2}
+{"event": "tcp_tx", "time_ns": 1797973425968912200, "monotonic_ns": 1006501732095400, "payload_hex": "11e48e362e00000005e2b194260000000000000003"}
+{"event": "tcp_rx", "time_ns": 1797973425980675000, "monotonic_ns": 1006501743857500, "payload_hex": "12e48e362e000000050100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973425980741400, "monotonic_ns": 1006501743923400, "identifier": 5, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973425980910000, "monotonic_ns": 1006501744092500, "payload_hex": "12e48e362e000000050200000000000000000003"}
+{"event": "acceptance", "time_ns": 1797973425980955900, "monotonic_ns": 1006501744137900, "identifier": 5, "result": 0, "verdict": 0, "part_id": 3}
+{"event": "tcp_rx", "time_ns": 1797973425986842100, "monotonic_ns": 1006501750024200, "payload_hex": "1401e48e362ee2b194260000000500000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973425986881900, "monotonic_ns": 1006501750063600, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 5, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973426102487400, "monotonic_ns": 1006501865664900, "payload_hex": "12e48e362e000000050300010000000000000003"}
+{"event": "completion", "time_ns": 1797973426102568300, "monotonic_ns": 1006501865745100, "identifier": 5, "result": 0, "verdict": 1, "part_id": 3}
+{"event": "tcp_tx", "time_ns": 1797973426102714200, "monotonic_ns": 1006501865891100, "payload_hex": "11e48e362e00000006e2b194260000000000000004"}
+{"event": "tcp_rx", "time_ns": 1797973426107630800, "monotonic_ns": 1006501870807800, "payload_hex": "12e48e362e000000060100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973426107687300, "monotonic_ns": 1006501870863800, "identifier": 6, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426110335800, "monotonic_ns": 1006501873513200, "payload_hex": "12e48e362e000000060200000000000000000004"}
+{"event": "acceptance", "time_ns": 1797973426110436200, "monotonic_ns": 1006501873612500, "identifier": 6, "result": 0, "verdict": 0, "part_id": 4}
+{"event": "tcp_rx", "time_ns": 1797973426113343800, "monotonic_ns": 1006501876520400, "payload_hex": "1401e48e362ee2b194260000000600000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973426113397900, "monotonic_ns": 1006501876574100, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 6, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_tx", "time_ns": 1797973426215601300, "monotonic_ns": 1006501978774100, "payload_hex": "13e48e362e"}
+{"event": "tcp_rx", "time_ns": 1797973426221267000, "monotonic_ns": 1006501984439200, "payload_hex": "12e48e362e000000060300010000000000000004"}
+{"event": "completion", "time_ns": 1797973426221339200, "monotonic_ns": 1006501984510600, "identifier": 6, "result": 0, "verdict": 1, "part_id": 4}
+{"event": "tcp_tx", "time_ns": 1797973426221449300, "monotonic_ns": 1006501984620900, "payload_hex": "11e48e362e00000007e2b194260000000000000005"}
+{"event": "tcp_rx", "time_ns": 1797973426228914300, "monotonic_ns": 1006501992085700, "payload_hex": "12e48e362e000000070100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973426228965400, "monotonic_ns": 1006501992136400, "identifier": 7, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426229373400, "monotonic_ns": 1006501992545200, "payload_hex": "12e48e362e000000070200000000000000000005"}
+{"event": "acceptance", "time_ns": 1797973426229450100, "monotonic_ns": 1006501992621100, "identifier": 7, "result": 0, "verdict": 0, "part_id": 5}
+{"event": "tcp_rx", "time_ns": 1797973426230642400, "monotonic_ns": 1006501993813500, "payload_hex": "1401e48e362ee2b194260000000700000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973426230682700, "monotonic_ns": 1006501993853700, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 7, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973426347796800, "monotonic_ns": 1006502110963500, "payload_hex": "12e48e362e000000070300020000000000000005"}
+{"event": "completion", "time_ns": 1797973426348044500, "monotonic_ns": 1006502111210500, "identifier": 7, "result": 0, "verdict": 2, "part_id": 5}
+{"event": "tcp_tx", "time_ns": 1797973426348230000, "monotonic_ns": 1006502111396100, "payload_hex": "11e48e362e00000008e2b194260000000000000006"}
+{"event": "tcp_rx", "time_ns": 1797973426359864100, "monotonic_ns": 1006502123030600, "payload_hex": "12e48e362e000000080100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973426359938700, "monotonic_ns": 1006502123104000, "identifier": 8, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426360776000, "monotonic_ns": 1006502123941400, "payload_hex": "12e48e362e000000080200000000000000000006"}
+{"event": "acceptance", "time_ns": 1797973426360813600, "monotonic_ns": 1006502123978800, "identifier": 8, "result": 0, "verdict": 0, "part_id": 6}
+{"event": "tcp_rx", "time_ns": 1797973426361139900, "monotonic_ns": 1006502124305500, "payload_hex": "1401e48e362ee2b194260000000800000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973426361176000, "monotonic_ns": 1006502124341200, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 8, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973426458078200, "monotonic_ns": 1006502221239700, "payload_hex": "12e48e362e000000080300010000000000000006"}
+{"event": "completion", "time_ns": 1797973426458137800, "monotonic_ns": 1006502221298700, "identifier": 8, "result": 0, "verdict": 1, "part_id": 6}
+{"event": "tcp_tx", "time_ns": 1797973426458230700, "monotonic_ns": 1006502221391700, "payload_hex": "11e48e362e00000009e2b194260000000000000007"}
+{"event": "tcp_rx", "time_ns": 1797973426462982400, "monotonic_ns": 1006502226144200, "payload_hex": "12e48e362e000000090100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973426463187600, "monotonic_ns": 1006502226348500, "identifier": 9, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426464655300, "monotonic_ns": 1006502227816600, "payload_hex": "12e48e362e000000090200000000000000000007"}
+{"event": "acceptance", "time_ns": 1797973426464721900, "monotonic_ns": 1006502227882600, "identifier": 9, "result": 0, "verdict": 0, "part_id": 7}
+{"event": "tcp_rx", "time_ns": 1797973426467117400, "monotonic_ns": 1006502230278400, "payload_hex": "1401e48e362ee2b194260000000900000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973426467157600, "monotonic_ns": 1006502230318200, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 9, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973426566830900, "monotonic_ns": 1006502329988100, "payload_hex": "12e48e362e000000090300010000000000000007"}
+{"event": "completion", "time_ns": 1797973426566896200, "monotonic_ns": 1006502330052300, "identifier": 9, "result": 0, "verdict": 1, "part_id": 7}
+{"event": "tcp_tx", "time_ns": 1797973426566998100, "monotonic_ns": 1006502330154200, "payload_hex": "11e48e362e0000000ae2b194260000000000000008"}
+{"event": "tcp_rx", "time_ns": 1797973426572236500, "monotonic_ns": 1006502335392700, "payload_hex": "12e48e362e0000000a0100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973426572265800, "monotonic_ns": 1006502335421700, "identifier": 10, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426577988100, "monotonic_ns": 1006502341143900, "payload_hex": "12e48e362e0000000a0200000000000000000008"}
+{"event": "acceptance", "time_ns": 1797973426578004000, "monotonic_ns": 1006502341159700, "identifier": 10, "result": 0, "verdict": 0, "part_id": 8}
+{"event": "tcp_rx", "time_ns": 1797973426579696400, "monotonic_ns": 1006502342852500, "payload_hex": "1401e48e362ee2b194260000000a00000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973426579752400, "monotonic_ns": 1006502342908000, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 10, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973426678069100, "monotonic_ns": 1006502441221500, "payload_hex": "12e48e362e0000000a0300010000000000000008"}
+{"event": "completion", "time_ns": 1797973426678154900, "monotonic_ns": 1006502441306500, "identifier": 10, "result": 0, "verdict": 1, "part_id": 8}
+{"event": "tcp_tx", "time_ns": 1797973426678306600, "monotonic_ns": 1006502441458100, "payload_hex": "11e48e362e0000000be2b194260000000000000009"}
+{"event": "tcp_rx", "time_ns": 1797973426683464300, "monotonic_ns": 1006502446615900, "payload_hex": "12e48e362e0000000b0100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973426683534100, "monotonic_ns": 1006502446685200, "identifier": 11, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426692298500, "monotonic_ns": 1006502455449800, "payload_hex": "12e48e362e0000000b0200000000000000000009"}
+{"event": "acceptance", "time_ns": 1797973426692360700, "monotonic_ns": 1006502455511400, "identifier": 11, "result": 0, "verdict": 0, "part_id": 9}
+{"event": "tcp_rx", "time_ns": 1797973426693378400, "monotonic_ns": 1006502456529700, "payload_hex": "1401e48e362ee2b194260000000b00000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973426693437100, "monotonic_ns": 1006502456587800, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 11, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973426694301900, "monotonic_ns": 1006502457452900, "payload_hex": "1401e48e362ee2b194260000000b00000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973426694349700, "monotonic_ns": 1006502457500200, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 11, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973426787825800, "monotonic_ns": 1006502550973400, "payload_hex": "12e48e362e0000000b0300010000000000000009"}
+{"event": "completion", "time_ns": 1797973426787907700, "monotonic_ns": 1006502551054200, "identifier": 11, "result": 0, "verdict": 1, "part_id": 9}
+{"event": "tcp_tx", "time_ns": 1797973426788100100, "monotonic_ns": 1006502551246600, "payload_hex": "11e48e362e0000000ce2b19426000000000000000a"}
+{"event": "tcp_tx", "time_ns": 1797973426788182900, "monotonic_ns": 1006502551329400, "payload_hex": "13e48e362e"}
+{"event": "tcp_rx", "time_ns": 1797973426798352000, "monotonic_ns": 1006502561498700, "payload_hex": "12e48e362e0000000c0100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973426798413800, "monotonic_ns": 1006502561559700, "identifier": 12, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426799606600, "monotonic_ns": 1006502562753000, "payload_hex": "12e48e362e0000000c020000000000000000000a"}
+{"event": "acceptance", "time_ns": 1797973426799670600, "monotonic_ns": 1006502562816600, "identifier": 12, "result": 0, "verdict": 0, "part_id": 10}
+{"event": "tcp_rx", "time_ns": 1797973426800644400, "monotonic_ns": 1006502563790700, "payload_hex": "1401e48e362ee2b194260000000c00000064000000050000000000000000"}
+{"event": "inspector_status", "time_ns": 1797973426800699600, "monotonic_ns": 1006502563845500, "state": 1, "boot_id": 3834525230, "batch_id": 3803288614, "last_id": 12, "inspection_ms": 100, "n": 5, "k": 0}
+{"event": "tcp_rx", "time_ns": 1797973426921934300, "monotonic_ns": 1006502685075900, "payload_hex": "12e48e362e0000000c030002000000000000000a"}
+{"event": "completion", "time_ns": 1797973426922017800, "monotonic_ns": 1006502685158400, "identifier": 12, "result": 0, "verdict": 2, "part_id": 10}
+{"event": "tcp_tx", "time_ns": 1797973426922148900, "monotonic_ns": 1006502685289500, "payload_hex": "15e48e362e0000000d"}
+{"event": "tcp_rx", "time_ns": 1797973426930129500, "monotonic_ns": 1006502693270200, "payload_hex": "12e48e362e0000000d0100000000000000000000"}
+{"event": "delivery", "time_ns": 1797973426930187400, "monotonic_ns": 1006502693327600, "identifier": 13, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426932776900, "monotonic_ns": 1006502695917600, "payload_hex": "12e48e362e0000000d0200000000000000000000"}
+{"event": "acceptance", "time_ns": 1797973426932963900, "monotonic_ns": 1006502696104400, "identifier": 13, "result": 0, "verdict": 0, "part_id": 0}
+{"event": "tcp_rx", "time_ns": 1797973426933037900, "monotonic_ns": 1006502696178000, "payload_hex": "12e48e362e0000000d0300000000000000000000"}
+{"event": "completion", "time_ns": 1797973426933061000, "monotonic_ns": 1006502696201100, "identifier": 13, "result": 0, "verdict": 0, "part_id": 0}
