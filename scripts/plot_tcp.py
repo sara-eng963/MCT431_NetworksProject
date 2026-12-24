@@ -43,12 +43,14 @@ def bars(axis, by_workload, field, number_format):
 
 def chart(trials, conditions, destination):
     transport = trials[0].get("transport", "tcp").upper()
-    title = {"MQTT-Q0": "MQTT QoS 0", "MQTT-Q1": "MQTT QoS 1", "MODBUS-TCP": "Modbus TCP"}.get(
+    title = {"MQTT-Q0": "MQTT QoS 0", "MQTT-Q1": "MQTT QoS 1", "MODBUS-TCP": "Modbus TCP",
+             "USB-SERIAL": "USB serial"}.get(
         transport, transport)
     indexed = {(row["payload_bytes"], row["requested_rate"], row["mode"]): row for row in conditions}
     fig, axes = plt.subplots(2, 2, figsize=(15.6, 10.4))
     fig.subplots_adjust(left=0.080, right=0.974, top=0.80, bottom=0.14, wspace=0.22, hspace=0.53)
-    fig.text(0.049, 0.926, f"ESP32 B    /    {title} benchmark", color=INK, fontsize=25, weight="bold")
+    station = "A" if transport == "USB-SERIAL" else "B"
+    fig.text(0.049, 0.926, f"ESP32 {station}    /    {title} benchmark", color=INK, fontsize=25, weight="bold")
     fig.text(0.05, 0.875,
              "Each workload shows payload size and requested messages per second. "
              "Each mode combines three runs of 500 scheduled records.",
@@ -68,6 +70,7 @@ def chart(trials, conditions, destination):
         "TCP": "Recovery after TCP disconnect",
         "UDP": "Recovery after UDP socket closure",
         "MODBUS-TCP": "Recovery after Modbus disconnect",
+        "USB-SERIAL": "Recovery after closing the COM port",
     }
     format_axis(recovery, recovery_titles.get(transport, "Recovery after MQTT disconnect"), "Seconds")
     for i, (size, rate) in enumerate(WORKLOADS):
@@ -90,6 +93,7 @@ def chart(trials, conditions, destination):
         "TCP": "Recovery spans the 250 ms hold, reconnection and first correct reply.",
         "UDP": "Recovery spans the 250 ms hold, opening a new socket and receiving the first correct reply.",
         "MODBUS-TCP": "Recovery spans the 250 ms hold, reconnection and the first validated register read.",
+        "USB-SERIAL": "Recovery spans the 250 ms hold, reopening the COM port and the first correct reply.",
     }
     recovery_note = recovery_notes.get(
         transport, "Recovery includes the 250 ms hold, connecting, subscribing, and the first valid reply.")

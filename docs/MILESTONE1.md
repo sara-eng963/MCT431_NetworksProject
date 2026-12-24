@@ -1,7 +1,7 @@
 # Milestone 1 implementation and demonstration guide
 
 Verified on real devices, 18 November 2026. This document covers Milestone 1 only.
-Formal protocol benchmarking, MQTT, UDP and Modbus are outside this implementation.
+Milestone 2 benchmarks are covered in [BENCHMARK_EVIDENCE.md](BENCHMARK_EVIDENCE.md).
 
 ## What is running
 
@@ -45,7 +45,10 @@ Board mapping during the saved acceptance run, identified by device MAC:
 | A, production | COM7 | f4:2d:c9:86:f5:08 | USB serial at 115200 baud |
 | B, inspection | COM3 | 3c:8a:1f:b0:4b:a8 | TCP port 9000 over 2.4 GHz Wi-Fi |
 
-After reconnection A later moved to COM3. Ports and B's DHCP address may change.
+Both boards have since been replaced: A is now `68:09:47:4c:5a:b4` and B is
+`3c:8a:1f:af:c2:18` (last seen on COM9 and COM3, 23 December 2026).
+
+After reconnection the original A later moved to COM3. Ports and B's DHCP address may change.
 Inspect ports again after reconnecting;
 never assume that COM3 always means A. Both original flash images and the images
 present before today's restoration are backed up under ignored `.tools/backups/`.
@@ -131,6 +134,8 @@ stateDiagram-v2
   Paused --> Fault: Disconnect, timeout or invalid result
   Idle --> Fault: Connected station becomes stale or disconnects
   Fault --> Idle: Stop / explicit reconnect and reset
+  Fault --> Running: B is back, and the batch continues
+  Fault --> Paused: B is back, and the batch was paused
 ```
 
 - **Idle:** no production batch runs; settings can be applied.
@@ -143,6 +148,8 @@ stateDiagram-v2
   Fault on its retry/heartbeat deadline. Existing delayed results cannot complete
   the failed batch. Stop explicitly reconnects failed links as necessary, aborts
   remaining work, resets B and returns the system to Idle.
+  If only B is lost, A is paused instead, and the batch continues when B is back. See
+  [sleep mode](sleep-mode.md#how-a-batch-continues).
 
 Queue capacity counts **waiting parts only**, excluding the one in inspection.
 The chosen full-queue policy is **Fault**, permitted by the brief. The gateway
@@ -297,7 +304,7 @@ still handle retries and task semantics. HTTP fits discrete browser commands;
 WebSocket carries live status without repeated browser polling. These are design
 reasons and Milestone 1's prescribed choices, not benchmark-based superiority
 claims. The full comparison and final production protocol selection belong to
-Milestone 2 and have not been implemented.
+Milestone 2. See [PROGRESS.md](PROGRESS.md) for its status.
 
 ## Contribution and attribution record
 

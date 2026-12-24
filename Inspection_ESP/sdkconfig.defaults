@@ -3,3 +3,7 @@ CONFIG_FREERTOS_HZ=100
 CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
 CONFIG_PARTITION_TABLE_CUSTOM=y
 CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions_ota.csv"
+# TLS writes and AES-GCM run in the main task during a relay session.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+# New firmware must prove that it works, or B returns to the previous one.
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y

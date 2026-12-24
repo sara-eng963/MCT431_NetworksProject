@@ -8,6 +8,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 from websockets.sync.client import connect
+import gateway_access
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -52,7 +53,7 @@ def main():
                         'produced':s['produced'],'accepted':s['accepted'],'rejected':s['rejected']})
     def listen():
         try:
-            with connect(args.base.replace('http://','ws://')+'/ws/status',open_timeout=5) as socket:
+            with connect(args.base.replace('http://','ws://')+'/ws/status',open_timeout=5,additional_headers=gateway_access.HEADERS) as socket:
                 while not stop.is_set():
                     try:s=json.loads(socket.recv(timeout=.5))
                     except TimeoutError:continue

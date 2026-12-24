@@ -7,6 +7,7 @@ idf_component_register(
         "slip.c"
         "serial_link.c"
         "controller.c"
+        "benchmark.c"
     INCLUDE_DIRS "."
     PRIV_REQUIRES
         esp_timer

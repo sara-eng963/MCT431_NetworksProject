@@ -4,7 +4,9 @@ UART: 115200, 8 data bits, no parity, 1 stop bit. SLIP frames an ATR consisting 
 `test_id:u16, seq:u32, payload_len:u16, payload, crc:u16`. All integers are
 big-endian. CRC-16/CCITT-FALSE: polynomial 0x1021, initial 0xFFFF, no reflection,
 no final XOR; covers header plus payload. Maximum payload: 128 bytes. Production
-uses test_id=0; future benchmark runs must use nonzero IDs. Transport sequence
+uses test_id=0; benchmark records use nonzero IDs. While no batch is active, A returns
+an unchanged copy of each benchmark record whose CRC, payload size (16, 64 or 128) and
+payload bytes are correct. It ignores benchmark records during a batch. Transport sequence
 numbers are independent of application identifiers and may wrap.
 The gateway rejects duplicate/older transport sequences using modular ordering,
 and does not treat repeated status frames as fresh device-health evidence.
@@ -73,7 +75,7 @@ Pause stops new production; pending notifications still retry. Resume begins a
 fresh cycle. Stop is an explicit batch abort, discards the unacknowledged event,
 invalidates configuration and returns to Idle, including from Fault. Lost work in
 an aborted batch must not be counted as a completed batch. Fault does not resume
-automatically on reconnect. No physical actuator is involved.
+automatically on reconnect. If only B is lost, the gateway pauses A, so A does not reach Fault. No physical actuator is involved.
 
 The final PART flag means **production finished only**. The final project must
 wait until inspection is also finished before reporting full batch completion.

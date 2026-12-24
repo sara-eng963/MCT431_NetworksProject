@@ -3,6 +3,10 @@
 
 #include <string.h>
 #include "mqtt_client.h"
+#include "esp_transport.h"
+#include "esp_transport_tcp.h"
+#include "lwip/sockets.h"
+#include "lwip/tcp.h"
 
 #define CONFIG_KEY "mqtt_bench"
 #define REQUEST_Q0 "mct431/bench/q0/request"
@@ -55,10 +59,15 @@ static bool topic_matches(const esp_mqtt_event_t *event, const char *topic)
 
 static void mqtt_event(void *arg, esp_event_base_t base, int32_t id, void *data)
 {
-    (void)arg;
+    esp_transport_handle_t transport = arg;
     (void)base;
     esp_mqtt_event_t *event = data;
     if (id == MQTT_EVENT_CONNECTED) {
+        /* As on the TCP and Modbus listeners. Otherwise Nagle holds the QoS 1 reply
+           until the gateway acknowledges the small PUBACK sent just before it. */
+        int enabled = 1;
+        setsockopt(esp_transport_get_socket(transport), IPPROTO_TCP, TCP_NODELAY,
+                   &enabled, sizeof(enabled));
         esp_mqtt_client_subscribe_single(event->client, REQUEST_Q0, 0);
         esp_mqtt_client_subscribe_single(event->client, REQUEST_Q1, 1);
         return;
@@ -82,7 +91,12 @@ static void mqtt_event(void *arg, esp_event_base_t base, int32_t id, void *data)
 bool mqtt_benchmark_start(const mqtt_benchmark_config_t *config)
 {
     if (!config->uri[0]) return true;
+    /* The client owns this transport and destroys it with itself. */
+    esp_transport_handle_t transport = esp_transport_tcp_init();
+    if (!transport) return false;
     esp_mqtt_client_config_t settings = {
+        .network.transport = transport,
+        .network.reconnect_timeout_ms = 3000, /* The first try comes before Wi-Fi is up. */
         .broker.address.uri = config->uri,
         .credentials.username = config->username,
         .credentials.authentication.password = config->password,
@@ -91,7 +105,7 @@ bool mqtt_benchmark_start(const mqtt_benchmark_config_t *config)
     };
     esp_mqtt_client_handle_t client = esp_mqtt_client_init(&settings);
     if (!client) return false;
-    if (esp_mqtt_client_register_event(client, ESP_EVENT_ANY_ID, mqtt_event, NULL) == ESP_OK &&
+    if (esp_mqtt_client_register_event(client, ESP_EVENT_ANY_ID, mqtt_event, transport) == ESP_OK &&
         esp_mqtt_client_start(client) == ESP_OK) {
         return true;
     }

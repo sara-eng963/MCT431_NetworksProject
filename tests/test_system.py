@@ -21,6 +21,8 @@ class Inspector:
         self.last_id=0;self.failure=None;self.running=True
         self.cancel=threading.Event();self.jobs=[];self.commands=[]
     def submit(self,op,*args,identifier=None):
+        if op=='run':       # Only the firmware question; this board does not know it.
+            future=concurrent.futures.Future();future.set_result(None);return future
         assert identifier>self.last_id
         self.last_id=identifier;future=concurrent.futures.Future()
         self.commands.append((op,args,identifier))
@@ -118,7 +120,7 @@ def test_duplicate_part_does_not_create_another_job(system):
 
 def test_failed_device_enters_fault(system):
     configure(system);system.command('start')
-    system.inspector.failure=ConnectionError('link lost')
+    system.source.failure=ConnectionError('link lost')
     wait(lambda:system.state=='Fault')
     assert not system.source.gateway.running
 
@@ -130,3 +132,35 @@ def test_reserved_http_id_is_preserved_and_gates_new_job_dispatch(system):
     assert len(system.inspector.jobs)==0
     result=system.command('pause',cmd_id=identifier)
     assert result['cmd_id']==identifier==system.source.commands[-1][-1]
+
+def test_stop_halts_production_before_reaching_a_lost_inspector(system,monkeypatch):
+    monkeypatch.setattr("system.WAKE_WAIT",0)
+    configure(system);system.command('start')
+    order=[];working=[False]
+    def source(*args):
+        link=Source(*args);link.last_id=system.source.last_id;link.batch=77
+        link.close=lambda:order.append('A closed');inner=link.command
+        link.command=lambda op,*args,**kwargs:(order.append('A '+op),inner(op,*args,**kwargs))
+        return link
+    def inspector(*args):
+        order.append('B opened')
+        if not working[0]:raise ConnectionError('ESP32 B did not answer')
+        return Inspector(*args)
+    system.source_factory=source;system.inspector_factory=inspector
+    system.inspector.running=False;system.set_fault('Inspector status is stale')
+    with pytest.raises(ConnectionError):system.command('stop')
+    assert order[:2]==['A stop','B opened'] and system.state=='Fault'
+    with pytest.raises(ValueError,match='Connect both'):configure(system)
+    working[0]=True
+    system.command('stop')
+    assert system.state=='Idle' and system.connected and order.count('A stop')==2
+    configure(system)
+
+def test_second_failed_connection_shows_its_own_reason(tmp_path):
+    def missing(port,folder,callback):raise ConnectionError(f'no board on {port}')
+    system=ProductionSystem(tmp_path,missing,Inspector)
+    try:
+        for port in ('COM9','COM3'):
+            with pytest.raises(ConnectionError):system.connect(port,'127.0.0.1')
+            assert system.snapshot()['state']=='Fault' and system.snapshot()['fault']==f'no board on {port}'
+    finally:system.close()

@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'Gateway'))
 from inspection_client import InspectionClient
+from relay_link import SecureTcp,saved_key
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -16,7 +17,8 @@ def main():
     parser.add_argument('--k',type=int,default=0)
     args=parser.parse_args()
     log=ROOT/'logs'/f'inspection-{time.time_ns()}.jsonl'
-    with InspectionClient(args.host,log_path=log) as client:
+    key=saved_key()
+    with InspectionClient(args.host,log_path=log,connection=key and SecureTcp(args.host,9000,key)) as client:
         client.reset()
         client.configure(secrets.randbits(32) or 1,args.inspection_ms,args.n,args.k)
         for part in range(1,11):

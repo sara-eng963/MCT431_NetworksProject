@@ -45,8 +45,11 @@ def main():
             with uart:
                 uart.reset_input_buffer()
                 uart.rts=True;time.sleep(.1);uart.rts=False
-                deadline=time.monotonic()+60;sent=False
-                while time.monotonic()<deadline:
+                started=time.monotonic();sent=False;reason=None
+                while time.monotonic()-started<60:
+                    # B asks for its network within a second after a restart. Board A never does.
+                    if not sent and time.monotonic()-started>8:
+                        raise TimeoutError(f'The board on {port} is not B, or it did not restart. Choose the other USB port. If the port is right, press EN/RESET on B during the next attempt.')
                     try:message=json.loads(uart.readline())
                     except (ValueError,UnicodeDecodeError):continue
                     if message.get('setup_required') and not sent:
@@ -64,8 +67,11 @@ def main():
                         destination.write_text(json.dumps(settings)+'\n',encoding='utf-8')
                         events.put(('success',f'Connected! B is {message["ip"]}:{message["port"]}. You can close this window.'))
                         return
+                    elif message.get('event')=='wifi_lost' and sent:reason=message.get('reason')
                     elif message.get('error'):raise RuntimeError(message['error'])
-                raise TimeoutError('No IP received. Check hotspot name, password and 2.4 GHz mode, then try again. If no setup prompt arrived, press B EN/RESET during the next attempt.')
+                if reason==201:raise TimeoutError(f'B cannot find a network named "{network}". Check the name, turn the hotspot on and use 2.4 GHz.')
+                if reason in (2,15,202,204):raise TimeoutError('B found the network but could not sign in. Check the password.')
+                raise TimeoutError('B did not get an address. Check hotspot name, password and 2.4 GHz mode, then try again.')
         except Exception as exc:events.put(('error',str(exc)))
 
     def connect():

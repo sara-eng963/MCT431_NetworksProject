@@ -21,6 +21,10 @@ across future protocol migration. A part identifier stays the same through inspe
 | 20 Status | type:u8, state:u8, boot:u32, batch:u32, last_id:u32, inspection_ms:u32, N:u32, K:u32, reserved:4 bytes zero |
 | 21 Reset/abort | type:u8, boot:u32, cmd_id:u32 |
 
+Types 22 to 27 carry firmware updates; see [wireless-updates.md](wireless-updates.md). Only on an encrypted
+link, a message to B may hold up to 1040 bytes for them.
+Types 28 to 30 carry the sleep settings and the notice before B sleeps; see [sleep-mode.md](sleep-mode.md).
+
 State: 0 Idle, 1 Busy, 2 Fault. Phases: 1 Delivery, 2 Acceptance, 3 Completion.
 Result: 0 OK, 1 Invalid, 2 State, 3 Stale, 4 Conflict. Verdict: 0 none,
 1 PASS, 2 FAIL. Configure/reset completion has part_id=0 and verdict=0.
@@ -36,7 +40,8 @@ within a boot session. The latest request/outcome is cached: identical retries
 replay acceptance and, once available, completion, without starting work again.
 Conflicting reuse and older IDs are rejected. A second job while Busy is rejected
 without overwriting the active job's cache. Reset explicitly aborts work, invalidates
-configuration and clears Fault. Reconnection never silently resumes interrupted work.
+configuration and clears Fault. B never resumes interrupted
+work by itself. To continue a batch, the gateway sends Reset, Configure and a new job for the same part.
 
 Heartbeat: 500 ms from gateway, fault after 3 s without it during active work.
 Any TCP disconnection enters Fault. Status is sent every second while connected.
@@ -49,8 +54,10 @@ B uses the same router as both Windows PCs. Its network must support 2.4 GHz.
 Credentials are provisioned by USB JSON lines and stored in B's NVS, rather than
 committed to source. Provisioning currently supports SSIDs of 1..31 UTF-8 bytes
 and passwords of 0..63 bytes. Serial console does not echo credentials. No Internet
-connection is needed for normal operation. MQTT authentication is a later stage;
-this TCP development link is not authenticated.
+connection is needed for normal operation. Once B has its
+secret key, this TCP link is authenticated and encrypted; see [encryption.md](encryption.md). The same
+messages can also travel through the internet; see [two-networks.md](two-networks.md). MQTT operator access has its own logins; see
+[mqtt-operator.md](mqtt-operator.md).
 
 After building and flashing B on its separately identified port:
 

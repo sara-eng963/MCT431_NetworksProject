@@ -20,13 +20,14 @@
 
 static bool initialized = false;
 
-bool serial_link_receive_atr(uint8_t *buffer, size_t capacity, atr_record_t *record)
+bool serial_link_receive_atr(uint8_t *buffer, size_t capacity, atr_record_t *record,
+                             TickType_t wait)
 {
     static uint8_t frame[MAX_SLIP_SIZE];
     static size_t used = 0;
     uint8_t byte;
     for (unsigned budget = 0; budget < 256; budget++) {
-        if (uart_read_bytes(SERIAL_UART, &byte, 1, 0) != 1) break;
+        if (uart_read_bytes(SERIAL_UART, &byte, 1, budget ? 0 : wait) != 1) break;
         if (byte == 0xC0) {
             bool valid = false;
             if (used > 1 && used < sizeof(frame)) {

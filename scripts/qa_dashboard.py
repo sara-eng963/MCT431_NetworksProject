@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
+import gateway_access
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -20,7 +21,8 @@ def main():
         def request(req):
             if req.url.endswith('/api/command') and req.method=='POST':requests.append(json.loads(req.post_data))
         page.on('request',request)
-        page.goto(args.base)
+        page.context.add_cookies([gateway_access.browser_cookie(args.base)])
+        page.goto(args.base+'/classic')
         expect(page.locator('#live')).to_have_text('Live status connected')
         page.locator('#serial').fill(args.serial);page.locator('#host').fill(args.inspector)
         page.locator('#connect').click()

@@ -7,10 +7,13 @@ REPLY=struct.Struct('>BIIBBBQ')
 STATUS=struct.Struct('>BBIIIIII4x')
 HEARTBEAT=struct.Struct('>BI')
 RESET=struct.Struct('>BII')
+SETTINGS=struct.Struct('>BIHBB')     # 28 to B and its answer 29: idle seconds, sensor failed, batch open
+NOTICE=struct.Struct('>BIBH')        # 30 from B: reason, seconds until it wakes up
 MAX_MESSAGE=128
+MAX_TO_BOARD=1040     # A firmware block with its header. Only encrypted links accept it.
 
 def frame(payload):
-    if not 1<=len(payload)<=MAX_MESSAGE:
+    if not 1<=len(payload)<=MAX_TO_BOARD:
         raise ValueError('Invalid TCP payload length')
     return struct.pack('>H',len(payload))+payload
 

@@ -11,7 +11,7 @@ from pathlib import Path
 import paho.mqtt.client as mqtt
 
 from benchmark_tcp import clock, matrix, run_trial, send_segment, used_ids
-from mqtt_broker import GATEWAY, PROFILE, REPLIES, REQUESTS
+from mqtt_topics import GATEWAY, PROFILE, REPLIES, REQUESTS
 
 
 def exchange_mqtt(host, frames, rate, mode, events, start, stop, transport, *, profile, qos):

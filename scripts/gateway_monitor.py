@@ -9,6 +9,8 @@ from urllib.parse import urlsplit, urlunsplit
 
 from websockets.sync.client import connect
 
+from gateway_access import HEADERS
+
 
 def format_status(status, rows=10):
     value=lambda key: str(status.get(key) if status.get(key) is not None else '-')
@@ -17,7 +19,7 @@ def format_status(status, rows=10):
         'MCT431  |  GATEWAY LIVE RESULTS',
         'Same live data as the operator panel  |  Ctrl+C closes this view',
         '',
-        f"State: {value('state')}   Stations: {'connected' if status.get('connected') else 'not connected'}",
+        f"Mode: {value('mode')}   State: {value('state')}   Stations: {'connected' if status.get('connected') else 'not connected'}",
         f"Batch: {status.get('batch_id') or '-'}   Outcome: {value('outcome')}",
         f"Production USB: {value('serial_port')}   Inspector: {value('inspector_host')}",
         '',
@@ -65,7 +67,7 @@ def main():
     try:
         while True:
             try:
-                with connect(url,open_timeout=5) as socket:
+                with connect(url,open_timeout=5,additional_headers=HEADERS) as socket:
                     previous=None
                     while True:
                         status=json.loads(socket.recv(timeout=5))

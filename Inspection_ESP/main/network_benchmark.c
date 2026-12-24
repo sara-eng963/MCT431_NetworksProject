@@ -1,5 +1,6 @@
 #include "network_benchmark.h"
 #include "atr.h"
+#include "activity.h"
 
 #include <errno.h>
 #include <string.h>
@@ -58,6 +59,7 @@ bool benchmark_record_valid(const uint8_t *bytes, size_t size)
     for (uint16_t index = 0; index < record.payload_len; ++index) {
         if (record.payload[index] != (uint8_t)(record.seq + index)) return false;
     }
+    note_activity();
     return true;
 }
 
