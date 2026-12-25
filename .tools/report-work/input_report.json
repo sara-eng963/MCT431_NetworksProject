@@ -1,0 +1,1114 @@
+[
+  {
+    "paragraph": 0,
+    "style": "Subtitle",
+    "text": "MCT 431 | INDUSTRIAL NETWORKS",
+    "images": 1
+  },
+  {
+    "paragraph": 3,
+    "style": "Title",
+    "text": "Multi-Protocol Production\nand Inspection Network",
+    "images": 0
+  },
+  {
+    "paragraph": 4,
+    "style": "Normal",
+    "text": "Team number: 13",
+    "images": 0
+  },
+  {
+    "paragraph": 6,
+    "style": "Title",
+    "text": "Table of contents",
+    "images": 0
+  },
+  {
+    "paragraph": 7,
+    "style": "toc 1",
+    "text": "I Introduction and system scope\t3",
+    "images": 0
+  },
+  {
+    "paragraph": 8,
+    "style": "toc 1",
+    "text": "II System architecture and implementation\t4",
+    "images": 0
+  },
+  {
+    "paragraph": 9,
+    "style": "toc 1",
+    "text": "III Batch operation and state behavior\t5",
+    "images": 0
+  },
+  {
+    "paragraph": 10,
+    "style": "toc 1",
+    "text": "IV Production station serial protocol\t6",
+    "images": 0
+  },
+  {
+    "paragraph": 11,
+    "style": "toc 1",
+    "text": "V Inspection station TCP protocol\t7",
+    "images": 0
+  },
+  {
+    "paragraph": 12,
+    "style": "toc 1",
+    "text": "VI Reliability and failure handling\t8",
+    "images": 0
+  },
+  {
+    "paragraph": 13,
+    "style": "toc 1",
+    "text": "VII Operator interface\t9",
+    "images": 0
+  },
+  {
+    "paragraph": 14,
+    "style": "toc 1",
+    "text": "VIII Hardware acceptance results\t10",
+    "images": 0
+  },
+  {
+    "paragraph": 15,
+    "style": "toc 1",
+    "text": "IX Application plots and interpretation\t11",
+    "images": 0
+  },
+  {
+    "paragraph": 16,
+    "style": "toc 1",
+    "text": "X Packet and serial evidence\t12",
+    "images": 0
+  },
+  {
+    "paragraph": 17,
+    "style": "toc 1",
+    "text": "XI Reproducible setup and validation\t13",
+    "images": 0
+  },
+  {
+    "paragraph": 18,
+    "style": "toc 1",
+    "text": "XII Conclusions and team contributions\t14",
+    "images": 0
+  },
+  {
+    "paragraph": 20,
+    "style": "Heading 1",
+    "text": "I Introduction and system scope",
+    "images": 0
+  },
+  {
+    "paragraph": 21,
+    "style": "Normal",
+    "text": "The project models a production line where every virtual part is generated, inspected, and assigned a final verdict. There are no physical manufactured parts: counters, timers, and software states represent production and inspection. The engineering focus is therefore on exchanging identified messages and keeping the different stations consistent.",
+    "images": 0
+  },
+  {
+    "paragraph": 22,
+    "style": "Normal",
+    "text": "We implemented Production mode using ESP32 A to create part events, ESP32 B to determine inspection verdicts, and a Python gateway to manage the queue and batch status. The operator uses HTTP controls and receives live status over WebSocket. A batch is complete only after all requested parts have been inspected.",
+    "images": 0
+  },
+  {
+    "paragraph": 23,
+    "style": "Heading 2",
+    "text": "I.I Functional Requirements and Implementation",
+    "images": 0
+  },
+  {
+    "paragraph": 25,
+    "style": "Heading 2",
+    "text": "I.II Implemented System Functionality",
+    "images": 0
+  },
+  {
+    "paragraph": 26,
+    "style": "Normal",
+    "text": "Our work covers virtual part generation, queued inspection, runtime configuration, operator control, and coordinated batch completion. We validated the application under different production and inspection timings and checked Pause, Resume, Stop, queue overflow, and recovery behavior. The results characterize the implemented system under the recorded test conditions.",
+    "images": 0
+  },
+  {
+    "paragraph": 27,
+    "style": "Heading 2",
+    "text": "I.III Communication Protocol Selection",
+    "images": 0
+  },
+  {
+    "paragraph": 28,
+    "style": "Normal",
+    "text": "We used USB serial for the wired production link, with SLIP framing and CRC checks applied by the application. TCP supplies an ordered byte stream for inspection, while message lengths, IDs, and completion replies define application transactions. HTTP handles operator commands, and WebSocket delivers status updates without repeated browser polling. Together, these links support discrete controls, identified inspection jobs, and live monitoring.",
+    "images": 0
+  },
+  {
+    "paragraph": 29,
+    "style": "Heading 2",
+    "text": "I.IV Implementation Baseline and Validation Evidence",
+    "images": 0
+  },
+  {
+    "paragraph": 30,
+    "style": "Normal",
+    "text": "The implementation and test evidence are recorded in repository snapshot b5d6948, dated 18 November 2026. The hardware results are documented by acceptance files, packet captures, serial logs, and per-part CSV records. The repository progress record also reports 45 passing automated checks across host software, native C modules, and API behavior.",
+    "images": 0
+  },
+  {
+    "paragraph": 31,
+    "style": "Heading 1",
+    "text": "II System architecture and implementation",
+    "images": 0
+  },
+  {
+    "paragraph": 32,
+    "style": "Normal",
+    "text": "The system has four main components: ESP32 A for part generation, ESP32 B for inspection, a Python gateway for coordination, and a browser interface for the operator. The gateway receives identified parts over USB serial and forwards inspection jobs over TCP without changing each part ID. Figure 1 shows the arrangement used during development and acceptance testing.",
+    "images": 0
+  },
+  {
+    "paragraph": 33,
+    "style": "Normal",
+    "text": "",
+    "images": 1
+  },
+  {
+    "paragraph": 34,
+    "style": "Caption",
+    "text": "Figure 1. System architecture used for the one-laptop development and acceptance setup.",
+    "images": 0
+  },
+  {
+    "paragraph": 36,
+    "style": "Heading 2",
+    "text": "II.I Hardware and Network Configuration",
+    "images": 0
+  },
+  {
+    "paragraph": 37,
+    "style": "Normal",
+    "text": "In the six-case hardware acceptance suite, two physical ESP32 boards communicated with a gateway and browser running on one Windows laptop. A later test used a separate operator laptop on the same LAN to control batch 3319905393. That run supports the separate-operator arrangement, although the full six-case suite was not repeated from the second PC.",
+    "images": 0
+  },
+  {
+    "paragraph": 38,
+    "style": "Normal",
+    "text": "ESP32 A uses wired USB serial at 115200 baud. ESP32 B uses 2.4 GHz Wi-Fi and TCP port 9000 for inspection jobs. Its USB connection can still be used for power, Wi-Fi setup, and independent serial logging; it is not the inspection communication path. COM ports and DHCP-assigned IP addresses must be checked again after reconnecting devices.",
+    "images": 0
+  },
+  {
+    "paragraph": 39,
+    "style": "Heading 1",
+    "text": "III Batch operation and state behavior",
+    "images": 0
+  },
+  {
+    "paragraph": 40,
+    "style": "Normal",
+    "text": "Before starting a batch, the operator connects both stations and configures the target count, production cycle, inspection time, parameters N and K, and waiting-queue capacity. After the settings are validated, ESP32 A reports parts to the gateway. The gateway queues accepted parts and sends one inspection job at a time to ESP32 B. Only a completion reply with a matching identity and verdict increases the accepted or rejected total.",
+    "images": 0
+  },
+  {
+    "paragraph": 41,
+    "style": "Normal",
+    "text": "",
+    "images": 1
+  },
+  {
+    "paragraph": 42,
+    "style": "Caption",
+    "text": "Figure 2. Gateway operating states and transitions.",
+    "images": 0
+  },
+  {
+    "paragraph": 44,
+    "style": "Normal",
+    "text": "Queue capacity applies only to waiting parts; the active inspection is counted separately. If a new part arrives when the queue is full, the gateway records that it could not be admitted, withholds its acknowledgement, and enters Fault. The saved capacity-2 test demonstrates this behavior rather than normal completion. Stop aborts outstanding work, resets the inspector, and returns the system to Idle without counting unfinished parts as inspected.",
+    "images": 0
+  },
+  {
+    "paragraph": 45,
+    "style": "Normal",
+    "text": "A normal batch finishes only when produced = inspected = target, accepted + rejected = inspected, the waiting queue is empty, and no inspection remains active. ESP32 A marking its last part does not itself mean inspection is complete. If the final active inspection finishes during Paused, the batch can still complete and return to Idle.",
+    "images": 0
+  },
+  {
+    "paragraph": 46,
+    "style": "Heading 1",
+    "text": "IV Production station serial protocol",
+    "images": 0
+  },
+  {
+    "paragraph": 47,
+    "style": "Normal",
+    "text": "ESP32 A communicates with the gateway using 115200 baud, 8 data bits, no parity, and one stop bit. The Application Test Record (ATR) is carried inside SLIP frames. Its payload represents commands, part events, and status messages. Multi-byte integers use big-endian order.",
+    "images": 0
+  },
+  {
+    "paragraph": 49,
+    "style": "Normal",
+    "text": "The CRC is CRC-16/CCITT-FALSE: polynomial 0x1021, initial value 0xFFFF, no reflection, and no final XOR. SLIP uses 0xC0 to separate frames, escaping 0xC0 as 0xDB 0xDC and 0xDB as 0xDB 0xDD. Receivers check length and CRC before processing an application message. CRC catches accidental corruption but does not authenticate a sender.",
+    "images": 0
+  },
+  {
+    "paragraph": 50,
+    "style": "Heading 2",
+    "text": "IV.I Production payload definitions",
+    "images": 0
+  },
+  {
+    "paragraph": 51,
+    "style": "Normal",
+    "text": "The notation u8, u16, u32, and u64 specifies unsigned integer widths. Fields are listed in the order they are transmitted.",
+    "images": 0
+  },
+  {
+    "paragraph": 53,
+    "style": "Normal",
+    "text": "Operations are Configure = 1, Start = 2, Pause = 3, Resume = 4, and Stop = 5. Configure sends the target count in arg0 and the production cycle (milliseconds) in arg1; other operations require zero arguments. Gateway state codes are Idle = 0, Running = 1, Paused = 2, and Fault = 3. Results are OK = 0, Invalid = 1, State = 2, Stale = 3, and Conflict = 4.",
+    "images": 0
+  },
+  {
+    "paragraph": 54,
+    "style": "Normal",
+    "text": "A part is identified by boot_id, batch_id, and a 64-bit part_id. The part counter continues across batches within a boot session, and a random nonzero boot ID distinguishes restarts. Transport sequence checks reject duplicate or older frames separately from application-level duplicate handling.",
+    "images": 0
+  },
+  {
+    "paragraph": 55,
+    "style": "Heading 1",
+    "text": "V Inspection station TCP protocol",
+    "images": 0
+  },
+  {
+    "paragraph": 56,
+    "style": "Normal",
+    "text": "ESP32 B listens on TCP port 9000. Each application message begins with a two-byte unsigned big-endian length followed by 1 to 128 body bytes. B closes the connection if the length is invalid. Its buffered decoder accepts both messages split across TCP reads and multiple messages arriving together, because TCP does not preserve application message boundaries.",
+    "images": 0
+  },
+  {
+    "paragraph": 58,
+    "style": "Normal",
+    "text": "All integer fields use big-endian order. B has three local states—Idle = 0, Busy = 1, and Fault = 2—which are different from the gateway states. Reply phases are Delivery = 1, Acceptance = 2, and Completion = 3. Result codes are OK = 0, Invalid = 1, State = 2, Stale = 3, and Conflict = 4. A verdict is none = 0, PASS = 1, or FAIL = 2.",
+    "images": 0
+  },
+  {
+    "paragraph": 59,
+    "style": "Heading 2",
+    "text": "V.I Runtime inspection rule",
+    "images": 0
+  },
+  {
+    "paragraph": 60,
+    "style": "Normal",
+    "text": "FAIL if (part_id + K) mod N == 0\nPASS otherwise",
+    "images": 0
+  },
+  {
+    "paragraph": 61,
+    "style": "Normal",
+    "text": "B receives inspection_ms, N, and K in an identified Configure message, validates the values, and applies the rule after the configured inspection time. N must be positive; the firmware uses a modular calculation that avoids unsigned overflow. An active inspection blocks reconfiguration. Production and inspection durations currently accept 10 to 3,600,000 ms. The gateway stores B’s verdict rather than calculating one itself.",
+    "images": 0
+  },
+  {
+    "paragraph": 62,
+    "style": "Heading 2",
+    "text": "V.II Inspection Transaction Sequence",
+    "images": 0
+  },
+  {
+    "paragraph": 63,
+    "style": "Normal",
+    "text": "For each part, the gateway assigns a job_id while preserving part_id. B acknowledges delivery and acceptance, then sends a completion that includes the same job and part IDs and an explicit verdict. Configure and reset completions use part_id = 0 and verdict = 0. B permits one client and one outstanding command or job at a time.",
+    "images": 0
+  },
+  {
+    "paragraph": 64,
+    "style": "Normal",
+    "text": "B enables TCP_NODELAY and disables Wi-Fi power saving to avoid some buffering delays. Even so, the total service time includes communication and gateway scheduling. A successful TCP send indicates neither application acceptance nor completed inspection; those are confirmed by explicit replies.",
+    "images": 0
+  },
+  {
+    "paragraph": 65,
+    "style": "Heading 1",
+    "text": "VI Reliability and failure handling",
+    "images": 0
+  },
+  {
+    "paragraph": 66,
+    "style": "Normal",
+    "text": "The application uses identifiers and acknowledgements in addition to transport reliability. A retransmission keeps the original command or job ID and message bytes, so a device can replay its cached response instead of performing the same work again. Configure and Stop preserve the operator command ID across device links, and a part retains its ID from production through inspection.",
+    "images": 0
+  },
+  {
+    "paragraph": 68,
+    "style": "Heading 2",
+    "text": "VI.I Timeouts and bounded retries",
+    "images": 0
+  },
+  {
+    "paragraph": 70,
+    "style": "Heading 2",
+    "text": "VI.II Duplicate suppression and stale results",
+    "images": 0
+  },
+  {
+    "paragraph": 71,
+    "style": "Normal",
+    "text": "Each device accepts increasing request IDs within a boot session and keeps the most recent request and outcome in memory. A duplicate with the same content receives the cached reply; a conflicting reuse or stale ID is rejected. If the first reply is delayed, for example, the gateway can retry the same job without asking B to inspect the part again. This prevents duplicate processing only within the supported in-memory replay window.",
+    "images": 0
+  },
+  {
+    "paragraph": 72,
+    "style": "Normal",
+    "text": "Before counting a verdict, the gateway checks the device boot session, job ID, and part ID. A late result after Stop or Fault therefore cannot finish the old batch. Rebooting a station requires reconnection, and an unresolved command is reported as having an unknown outcome rather than being treated as successful. Recovery requires an explicit Stop or reset followed by fresh configuration.",
+    "images": 0
+  },
+  {
+    "paragraph": 73,
+    "style": "Normal",
+    "text": "Duplicate suppression and outstanding batch state are held in memory, so an interrupted batch cannot be recovered durably after a gateway restart. The custom TCP inspection link does not authenticate clients. Deployment therefore assumes a trusted local network and explicit reconnection and reset after an interruption.",
+    "images": 0
+  },
+  {
+    "paragraph": 74,
+    "style": "Heading 1",
+    "text": "VII Operator interface",
+    "images": 0
+  },
+  {
+    "paragraph": 75,
+    "style": "Normal",
+    "text": "The dashboard provides station connections, runtime settings, and Start, Pause, Resume, and Stop controls. It displays the system state, queue occupancy, verdict totals, recent events, and identified part results. Figures 3 and 4 document configuration and batch completion as separate views.",
+    "images": 0
+  },
+  {
+    "paragraph": 76,
+    "style": "Normal",
+    "text": "",
+    "images": 1
+  },
+  {
+    "paragraph": 77,
+    "style": "Caption",
+    "text": "Figure 3. Configuration view showing a target of 50 parts, a 200 ms production cycle, a 100 ms inspection time, N = 5, K = 0, and queue capacity 32.",
+    "images": 0
+  },
+  {
+    "paragraph": 78,
+    "style": "Normal",
+    "text": "",
+    "images": 1
+  },
+  {
+    "paragraph": 79,
+    "style": "Caption",
+    "text": "Figure 4. Completed batch 2436490721 showing 60 inspected parts, 48 accepted, 12 rejected, and no waiting or active inspection.",
+    "images": 0
+  },
+  {
+    "paragraph": 80,
+    "style": "Normal",
+    "text": "The settings view displays a target of 50, while the completion view records 60 parts. These are separate GUI observations. The completed batch satisfies 48 + 12 = 60, with all produced parts inspected and no remaining queued work.",
+    "images": 0
+  },
+  {
+    "paragraph": 81,
+    "style": "Normal",
+    "text": "HTTP commands carry action, values, and cmd_id through POST /api/command. IDs are reserved through POST /api/command-id. Duplicate commands replay cached outcomes; conflicting ID reuse is rejected. GET /api/status returns a snapshot, while /ws/status streams live updates approximately every 200 ms.",
+    "images": 0
+  },
+  {
+    "paragraph": 82,
+    "style": "Heading 1",
+    "text": "VIII Hardware acceptance results",
+    "images": 0
+  },
+  {
+    "paragraph": 83,
+    "style": "Normal",
+    "text": "All six cases in the final hardware acceptance record passed, with no WebSocket errors. They cover different production and inspection speeds, Pause and Resume, Stop and abort, queue overflow, and recovery with a changed rule. Both stations were physical ESP32 boards; the gateway and browser shared a Windows laptop. An earlier unsuccessful run is kept separately for diagnosis and is not counted below.",
+    "images": 0
+  },
+  {
+    "paragraph": 85,
+    "style": "Caption",
+    "text": "Table 1. Six recorded live hardware acceptance cases; settings follow the validation guide and outcomes come from acceptance-final/results.json.",
+    "images": 0
+  },
+  {
+    "paragraph": 86,
+    "style": "Heading 2",
+    "text": "VIII.I Validation Using a Separate Operator Workstation",
+    "images": 0
+  },
+  {
+    "paragraph": 87,
+    "style": "Normal",
+    "text": "A later run used a different operator laptop connected to the gateway over the local network. Batch 3319905393 contains 30 completed part records in its CSV, including 25 PASS and 5 FAIL verdicts. This demonstrates the separate-operator arrangement for that batch only; it is not evidence that the entire six-case suite was repeated on the second PC.",
+    "images": 0
+  },
+  {
+    "paragraph": 88,
+    "style": "Heading 2",
+    "text": "VIII.II Automated Test Coverage",
+    "images": 0
+  },
+  {
+    "paragraph": 89,
+    "style": "Normal",
+    "text": "The repository progress file reports 45 passing checks across host software, native C, and API tests. The test sources address framing, CRC, command responses, inspection rules, duplicate and stale messages, state changes, queue overflow, late results, identifier replay, and HTTP/WebSocket behavior. This is recorded test coverage, not a new automated test run for the report.",
+    "images": 0
+  },
+  {
+    "paragraph": 90,
+    "style": "Normal",
+    "text": "In each completed batch, the recorded accepted and rejected totals add up to the inspected target. The Stop and full-queue cases are intentionally incomplete: their success criterion is a clear Aborted or Fault outcome without a false completion.",
+    "images": 0
+  },
+  {
+    "paragraph": 91,
+    "style": "Heading 1",
+    "text": "IX Application plots and interpretation",
+    "images": 0
+  },
+  {
+    "paragraph": 92,
+    "style": "Normal",
+    "text": "Figure 5 uses saved final-acceptance status samples, received via WebSocket roughly every 200 ms, to compare production, inspection, and queue behavior. Exact terminal events were added to the derived plot to show final counts, while the original CSV was left unchanged. These are application traces, not network RTT, goodput, or packet-delivery benchmarks.",
+    "images": 0
+  },
+  {
+    "paragraph": 93,
+    "style": "Normal",
+    "text": "",
+    "images": 1
+  },
+  {
+    "paragraph": 94,
+    "style": "Caption",
+    "text": "Figure 5. Recorded produced, inspected, and waiting-part counts versus elapsed time for four acceptance cases.",
+    "images": 0
+  },
+  {
+    "paragraph": 95,
+    "style": "Heading 2",
+    "text": "IX.I Queue Dynamics under Different Operating Conditions",
+    "images": 0
+  },
+  {
+    "paragraph": 96,
+    "style": "Normal",
+    "text": "With a 200 ms production cycle and a 50 ms inspection setting, the sampled waiting queue still reaches three parts. This suggests that the inspection timer is not the whole service time: Wi-Fi exchange, TCP replies, and gateway scheduling also take time. A faster inspection setting therefore does not guarantee an empty queue.",
+    "images": 0
+  },
+  {
+    "paragraph": 97,
+    "style": "Normal",
+    "text": "When production is set to 80 ms and inspection to 180 ms, the sampled queue rises to seven waiting parts. Production reaches 12 first, and inspection continues until all 12 verdicts are recorded. In the Pause and Resume case, work remains held temporarily and the sampled waiting queue peaks at 14 parts.",
+    "images": 0
+  },
+  {
+    "paragraph": 98,
+    "style": "Normal",
+    "text": "With capacity set to two, the queue reaches its limit and the gateway enters Fault. The sampled trace shows four produced parts and no completed inspections. This is a successful fault-handling test, not a successful production batch: the system does not report completion for unfinished work.",
+    "images": 0
+  },
+  {
+    "paragraph": 99,
+    "style": "Heading 2",
+    "text": "IX.II Measurement Limitations",
+    "images": 0
+  },
+  {
+    "paragraph": 100,
+    "style": "Normal",
+    "text": "Queue peaks represent the highest values observed at the sampling times; shorter spikes could have occurred between updates. These short, finite runs do not establish worst-case latency or show that one network protocol is better than another. In particular, sufficiently long communication delays can still fill a bounded queue when the inspection timer is short.",
+    "images": 0
+  },
+  {
+    "paragraph": 101,
+    "style": "Heading 1",
+    "text": "X Packet and serial evidence",
+    "images": 0
+  },
+  {
+    "paragraph": 102,
+    "style": "Normal",
+    "text": "The packet evidence connects identified requests to device-side results. In the focused capture, the inspection request in frame 101 and the completion in frame 102 share job_id 235 and part_id 199; the reply carries PASS. The file contains 140 packets, of which 45 have annotations.",
+    "images": 0
+  },
+  {
+    "paragraph": 104,
+    "style": "Normal",
+    "text": "Open the annotated PCAPNG in the capture-final evidence folder in Wireshark and apply the filter below. Packet comments and packet-index.csv identify the application fields in the two frames.",
+    "images": 0
+  },
+  {
+    "paragraph": 105,
+    "style": "Normal",
+    "text": "frame.number == 101 || frame.number == 102",
+    "images": 0
+  },
+  {
+    "paragraph": 106,
+    "style": "Heading 2",
+    "text": "X.I Serial Framing and Acknowledgement Phases",
+    "images": 0
+  },
+  {
+    "paragraph": 107,
+    "style": "Normal",
+    "text": "For command 199, the A-side serial file serial-1794984534484209000.jsonl records three ATR messages with the same ID. Their phase bytes show Delivery, Acceptance, and Completion; each has test_id = 0, payload_len = 12, type = 3, and result = OK.",
+    "images": 0
+  },
+  {
+    "paragraph": 109,
+    "style": "Normal",
+    "text": "The hexadecimal values are the ATR bytes after SLIP decoding. The JSONL file also stores transmitted wire_hex records with 0xC0 delimiters, allowing the team to show both the framed serial traffic and its decoded contents. Inspection verdicts are transmitted over TCP; B’s independent serial log provides corroborating device-side records.",
+    "images": 0
+  },
+  {
+    "paragraph": 110,
+    "style": "Heading 2",
+    "text": "X.II Trace Consistency and Capture Coverage",
+    "images": 0
+  },
+  {
+    "paragraph": 111,
+    "style": "Normal",
+    "text": "The evidence-verification record reports 62 unique B-side inspection requests and 61 unique completed jobs, with a matching request for every recorded completion. It also confirms that annotation did not change the bytes in the raw PCAPNG. Cached replies can create repeated log lines, so log-line counts should not be treated as numbers of unique inspections.",
+    "images": 0
+  },
+  {
+    "paragraph": 112,
+    "style": "Heading 1",
+    "text": "XI Reproducible setup and validation",
+    "images": 0
+  },
+  {
+    "paragraph": 113,
+    "style": "Normal",
+    "text": "The documented setup uses two ESP32 boards, USB data cables, a Windows gateway PC, an operator PC, and a router with 2.4 GHz Wi-Fi. ESP32 A stays connected to the gateway through USB, while B and the operator PC must reach the gateway over the local network. The commands below run from the repository root in PowerShell; substitute the current serial ports and B’s IP address.",
+    "images": 0
+  },
+  {
+    "paragraph": 114,
+    "style": "Heading 2",
+    "text": "XI.I Firmware Build and Device Provisioning",
+    "images": 0
+  },
+  {
+    "paragraph": 115,
+    "style": "Normal",
+    "text": "python -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt\n.\\.venv\\Scripts\\python.exe -m pip install -r requirements-build.txt\n./scripts/build.ps1 -Station Production_ESP -Upload -Port A_PORT\n./scripts/build.ps1 -Station Inspection_ESP -Upload -Port B_PORT\n.\\.venv\\Scripts\\python.exe scripts/wifi_setup.py --port B_PORT",
+    "images": 0
+  },
+  {
+    "paragraph": 116,
+    "style": "Normal",
+    "text": "Check the boards before flashing: during the saved suite, A had MAC f4:2d:c9:86:f5:08 and B had MAC 3c:8a:1f:b0:4b:a8. A was observed on COM7 and later COM3. The build wrapper handles Windows ESP-IDF path restrictions. Wi-Fi credentials are provisioned locally on B rather than committed to the repository. Close any other application using the serial port.",
+    "images": 0
+  },
+  {
+    "paragraph": 117,
+    "style": "Heading 2",
+    "text": "XI.II Gateway Deployment and Batch Execution",
+    "images": 0
+  },
+  {
+    "paragraph": 118,
+    "style": "Normal",
+    "text": ".\\.venv\\Scripts\\python.exe Gateway/server.py --bind 0.0.0.0 --port 8000",
+    "images": 0
+  },
+  {
+    "paragraph": 119,
+    "style": "Normal",
+    "text": "Open http://GATEWAY_LAN_IP:8000 on the operator PC. For development on one PC, bind to 127.0.0.1 and open http://127.0.0.1:8000. Connect the stations, apply runtime settings, then start a batch and check the completion counts. An inbound rule for TCP port 8000 may be needed on the gateway PC’s private network.",
+    "images": 0
+  },
+  {
+    "paragraph": 120,
+    "style": "Heading 2",
+    "text": "XI.III Test Execution and Evidence Collection",
+    "images": 0
+  },
+  {
+    "paragraph": 121,
+    "style": "Normal",
+    "text": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements-dev.txt\n.\\.venv\\Scripts\\python.exe -m pytest -q\n.\\.venv\\Scripts\\python.exe scripts/inspection_smoke.py --host B_IP",
+    "images": 0
+  },
+  {
+    "paragraph": 122,
+    "style": "Normal",
+    "text": "Run the standalone inspection smoke test before connecting the gateway client, because B accepts one TCP client. The hardware acceptance validator connects to A through its serial port and B through its IP address. It starts, stops, and resets batches; stop the interactive gateway before using it.",
+    "images": 0
+  },
+  {
+    "paragraph": 123,
+    "style": "Normal",
+    "text": "The validation procedure covers normal completion, Pause and Resume, Stop and abort, a capacity-two queue entering Fault, and recovery after a rule change. An identified part can be traced from production through inspection to the final counts. CSV outputs, serial logs, and raw and annotated captures provide the corresponding records.",
+    "images": 0
+  },
+  {
+    "paragraph": 124,
+    "style": "Heading 1",
+    "text": "XII Conclusions and team contributions",
+    "images": 0
+  },
+  {
+    "paragraph": 125,
+    "style": "Normal",
+    "text": "We connected framed USB serial production to TCP-based inspection through a Python gateway. The implementation keeps part and command identities consistent, controls a bounded waiting queue, exposes four operating states, and records final PASS and FAIL counts from ESP32 B. The browser provides identified commands and live status.",
+    "images": 0
+  },
+  {
+    "paragraph": 126,
+    "style": "Normal",
+    "text": "Hardware tests recorded normal completion, timing differences, Pause and Resume, deliberate abort, queue-full Fault, and recovery with different inspection settings. A separate-operator run completed 30 parts, with 25 accepted and 5 rejected. These results demonstrate coordinated operation and explicit handling of incomplete work under the tested conditions.",
+    "images": 0
+  },
+  {
+    "paragraph": 127,
+    "style": "Heading 2",
+    "text": "XII.I Technical limitations",
+    "images": 0
+  },
+  {
+    "paragraph": 128,
+    "style": "Normal",
+    "text": "The current implementation uses a 10 ms minimum setting for station timing and relies on in-memory duplicate handling. A gateway restart interrupts batch tracking, the custom TCP link has no client authentication, and the recorded application traces do not establish worst-case communication latency. A bounded queue can still fill during a sufficiently long delay.",
+    "images": 0
+  },
+  {
+    "paragraph": 129,
+    "style": "Heading 2",
+    "text": "XII.II Team Responsibilities and Task Allocation",
+    "images": 0
+  },
+  {
+    "table": 0,
+    "rows": [
+      [
+        "Student name",
+        "Student ID"
+      ],
+      [
+        "Sara Ahmed Abdelrahman",
+        "23P0307"
+      ],
+      [
+        "Omar Mohamed El-Abd",
+        "23P0037"
+      ],
+      [
+        "Ali Wael Ali",
+        "23P0324"
+      ],
+      [
+        "Malak Ahmed Hassan",
+        "23P0130"
+      ],
+      [
+        "Kareem Ahmed Salah Aldeen",
+        "23P0162"
+      ]
+    ]
+  },
+  {
+    "table": 1,
+    "rows": [
+      [
+        "Implemented function",
+        "Implementation and evidence",
+        "Section"
+      ],
+      [
+        "Framed production link",
+        "USB serial with SLIP, ATR, CRC and sequence validation",
+        "IV"
+      ],
+      [
+        "Inspection link",
+        "Custom messages over TCP with a two-byte length prefix",
+        "V"
+      ],
+      [
+        "Batch coordination",
+        "Unique parts, bounded queue, four states and final counts",
+        "III and VIII"
+      ],
+      [
+        "Operator interface",
+        "Identified HTTP controls and live WebSocket status",
+        "VII"
+      ],
+      [
+        "Reliability",
+        "Acknowledgements, bounded retries, duplicate and stale protection",
+        "VI"
+      ],
+      [
+        "Working-system evidence",
+        "Hardware results, raw CSV, serial logs and annotated packet capture",
+        "VIII to X"
+      ]
+    ]
+  },
+  {
+    "table": 2,
+    "rows": [
+      [
+        "Component",
+        "Responsibility",
+        "Main source files"
+      ],
+      [
+        "ESP32 A",
+        "Generate virtual parts; apply cycle and target settings; send identified part events",
+        "Production_ESP/main/\ncontroller.c, production.c, atr.c, slip.c"
+      ],
+      [
+        "ESP32 B",
+        "Validate configuration; time inspection; compute and return PASS or FAIL",
+        "Inspection_ESP/main/\nmain.c, inspection.c"
+      ],
+      [
+        "Python gateway",
+        "Queue parts, dispatch jobs, enforce states, record verdicts and expose the API",
+        "Gateway/system.py, production_cli.py, inspection_client.py, server.py"
+      ],
+      [
+        "Operator browser",
+        "Connect stations, apply settings, issue controls and display live counts",
+        "Gateway/static/index.html"
+      ]
+    ]
+  },
+  {
+    "table": 3,
+    "rows": [
+      [
+        "State",
+        "Defined behavior"
+      ],
+      [
+        "Idle",
+        "No active production batch. Valid settings can be applied."
+      ],
+      [
+        "Running",
+        "Produce parts, admit them to the queue, dispatch inspections and record matching results."
+      ],
+      [
+        "Paused",
+        "Stop new production and queued dispatch. An inspection already active may finish."
+      ],
+      [
+        "Fault",
+        "Stop scheduling; retain an incomplete outcome; require explicit Stop or reconnect and reset."
+      ]
+    ]
+  },
+  {
+    "table": 4,
+    "rows": [
+      [
+        "ATR field",
+        "Bytes",
+        "Meaning"
+      ],
+      [
+        "test_id",
+        "2",
+        "Zero identifies production records; other values distinguish test runs"
+      ],
+      [
+        "seq",
+        "4",
+        "Transport sequence number independent of application IDs"
+      ],
+      [
+        "payload_len",
+        "2",
+        "Length of the application payload, maximum 128 bytes"
+      ],
+      [
+        "payload",
+        "Variable",
+        "Typed command, event, status, part or heartbeat"
+      ],
+      [
+        "crc16",
+        "2",
+        "CRC over the eight-byte header and payload"
+      ]
+    ]
+  },
+  {
+    "table": 5,
+    "rows": [
+      [
+        "Type",
+        "Payload fields"
+      ],
+      [
+        "1 STATUS",
+        "type:u8, state:u8, boot_id:u32, batch_id:u32, produced:u32, last_cmd_id:u32"
+      ],
+      [
+        "2 COMMAND",
+        "type:u8, boot_id:u32, cmd_id:u32, batch_id:u32, op:u8, arg0:u32, arg1:u32"
+      ],
+      [
+        "3 COMMAND_EVENT",
+        "type:u8, boot_id:u32, cmd_id:u32, phase:u8, result:u8, state:u8"
+      ],
+      [
+        "4 PART",
+        "type:u8, boot_id:u32, batch_id:u32, part_id:u64, produced_count:u32, final:u8"
+      ],
+      [
+        "5 PART_ACK",
+        "type:u8, boot_id:u32, batch_id:u32, part_id:u64"
+      ],
+      [
+        "6 HEARTBEAT",
+        "type:u8, boot_id:u32"
+      ]
+    ]
+  },
+  {
+    "table": 6,
+    "rows": [
+      [
+        "Type",
+        "Body fields in transmission order"
+      ],
+      [
+        "16 Configure",
+        "type:u8, boot:u32, cmd_id:u32, batch:u32, inspection_ms:u32, N:u32, K:u32"
+      ],
+      [
+        "17 Inspect",
+        "type:u8, boot:u32, job_id:u32, batch:u32, part_id:u64"
+      ],
+      [
+        "18 Reply",
+        "type:u8, boot:u32, cmd_or_job_id:u32, phase:u8, result:u8, verdict:u8, part_id:u64"
+      ],
+      [
+        "19 Heartbeat",
+        "type:u8, boot:u32"
+      ],
+      [
+        "20 Status",
+        "type:u8, state:u8, boot:u32, batch:u32, last_id:u32, inspection_ms:u32, N:u32, K:u32, reserved:4 zero bytes"
+      ],
+      [
+        "21 Reset or abort",
+        "type:u8, boot:u32, cmd_id:u32"
+      ]
+    ]
+  },
+  {
+    "table": 7,
+    "rows": [
+      [
+        "Event",
+        "What it establishes",
+        "What it does not establish"
+      ],
+      [
+        "Delivery",
+        "The receiving application reports arrival of the identified message.",
+        "That the request is valid or the work has finished."
+      ],
+      [
+        "Acceptance",
+        "The application validates the request and agrees to execute it.",
+        "That inspection or another requested operation has completed."
+      ],
+      [
+        "Completion",
+        "The requested operation has finished with an explicit result.",
+        "A Start completion alone does not mean the entire batch has finished."
+      ]
+    ]
+  },
+  {
+    "table": 8,
+    "rows": [
+      [
+        "Mechanism",
+        "Configured behavior"
+      ],
+      [
+        "Gateway heartbeat",
+        "Every 500 ms to the connected stations"
+      ],
+      [
+        "Device heartbeat loss",
+        "A faults during active work after 3 s; B faults during active inspection after 3 s"
+      ],
+      [
+        "Status freshness",
+        "Device status every 1 s; gateway rejects status older than 3.5 s"
+      ],
+      [
+        "A command retry",
+        "750 ms wait; at most four total transmissions"
+      ],
+      [
+        "A part retry",
+        "500 ms interval; at most four total transmissions"
+      ],
+      [
+        "B request retry",
+        "Initial retry after 750 ms; at most four total transmissions; completion deadline includes inspection duration plus 4 s"
+      ],
+      [
+        "Waiting queue",
+        "Runtime capacity 1 to 10000; overflow raises Fault"
+      ]
+    ]
+  },
+  {
+    "table": 9,
+    "rows": [
+      [
+        "Case and batch ID",
+        "Assigned settings",
+        "Recorded outcome"
+      ],
+      [
+        "Inspection faster\n2598739152",
+        "12 parts; cycle 200 ms; inspection 50 ms; N = 5, K = 0",
+        "Completed 12\n10 PASS, 2 FAIL"
+      ],
+      [
+        "Production faster\n2456410548",
+        "12 parts; cycle 80 ms; inspection 180 ms; N = 3, K = 1; capacity 16",
+        "Completed 12\n8 PASS, 4 FAIL"
+      ],
+      [
+        "Pause and resume\n3740844308",
+        "20 parts; cycle 120 ms; inspection 150 ms; N = 7, K = 3",
+        "Completed 20\n17 PASS, 3 FAIL"
+      ],
+      [
+        "Stop and abort\n3196139493",
+        "100-part target; interrupted after at least 3 parts",
+        "Returned to Idle with Aborted outcome; no late result counted"
+      ],
+      [
+        "Full queue\n1198768038",
+        "Cycle 50 ms; inspection 400 ms; waiting capacity 2",
+        "Fault reported; incomplete batch not marked complete"
+      ],
+      [
+        "Recovery with new rule\n4180833419",
+        "12 parts; cycle 180 ms; inspection 70 ms; N = 4, K = 2; capacity 16",
+        "Completed 12\n9 PASS, 3 FAIL"
+      ]
+    ]
+  },
+  {
+    "table": 10,
+    "rows": [
+      [
+        "Record",
+        "Direction or event",
+        "Identifier",
+        "Evidence"
+      ],
+      [
+        "PCAP frame 101",
+        "Gateway to B inspection request",
+        "job_id 235\npart_id 199",
+        "Request for identified inspection"
+      ],
+      [
+        "PCAP frame 102",
+        "B to gateway completion",
+        "job_id 235\npart_id 199",
+        "Explicit PASS verdict"
+      ],
+      [
+        "B serial request",
+        "inspection_request",
+        "job_id 235\nbatch 3740844308\npart_id 199",
+        "Independent B-side request log"
+      ],
+      [
+        "B serial completion",
+        "inspection_completed",
+        "job_id 235\npart_id 199",
+        "Independent B-side PASS log"
+      ]
+    ]
+  },
+  {
+    "table": 11,
+    "rows": [
+      [
+        "Sequence",
+        "Phase",
+        "ATR record in hexadecimal"
+      ],
+      [
+        "2007",
+        "Delivery",
+        "0000000007d7000c039cfe2a1b000000c70100008690"
+      ],
+      [
+        "2008",
+        "Acceptance",
+        "0000000007d8000c039cfe2a1b000000c70200008012"
+      ],
+      [
+        "2009",
+        "Completion",
+        "0000000007d9000c039cfe2a1b000000c703000019de"
+      ]
+    ]
+  },
+  {
+    "table": 12,
+    "rows": [
+      [
+        "Member name and ID",
+        "Core technical responsibilities",
+        "Validation and documentation"
+      ],
+      [
+        "Sara Ahmed Abdelrahman (23P0307)",
+        "Production station firmware; target and cycle control; ATR and CRC encoding; SLIP serial framing.",
+        "Production command and part-event tests; serial protocol specification and production setup instructions."
+      ],
+      [
+        "Omar Mohamed El-Abd (23P0037)",
+        "Inspection station firmware; TCP length-prefix parser; runtime rule configuration; timed PASS and FAIL generation.",
+        "Inspection rule and parser tests; request and verdict matching; inspection protocol documentation."
+      ],
+      [
+        "Ali Wael Ali (23P0324)",
+        "Gateway coordination; bounded queue and job dispatch; Idle, Running, Paused, and Fault behavior; batch counts and abort handling.",
+        "Queue and state integration tests; completion-count checks; architecture and batch-operation documentation."
+      ],
+      [
+        "Malak Ahmed Hassan (23P0130)",
+        "Command and job reliability; delivery, acceptance, and completion tracking; retries and timeouts; duplicate and stale-data protection.",
+        "Failure and recovery scenarios; identifier replay checks; reliability test records and state-transition documentation."
+      ],
+      [
+        "Kareem Ahmed Salah Aldeen (23P0162)",
+        "Board and network setup; automated acceptance execution; serial and packet evidence collection; CSV processing and application plots.",
+        "Cross-checking hardware and automated results; separate-operator batch verification; reproducibility instructions and technical report integration."
+      ]
+    ]
+  }
+]

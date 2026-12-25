@@ -1,0 +1,14 @@
+{"time_ns": 1798080709350100100, "monotonic_ns": 1113793873706500, "event": "rx", "atr_hex": "000000004fbd001201000a5738e6f87ac3670000001400000380156a"}
+{"time_ns": 1798080709350303600, "monotonic_ns": 1113793873908800, "event": "status", "boot_id": 173488358, "batch_id": 4168794983, "state": "IDLE", "produced": 20}
+{"time_ns": 1798080709350818900, "monotonic_ns": 1113793874424500, "event": "tx", "wire_hex": "c00000000000000005060a5738e604a9c0"}
+{"time_ns": 1798080709435154800, "monotonic_ns": 1113793958760900, "event": "tx", "wire_hex": "c00000000000010016020a5738e600000381f87ac367050000000000000000d548c0"}
+{"time_ns": 1798080709435500800, "monotonic_ns": 1113793959106300, "event": "command_requested", "cmd_id": 897, "operation": "stop", "batch_id": 4168794983}
+{"time_ns": 1798080709442499200, "monotonic_ns": 1113793966104600, "event": "rx", "atr_hex": "000000004fbe000c030a5738e600000381010000d96a"}
+{"time_ns": 1798080709442584000, "monotonic_ns": 1113793966189000, "event": "delivery", "cmd_id": 897, "result": "OK", "state": "IDLE"}
+{"time_ns": 1798080709445104200, "monotonic_ns": 1113793968709200, "event": "rx", "atr_hex": "000000004fbf000c030a5738e6000003810200002ec6"}
+{"time_ns": 1798080709445144400, "monotonic_ns": 1113793968749200, "event": "acceptance", "cmd_id": 897, "result": "OK", "state": "IDLE"}
+{"time_ns": 1798080709447891700, "monotonic_ns": 1113793971496600, "event": "rx", "atr_hex": "000000004fc0000c030a5738e600000381030000bfb3"}
+{"time_ns": 1798080709447911300, "monotonic_ns": 1113793971516100, "event": "completion", "cmd_id": 897, "result": "OK", "state": "IDLE"}
+{"time_ns": 1798080709447970100, "monotonic_ns": 1113793971575400, "event": "batch_aborted", "batch_id": 4168794983}
+{"time_ns": 1798080709448724900, "monotonic_ns": 1113793972329700, "event": "rx", "atr_hex": "000000004fc1001201000a5738e6f87ac36700000014000003813586"}
+{"time_ns": 1798080709448747000, "monotonic_ns": 1113793972351800, "event": "status", "boot_id": 173488358, "batch_id": 4168794983, "state": "IDLE", "produced": 20}

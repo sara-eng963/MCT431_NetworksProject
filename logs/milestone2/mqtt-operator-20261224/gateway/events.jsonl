@@ -1,0 +1,69 @@
+{"event": "mqtt_connected", "time_ns": 1798061811302792600, "monotonic_ns": 1094897319428400}
+{"event": "connected", "time_ns": 1798061818367803300, "monotonic_ns": 1094904384439300, "serial_port": "COM9", "host": "192.168.1.60", "port": 9000}
+{"event": "access_rejected", "time_ns": 1798061818548836400, "monotonic_ns": 1094904565471800, "source": "mqtt-broker", "reason": "Wrong username or password", "username": "operator", "client_id": "operator-bbf0df88", "address": "192.168.1.47", "topic": null}
+{"event": "access_rejected", "time_ns": 1798061818550466100, "monotonic_ns": 1094904567101500, "source": "mqtt-broker", "reason": "Wrong username or password", "username": "intruder", "client_id": "intruder-9c68dc64", "address": "192.168.1.47", "topic": null}
+{"event": "access_rejected", "time_ns": 1798061818561658000, "monotonic_ns": 1094904578293300, "source": "mqtt-broker", "reason": "Login without a username", "username": "", "client_id": "-574bb8dd", "address": "192.168.1.47", "topic": null}
+{"event": "access_rejected", "time_ns": 1798061818597076800, "monotonic_ns": 1094904613712200, "source": "mqtt-broker", "reason": "Client ID belongs to account 'production-gateway'", "username": "viewer", "client_id": "production-gateway", "address": "192.168.1.47", "topic": null}
+{"event": "access_rejected", "time_ns": 1798061818620412600, "monotonic_ns": 1094904637048000, "source": "mqtt-broker", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-e0bc644b", "address": "192.168.1.47", "topic": "mct431/operator/command"}
+{"event": "command_rejected", "time_ns": 1798061818637007400, "monotonic_ns": 1094904653642700, "source": "mqtt", "cmd_id": null, "reason": "Malformed: Invalid JSON: expected value at line 1 column 1"}
+{"event": "command_rejected", "time_ns": 1798061818640681700, "monotonic_ns": 1094904657317000, "source": "mqtt", "cmd_id": null, "reason": "Malformed: cmd_id: Field required"}
+{"event": "command_rejected", "time_ns": 1798061818644966700, "monotonic_ns": 1094904661602000, "source": "mqtt", "cmd_id": null, "reason": "Malformed: values.target: Input should be a valid integer"}
+{"event": "command_received", "time_ns": 1798061818649061900, "monotonic_ns": 1094904665697200, "source": "mqtt", "cmd_id": 33, "action": "start"}
+{"event": "command_rejected", "time_ns": 1798061818649172500, "monotonic_ns": 1094904665807800, "source": "mqtt", "cmd_id": 33, "reason": "Configure before Start", "action": "start"}
+{"event": "command_received", "time_ns": 1798061818651477000, "monotonic_ns": 1094904668113800, "source": "mqtt", "cmd_id": 34, "action": "configure"}
+{"event": "command_delivery", "time_ns": 1798061818651589100, "monotonic_ns": 1094904668224300, "cmd_id": 34, "action": "configure", "source": "mqtt"}
+{"event": "command_acceptance", "time_ns": 1798061818651619500, "monotonic_ns": 1094904668254800, "cmd_id": 34, "action": "configure", "source": "mqtt"}
+{"event": "command_completion", "time_ns": 1798061818677268300, "monotonic_ns": 1094904693903800, "cmd_id": 34, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_received", "time_ns": 1798061818680261800, "monotonic_ns": 1094904696897100, "source": "mqtt", "cmd_id": 35, "action": "start"}
+{"event": "command_delivery", "time_ns": 1798061818680393500, "monotonic_ns": 1094904697028900, "cmd_id": 35, "action": "start", "source": "mqtt"}
+{"event": "command_acceptance", "time_ns": 1798061818680430700, "monotonic_ns": 1094904697066000, "cmd_id": 35, "action": "start", "source": "mqtt"}
+{"event": "command_completion", "time_ns": 1798061818693569400, "monotonic_ns": 1094904710204900, "cmd_id": 35, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "command_received", "time_ns": 1798061818695134400, "monotonic_ns": 1094904711769800, "source": "mqtt", "cmd_id": 35, "action": "start"}
+{"event": "duplicate_suppressed", "time_ns": 1798061818695269500, "monotonic_ns": 1094904711904900, "source": "mqtt", "cmd_id": 35, "action": "start"}
+{"event": "command_received", "time_ns": 1798061818697655900, "monotonic_ns": 1094904714291300, "source": "mqtt", "cmd_id": 36, "action": "pause"}
+{"event": "command_delivery", "time_ns": 1798061818697800000, "monotonic_ns": 1094904714435300, "cmd_id": 36, "action": "pause", "source": "mqtt"}
+{"event": "command_acceptance", "time_ns": 1798061818697875900, "monotonic_ns": 1094904714511300, "cmd_id": 36, "action": "pause", "source": "mqtt"}
+{"event": "command_completion", "time_ns": 1798061818711003700, "monotonic_ns": 1094904727639200, "cmd_id": 36, "action": "pause", "phase": "completion", "state": "Paused"}
+{"event": "command_received", "time_ns": 1798061818713603300, "monotonic_ns": 1094904730238600, "source": "mqtt", "cmd_id": 37, "action": "resume"}
+{"event": "command_delivery", "time_ns": 1798061818713699300, "monotonic_ns": 1094904730334500, "cmd_id": 37, "action": "resume", "source": "mqtt"}
+{"event": "command_acceptance", "time_ns": 1798061818713722200, "monotonic_ns": 1094904730357500, "cmd_id": 37, "action": "resume", "source": "mqtt"}
+{"event": "command_completion", "time_ns": 1798061818726899500, "monotonic_ns": 1094904743535600, "cmd_id": 37, "action": "resume", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798061819028367800, "monotonic_ns": 1094905045003100, "part_id": 9, "batch_id": 4010892232, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798061819305849500, "monotonic_ns": 1094905322484600, "batch_id": 4010892232, "part_id": 9, "job_id": 38, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798061819328389100, "monotonic_ns": 1094905345024300, "part_id": 10, "batch_id": 4010892232, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798061819545317500, "monotonic_ns": 1094905561952900, "batch_id": 4010892232, "part_id": 10, "job_id": 39, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798061819628284900, "monotonic_ns": 1094905644920200, "part_id": 11, "batch_id": 4010892232, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798061819898045300, "monotonic_ns": 1094905914680600, "batch_id": 4010892232, "part_id": 11, "job_id": 40, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798061819928322200, "monotonic_ns": 1094905944957500, "part_id": 12, "batch_id": 4010892232, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798061820228437400, "monotonic_ns": 1094906245072700, "part_id": 13, "batch_id": 4010892232, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798061820259275700, "monotonic_ns": 1094906275911000, "batch_id": 4010892232, "part_id": 12, "job_id": 41, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798061820499586700, "monotonic_ns": 1094906516221900, "batch_id": 4010892232, "part_id": 13, "job_id": 42, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798061820528227000, "monotonic_ns": 1094906544862200, "part_id": 14, "batch_id": 4010892232, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798061820828388600, "monotonic_ns": 1094906845023900, "part_id": 15, "batch_id": 4010892232, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798061820846085900, "monotonic_ns": 1094906862721100, "batch_id": 4010892232, "part_id": 14, "job_id": 43, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798061821079293700, "monotonic_ns": 1094907095928900, "batch_id": 4010892232, "part_id": 15, "job_id": 44, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798061821128305500, "monotonic_ns": 1094907144940700, "part_id": 16, "batch_id": 4010892232, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798061821435397000, "monotonic_ns": 1094907452032300, "batch_id": 4010892232, "part_id": 16, "job_id": 45, "verdict": "PASS"}
+{"event": "batch_completed", "time_ns": 1798061821435426300, "monotonic_ns": 1094907452061600, "batch_id": 4010892232, "target": 8, "accepted": 6, "rejected": 2}
+{"event": "command_received", "time_ns": 1798061822727034500, "monotonic_ns": 1094908743670100, "source": "mqtt", "cmd_id": 46, "action": "configure"}
+{"event": "command_delivery", "time_ns": 1798061822727378300, "monotonic_ns": 1094908744013700, "cmd_id": 46, "action": "configure", "source": "mqtt"}
+{"event": "command_acceptance", "time_ns": 1798061822727501300, "monotonic_ns": 1094908744136900, "cmd_id": 46, "action": "configure", "source": "mqtt"}
+{"event": "command_completion", "time_ns": 1798061822815163700, "monotonic_ns": 1094908831799300, "cmd_id": 46, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_received", "time_ns": 1798061822818189800, "monotonic_ns": 1094908834825100, "source": "mqtt", "cmd_id": 47, "action": "start"}
+{"event": "command_delivery", "time_ns": 1798061822818293800, "monotonic_ns": 1094908834929100, "cmd_id": 47, "action": "start", "source": "mqtt"}
+{"event": "command_acceptance", "time_ns": 1798061822818323300, "monotonic_ns": 1094908834958600, "cmd_id": 47, "action": "start", "source": "mqtt"}
+{"event": "command_completion", "time_ns": 1798061822831410300, "monotonic_ns": 1094908848045900, "cmd_id": 47, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "command_received", "time_ns": 1798061822833698500, "monotonic_ns": 1094908850333800, "source": "mqtt", "cmd_id": 48, "action": "stop"}
+{"event": "command_delivery", "time_ns": 1798061822833799600, "monotonic_ns": 1094908850434900, "cmd_id": 48, "action": "stop", "source": "mqtt"}
+{"event": "command_acceptance", "time_ns": 1798061822833836500, "monotonic_ns": 1094908850471800, "cmd_id": 48, "action": "stop", "source": "mqtt"}
+{"event": "command_completion", "time_ns": 1798061822860684100, "monotonic_ns": 1094908877319700, "cmd_id": 48, "action": "stop", "phase": "completion", "state": "Idle"}
+{"event": "access_rejected", "time_ns": 1798061843261885500, "monotonic_ns": 1094929278520900, "source": "mqtt-broker", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-bdadafa4", "address": "192.168.1.47", "topic": "mct431/operator/command-id"}
+{"event": "command_received", "time_ns": 1798061843596081200, "monotonic_ns": 1094929612716600, "source": "mqtt", "cmd_id": 50, "action": "start"}
+{"event": "command_rejected", "time_ns": 1798061843596188600, "monotonic_ns": 1094929612824000, "source": "mqtt", "cmd_id": 50, "reason": "Configure before Start", "action": "start"}
+{"event": "fault", "time_ns": 1798063971836131100, "monotonic_ns": 1097057852767600, "reason": "Inspector status is stale", "batch_id": 2580104336}
+{"event": "access_rejected", "time_ns": 1798064474315026200, "monotonic_ns": 1097558838631200, "source": "mqtt-broker", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-47547907", "address": "192.168.1.47", "topic": "mct431/operator/command-id"}
+{"event": "access_rejected", "time_ns": 1798064486188400700, "monotonic_ns": 1097570712005600, "source": "mqtt-broker", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-3db76e95", "address": "192.168.1.47", "topic": "mct431/operator/command-id"}
+{"event": "command_received", "time_ns": 1798064495154400700, "monotonic_ns": 1097579678005700, "source": "mqtt", "cmd_id": 51, "action": "configure"}
+{"event": "command_rejected", "time_ns": 1798064495154631800, "monotonic_ns": 1097579678236900, "source": "mqtt", "cmd_id": 51, "reason": "Configure only while Idle", "action": "configure"}
+{"event": "command_received", "time_ns": 1798064509216300000, "monotonic_ns": 1097593739905200, "source": "mqtt", "cmd_id": 52, "action": "start"}
+{"event": "command_rejected", "time_ns": 1798064509216412500, "monotonic_ns": 1097593740017500, "source": "mqtt", "cmd_id": 52, "reason": "Configure before Start", "action": "start"}

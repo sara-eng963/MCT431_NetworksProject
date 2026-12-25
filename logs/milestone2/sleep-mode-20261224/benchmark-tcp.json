@@ -1,0 +1,33 @@
+[
+  {
+    "test": "B also sleeps when no gateway is connected",
+    "passed": true,
+    "time_ns": 1798086218337292800
+  },
+  {
+    "test": "The tcp benchmark wakes B and completes",
+    "passed": true,
+    "time_ns": 1798086270550193600,
+    "on_time": 500,
+    "median_ms": 10.455400000000001,
+    "total_s": 48.2,
+    "error": null
+  },
+  {
+    "test": "The mqtt-q1 benchmark wakes B and completes",
+    "passed": true,
+    "time_ns": 1798086339366301400,
+    "on_time": 500,
+    "median_ms": 15.08275,
+    "total_s": 45.8,
+    "error": null
+  },
+  {
+    "test": "B sends no packet while it sleeps",
+    "passed": true,
+    "time_ns": 1798086360131688200,
+    "sleeps_checked": 2,
+    "packets_while_asleep": 0,
+    "packets_in_total": 2098
+  }
+]

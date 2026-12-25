@@ -1,0 +1,57 @@
+{"event": "mqtt_connected", "time_ns": 1798064788977132600, "monotonic_ns": 1097873500738100}
+{"event": "connected", "time_ns": 1798064801780847800, "monotonic_ns": 1097886304452800, "serial_port": "COM9", "host": "192.168.1.60", "port": 9000}
+{"event": "command_delivery", "time_ns": 1798064802124980200, "monotonic_ns": 1097886648585300, "cmd_id": 50, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798064802125053300, "monotonic_ns": 1097886648658300, "cmd_id": 50, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798064802212050800, "monotonic_ns": 1097886735655800, "cmd_id": 50, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798064802975049000, "monotonic_ns": 1097887498654000, "cmd_id": 51, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798064802975090700, "monotonic_ns": 1097887498695500, "cmd_id": 51, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798064802988383400, "monotonic_ns": 1097887511988600, "cmd_id": 51, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "command_rejected", "time_ns": 1798064803129138900, "monotonic_ns": 1097887652743900, "source": "http", "cmd_id": null, "action": "mode", "reason": "Stop the batch before changing mode"}
+{"event": "part_queued", "time_ns": 1798064803188505000, "monotonic_ns": 1097887712109900, "part_id": 17, "batch_id": 1609707381, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798064803310666900, "monotonic_ns": 1097887834271800, "batch_id": 1609707381, "part_id": 17, "job_id": 52, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798064803388391700, "monotonic_ns": 1097887911996500, "part_id": 18, "batch_id": 1609707381, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798064803560773100, "monotonic_ns": 1097888084377900, "batch_id": 1609707381, "part_id": 18, "job_id": 53, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798064803588444600, "monotonic_ns": 1097888112049500, "part_id": 19, "batch_id": 1609707381, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798064803788760900, "monotonic_ns": 1097888312365700, "part_id": 20, "batch_id": 1609707381, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798064803814016900, "monotonic_ns": 1097888337621700, "batch_id": 1609707381, "part_id": 19, "job_id": 54, "verdict": "FAIL"}
+{"event": "inspection_completed", "time_ns": 1798064803930338600, "monotonic_ns": 1097888453943500, "batch_id": 1609707381, "part_id": 20, "job_id": 55, "verdict": "PASS"}
+{"event": "batch_completed", "time_ns": 1798064803930375200, "monotonic_ns": 1097888453980400, "batch_id": 1609707381, "target": 4, "accepted": 3, "rejected": 1}
+{"event": "mode_changed", "time_ns": 1798064804604308900, "monotonic_ns": 1097889127914100, "mode": "benchmark"}
+{"event": "command_rejected", "time_ns": 1798064804798492300, "monotonic_ns": 1097889322097400, "source": "http", "cmd_id": 56, "action": "start", "reason": "Switch to Production mode first"}
+{"event": "benchmark_started", "time_ns": 1798064804876121900, "monotonic_ns": 1097889399727000, "protocol": "usb-serial", "payload_bytes": 64, "rate": 50, "faults": true}
+{"event": "benchmark_completed", "time_ns": 1798064816631308300, "monotonic_ns": 1097901154913700, "protocol": "usb-serial", "payload_bytes": 64, "rate": 50, "faults": true, "sent": 498, "on_time": 498, "late": 0, "lost": 0, "median_ms": 16.024250000000002, "p95_ms": 16.4252, "jitter_ms": 0.14815734406438633, "goodput_bytes_s": 3109.345077510757, "invalid": 0, "duplicates": 1, "recovery_s": 0.2696585, "test_id": 41923, "folder": "20261224-002644-usb-serial-064B-50pps-fault"}
+{"event": "benchmark_started", "time_ns": 1798064816631370800, "monotonic_ns": 1097901154975600, "protocol": "tcp", "payload_bytes": 64, "rate": 50, "faults": true}
+{"event": "benchmark_completed", "time_ns": 1798064828319567300, "monotonic_ns": 1097912843172700, "protocol": "tcp", "payload_bytes": 64, "rate": 50, "faults": true, "sent": 498, "on_time": 498, "late": 0, "lost": 0, "median_ms": 5.7471499999999995, "p95_ms": 15.2599, "jitter_ms": 3.438075855130785, "goodput_bytes_s": 3112.432827377456, "invalid": 0, "duplicates": 1, "recovery_s": 0.260646, "test_id": 27427, "folder": "20261224-002656-tcp-064B-50pps-fault"}
+{"event": "benchmark_started", "time_ns": 1798064828319663900, "monotonic_ns": 1097912843268700, "protocol": "udp", "payload_bytes": 64, "rate": 50, "faults": true}
+{"event": "benchmark_completed", "time_ns": 1798064840083590300, "monotonic_ns": 1097924607195500, "protocol": "udp", "payload_bytes": 64, "rate": 50, "faults": true, "sent": 498, "on_time": 498, "late": 0, "lost": 0, "median_ms": 4.6608, "p95_ms": 11.5804, "jitter_ms": 2.6291665995975855, "goodput_bytes_s": 3113.791797882399, "invalid": 0, "duplicates": 1, "recovery_s": 0.2573849, "test_id": 30618, "folder": "20261224-002708-udp-064B-50pps-fault"}
+{"event": "benchmark_started", "time_ns": 1798064840083647700, "monotonic_ns": 1097924607252500, "protocol": "mqtt-q0", "payload_bytes": 64, "rate": 50, "faults": true}
+{"event": "benchmark_completed", "time_ns": 1798064852036472100, "monotonic_ns": 1097936560077400, "protocol": "mqtt-q0", "payload_bytes": 64, "rate": 50, "faults": true, "sent": 498, "on_time": 498, "late": 0, "lost": 0, "median_ms": 11.25055, "p95_ms": 18.8486, "jitter_ms": 2.867475050301811, "goodput_bytes_s": 3071.4793435449164, "invalid": 0, "duplicates": 1, "recovery_s": 0.397066, "test_id": 52556, "folder": "20261224-002720-mqtt-q0-064B-50pps-fault"}
+{"event": "benchmark_started", "time_ns": 1798064852036532400, "monotonic_ns": 1097936560137200, "protocol": "mqtt-q1", "payload_bytes": 64, "rate": 50, "faults": true}
+{"event": "benchmark_completed", "time_ns": 1798064864011764200, "monotonic_ns": 1097948535369900, "protocol": "mqtt-q1", "payload_bytes": 64, "rate": 50, "faults": true, "sent": 498, "on_time": 498, "late": 0, "lost": 0, "median_ms": 13.15775, "p95_ms": 20.3486, "jitter_ms": 3.1198531187122738, "goodput_bytes_s": 3067.7239919289755, "invalid": 0, "duplicates": 1, "recovery_s": 0.411236, "test_id": 41592, "folder": "20261224-002732-mqtt-q1-064B-50pps-fault"}
+{"event": "benchmark_started", "time_ns": 1798064864011827100, "monotonic_ns": 1097948535431900, "protocol": "modbus-tcp", "payload_bytes": 64, "rate": 50, "faults": true}
+{"event": "benchmark_completed", "time_ns": 1798064875717584500, "monotonic_ns": 1097960241190100, "protocol": "modbus-tcp", "payload_bytes": 64, "rate": 50, "faults": true, "sent": 498, "on_time": 498, "late": 0, "lost": 0, "median_ms": 7.8992, "p95_ms": 17.7176, "jitter_ms": 3.8619173038229375, "goodput_bytes_s": 3110.805097285276, "invalid": 0, "duplicates": 1, "recovery_s": 0.2649979, "test_id": 44196, "folder": "20261224-002744-modbus-tcp-064B-50pps-fault"}
+{"event": "benchmark_started", "time_ns": 1798064876141592100, "monotonic_ns": 1097960665197400, "protocol": "tcp", "payload_bytes": 64, "rate": 50, "faults": false}
+{"event": "benchmark_stopped", "time_ns": 1798064878178211600, "monotonic_ns": 1097962701816800, "protocol": "tcp", "payload_bytes": 64, "rate": 50, "faults": false, "reason": "Stopped by the operator"}
+{"event": "mode_changed", "time_ns": 1798064878626877400, "monotonic_ns": 1097963150482700, "mode": "production"}
+{"event": "connected", "time_ns": 1798064878783866300, "monotonic_ns": 1097963307471500, "serial_port": "COM9", "host": "192.168.1.60", "port": 9000}
+{"event": "command_delivery", "time_ns": 1798064879039194000, "monotonic_ns": 1097963562798900, "cmd_id": 58, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798064879039235300, "monotonic_ns": 1097963562840100, "cmd_id": 58, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798064879108479000, "monotonic_ns": 1097963632084100, "cmd_id": 58, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798064879271702800, "monotonic_ns": 1097963795307900, "cmd_id": 59, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798064879271819600, "monotonic_ns": 1097963795424600, "cmd_id": 59, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798064879285035600, "monotonic_ns": 1097963808640600, "cmd_id": 59, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "command_rejected", "time_ns": 1798064879456603900, "monotonic_ns": 1097963980208900, "source": "http", "cmd_id": null, "action": "mode", "reason": "Stop the batch before changing mode"}
+{"event": "part_queued", "time_ns": 1798064879486521600, "monotonic_ns": 1097964010126500, "part_id": 21, "batch_id": 4085310311, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798064879686537600, "monotonic_ns": 1097964210142400, "part_id": 22, "batch_id": 4085310311, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798064879687374600, "monotonic_ns": 1097964210979400, "batch_id": 4085310311, "part_id": 21, "job_id": 60, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798064879799314500, "monotonic_ns": 1097964322919400, "batch_id": 4085310311, "part_id": 22, "job_id": 61, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798064879886521900, "monotonic_ns": 1097964410126800, "part_id": 23, "batch_id": 4085310311, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798064880060044600, "monotonic_ns": 1097964583649400, "batch_id": 4085310311, "part_id": 23, "job_id": 62, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798064880086631500, "monotonic_ns": 1097964610236400, "part_id": 24, "batch_id": 4085310311, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798064880302234100, "monotonic_ns": 1097964825838900, "batch_id": 4085310311, "part_id": 24, "job_id": 63, "verdict": "PASS"}
+{"event": "batch_completed", "time_ns": 1798064880302264400, "monotonic_ns": 1097964825869200, "batch_id": 4085310311, "target": 4, "accepted": 3, "rejected": 1}
+{"event": "mode_changed", "time_ns": 1798064918963449400, "monotonic_ns": 1098003487055300, "mode": "benchmark"}
+{"event": "benchmark_started", "time_ns": 1798064919055727400, "monotonic_ns": 1098003579332500, "protocol": "tcp", "payload_bytes": 64, "rate": 50, "faults": false}
+{"event": "benchmark_completed", "time_ns": 1798064930594855000, "monotonic_ns": 1098015118460700, "protocol": "tcp", "payload_bytes": 64, "rate": 50, "faults": false, "sent": 500, "on_time": 500, "late": 0, "lost": 0, "median_ms": 5.6297999999999995, "p95_ms": 12.602, "jitter_ms": 2.7996148296593186, "goodput_bytes_s": 3204.2203426977744, "invalid": 0, "duplicates": 0, "recovery_s": null, "test_id": 919, "folder": "20261224-002839-tcp-064B-50pps-normal"}
+{"event": "mode_changed", "time_ns": 1798064931106362400, "monotonic_ns": 1098015629967400, "mode": "production"}
+{"event": "connected", "time_ns": 1798064931790842600, "monotonic_ns": 1098016314447500, "serial_port": "COM9", "host": "192.168.1.60", "port": 9000}

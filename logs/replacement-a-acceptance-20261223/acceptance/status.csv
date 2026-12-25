@@ -1,0 +1,96 @@
+case,monotonic_ns,batch_id,state,produced,inspected,accepted,rejected,waiting,inflight,outcome
+setup,1072900188022600,0,Idle,0,0,0,0,0,,No batch
+setup,1072900404003500,0,Idle,0,0,0,0,0,,No batch
+setup,1072900608357700,0,Idle,0,0,0,0,0,,No batch
+setup,1072900813031800,0,Idle,0,0,0,0,0,,No batch
+setup,1072901020720900,0,Idle,0,0,0,0,0,,No batch
+inspection_faster,1072901228727500,0,Idle,0,0,0,0,0,,Ready to configure
+inspection_faster,1072901439931100,638582277,Running,0,0,0,0,0,,In progress
+inspection_faster,1072901646852500,638582277,Running,1,0,0,0,0,36,In progress
+inspection_faster,1072901849235900,638582277,Running,2,1,1,0,0,37,In progress
+inspection_faster,1072902057444000,638582277,Running,3,2,2,0,0,38,In progress
+inspection_faster,1072902267653300,638582277,Running,4,3,3,0,0,39,In progress
+inspection_faster,1072902483584500,638582277,Running,5,4,4,0,0,40,In progress
+inspection_faster,1072902692737700,638582277,Running,6,5,4,1,0,41,In progress
+inspection_faster,1072902901826100,638582277,Running,7,6,5,1,0,42,In progress
+inspection_faster,1072903104763700,638582277,Running,8,7,6,1,0,43,In progress
+inspection_faster,1072903305208600,638582277,Running,9,9,8,1,0,,In progress
+inspection_faster,1072903507262600,638582277,Running,10,10,8,2,0,,In progress
+inspection_faster,1072903715198300,638582277,Running,11,11,9,2,0,,In progress
+inspection_faster,1072903923943700,638582277,Idle,12,12,10,2,0,,Completed
+production_faster_with_room,1072904126806100,3009995894,Running,0,0,0,0,0,,In progress
+production_faster_with_room,1072904332094600,3009995894,Running,2,0,0,0,1,48,In progress
+production_faster_with_room,1072904543873200,3009995894,Running,5,1,1,0,3,49,In progress
+production_faster_with_room,1072904747023300,3009995894,Running,7,2,2,0,4,50,In progress
+production_faster_with_room,1072904957101800,3009995894,Running,10,3,2,1,6,51,In progress
+production_faster_with_room,1072905172596900,3009995894,Running,12,4,3,1,7,52,In progress
+production_faster_with_room,1072905386593100,3009995894,Running,12,5,4,1,6,53,In progress
+production_faster_with_room,1072905591168500,3009995894,Running,12,6,4,2,5,54,In progress
+production_faster_with_room,1072905798333600,3009995894,Running,12,7,5,2,4,55,In progress
+production_faster_with_room,1072906005362400,3009995894,Running,12,8,6,2,3,56,In progress
+production_faster_with_room,1072906219731900,3009995894,Running,12,9,6,3,2,57,In progress
+production_faster_with_room,1072906427455900,3009995894,Running,12,10,7,3,1,58,In progress
+production_faster_with_room,1072906634306100,3009995894,Running,12,11,8,3,0,59,In progress
+pause_resume,1072906840487700,3009995894,Idle,12,12,8,4,0,,Completed
+pause_resume,1072907049062600,1516171953,Running,0,0,0,0,0,,In progress
+pause_resume,1072907261965700,1516171953,Running,2,0,0,0,1,60,In progress
+pause_resume,1072907470763600,1516171953,Paused,3,1,0,1,1,61,In progress
+pause_resume,1072907678886200,1516171953,Paused,3,2,1,1,1,,In progress
+pause_resume,1072907885044400,1516171953,Paused,3,2,1,1,1,,In progress
+pause_resume,1072908088730600,1516171953,Paused,3,2,1,1,1,,In progress
+pause_resume,1072908289148500,1516171953,Running,4,2,1,1,1,62,In progress
+pause_resume,1072908490103700,1516171953,Running,6,3,2,1,2,63,In progress
+pause_resume,1072908705130800,1516171953,Running,7,4,3,1,2,64,In progress
+pause_resume,1072908917965800,1516171953,Running,9,6,5,1,2,66,In progress
+pause_resume,1072909126924000,1516171953,Running,11,7,6,1,3,67,In progress
+pause_resume,1072909336538000,1516171953,Running,13,8,6,2,4,68,In progress
+pause_resume,1072909538628900,1516171953,Running,14,9,7,2,4,69,In progress
+pause_resume,1072909747147400,1516171953,Running,16,10,8,2,5,70,In progress
+pause_resume,1072909957691900,1516171953,Running,18,11,9,2,6,71,In progress
+pause_resume,1072910171440100,1516171953,Running,20,13,11,2,6,73,In progress
+pause_resume,1072910372069100,1516171953,Running,20,14,12,2,5,74,In progress
+pause_resume,1072910577149200,1516171953,Running,20,15,12,3,4,75,In progress
+pause_resume,1072910780279300,1516171953,Running,20,16,13,3,3,76,In progress
+pause_resume,1072910991415500,1516171953,Running,20,17,14,3,2,77,In progress
+pause_resume,1072911201331900,1516171953,Running,20,18,15,3,1,78,In progress
+pause_resume,1072911406279800,1516171953,Idle,20,20,17,3,0,,Completed
+stop_aborts,1072911620650900,3912168349,Running,0,0,0,0,0,,In progress
+stop_aborts,1072911824416500,3912168349,Running,2,0,0,0,1,80,In progress
+stop_aborts,1072912038391600,3912168349,Idle,3,1,1,0,0,,Aborted
+stop_aborts,1072912248975400,3912168349,Idle,3,1,1,0,0,,Aborted
+queue_full_fault,1072912453003200,3912168349,Idle,3,1,1,0,0,,Aborted
+queue_full_fault,1072912661783800,2138069555,Running,3,0,0,0,2,83,In progress
+queue_full_fault,1072912877414400,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072913080687200,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072913287117600,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072913494021700,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072913702140600,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072913916284000,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072914124511500,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072914336114900,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072914542582100,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072914751291800,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072914958353800,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072915168715300,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072915379462900,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072915590100400,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072915804268500,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072916006721100,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072916209717900,2138069555,Fault,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072916419682300,2138069555,Paused,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072916621494300,2138069555,Paused,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072916825292000,2138069555,Paused,4,0,0,0,2,83,Fault — batch incomplete
+queue_full_fault,1072917036197300,2138069555,Paused,4,0,0,0,2,83,Fault — batch incomplete
+recovered_batch_new_rule,1072917241085300,2138069555,Idle,4,0,0,0,0,,Aborted
+recovered_batch_new_rule,1072917448412400,1029794383,Running,0,0,0,0,0,,In progress
+recovered_batch_new_rule,1072917653664400,1029794383,Running,1,1,1,0,0,,In progress
+recovered_batch_new_rule,1072917858683000,1029794383,Running,3,2,2,0,1,,In progress
+recovered_batch_new_rule,1072918069331800,1029794383,Running,4,3,3,0,0,90,In progress
+recovered_batch_new_rule,1072918283465100,1029794383,Running,5,4,3,1,0,91,In progress
+recovered_batch_new_rule,1072918489307700,1029794383,Running,6,5,4,1,0,92,In progress
+recovered_batch_new_rule,1072918702057800,1029794383,Running,7,6,5,1,0,93,In progress
+recovered_batch_new_rule,1072918904237700,1029794383,Running,8,7,6,1,0,94,In progress
+recovered_batch_new_rule,1072919106197000,1029794383,Running,9,9,7,2,0,,In progress
+recovered_batch_new_rule,1072919315655100,1029794383,Running,11,10,8,2,0,97,In progress
+recovered_batch_new_rule,1072919522878300,1029794383,Running,12,11,9,2,0,98,In progress
+recovered_batch_new_rule,1072919734355200,1029794383,Idle,12,12,9,3,0,,Completed

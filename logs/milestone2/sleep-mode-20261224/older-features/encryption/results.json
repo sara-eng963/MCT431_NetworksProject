@@ -1,0 +1,59 @@
+[
+  {
+    "test": "Unencrypted command is refused",
+    "passed": true,
+    "time_ns": 1798086760454953300,
+    "closed_after_s": 0.0
+  },
+  {
+    "test": "Silent stranger learns nothing and is disconnected",
+    "passed": true,
+    "time_ns": 1798086765494050400,
+    "closed_after_s": 5.0
+  },
+  {
+    "test": "Wrong key is refused",
+    "passed": true,
+    "time_ns": 1798086765514398200
+  },
+  {
+    "test": "Replaying a recorded session does nothing",
+    "passed": true,
+    "time_ns": 1798086766756246800,
+    "recorded_bytes": 327,
+    "answer_bytes": 51
+  },
+  {
+    "test": "One changed bit ends the connection",
+    "passed": true,
+    "time_ns": 1798086768084957900,
+    "gateway_saw": "ConnectionError"
+  },
+  {
+    "test": "Gateway connects with encryption",
+    "passed": true,
+    "time_ns": 1798086769280814500,
+    "answer": null
+  },
+  {
+    "test": "Batch over encrypted TCP, all verdicts correct",
+    "passed": true,
+    "time_ns": 1798086777467949400,
+    "parts": 20,
+    "outcome": "Completed"
+  },
+  {
+    "test": "Every job was answered",
+    "passed": true,
+    "time_ns": 1798086777479197800,
+    "median_ms": 8.5,
+    "slowest_ms": 16.6
+  },
+  {
+    "test": "No inspection message is readable in the capture",
+    "passed": true,
+    "time_ns": 1798086778854074500,
+    "messages_checked": 142,
+    "captured_bytes": 8074
+  }
+]

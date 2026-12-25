@@ -1,0 +1,41 @@
+[
+  {
+    "test": "B was reset halfway through the update",
+    "passed": true,
+    "time_ns": 1798086851299323300,
+    "sent": 529408,
+    "size": 1046912
+  },
+  {
+    "test": "B updates itself to 1.4.0 without USB",
+    "passed": false,
+    "time_ns": 1798086851299378600,
+    "running": {
+      "version": "1.3.3",
+      "slot": 0,
+      "returned": false
+    },
+    "sent_s": null,
+    "total_s": 71.0,
+    "message": "ESP32 B did not prove that it has the same key. Run scripts/setup_relay.py with B on USB, or close the other gateway that is using B"
+  },
+  {
+    "test": "B confirms the new firmware after the gateway's contact",
+    "passed": false,
+    "time_ns": 1798086851299405400
+  },
+  {
+    "test": "The gateway is connected and Idle",
+    "passed": false,
+    "time_ns": 1798086851299411800,
+    "fault": "ESP32 B did not prove that it has the same key. Run scripts/setup_relay.py with B on USB, or close the other gateway that is using B"
+  },
+  {
+    "test": "A batch of 20 is correct afterwards",
+    "passed": false,
+    "time_ns": 1798086851342086200,
+    "parts": 20,
+    "outcome": "Fault \u2014 batch incomplete",
+    "fault": "ESP32 B did not prove that it has the same key. Run scripts/setup_relay.py with B on USB, or close the other gateway that is using B"
+  }
+]

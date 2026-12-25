@@ -1,0 +1,126 @@
+{
+  "six_cases_pass": true,
+  "sampled_case_peaks": {
+    "inspection_faster": 3,
+    "production_faster_with_room": 7,
+    "setup": 0,
+    "stop_aborts": 1,
+    "pause_resume": 14,
+    "recovered_batch_new_rule": 0,
+    "queue_full_fault": 2
+  },
+  "batch_3319905393": [
+    {
+      "file": "logs\\milestone1-20261118\\batch-3319905393.csv",
+      "rows": 30,
+      "pass": 25,
+      "fail": 5
+    }
+  ],
+  "batch_2436490721": [
+    {
+      "file": "logs\\milestone1-1795036146090865700\\batch-2436490721.csv",
+      "rows": 60,
+      "pass": 48,
+      "fail": 12
+    }
+  ],
+  "hex_examples": [
+    {
+      "sequence": 2007,
+      "valid_crc": true,
+      "test_id": 0,
+      "payload_len": 12,
+      "fields": [
+        3,
+        2633902619,
+        199,
+        1,
+        0,
+        0
+      ],
+      "present_in_serial_file": true
+    },
+    {
+      "sequence": 2008,
+      "valid_crc": true,
+      "test_id": 0,
+      "payload_len": 12,
+      "fields": [
+        3,
+        2633902619,
+        199,
+        2,
+        0,
+        0
+      ],
+      "present_in_serial_file": true
+    },
+    {
+      "sequence": 2009,
+      "valid_crc": true,
+      "test_id": 0,
+      "payload_len": 12,
+      "fields": [
+        3,
+        2633902619,
+        199,
+        3,
+        0,
+        0
+      ],
+      "present_in_serial_file": true
+    }
+  ],
+  "serial_counts": {
+    "requests": 62,
+    "completions": 61,
+    "all_matched": true
+  },
+  "job235": {
+    "request": {
+      "received_time_ns": 1794984543432838700,
+      "received_monotonic_ns": 424660523275500,
+      "event": "inspection_request",
+      "job_id": 235,
+      "batch_id": 3740844308,
+      "part_id": "199"
+    },
+    "completion": {
+      "received_time_ns": 1794984543439811300,
+      "received_monotonic_ns": 424660530247700,
+      "event": "inspection_completed",
+      "job_id": 235,
+      "part_id": "199",
+      "verdict": "PASS"
+    }
+  },
+  "packet_count": 140,
+  "annotation_preserves_packets": true,
+  "packet_example": [
+    {
+      "frame_number": "101",
+      "direction": "gateway \u2192 B",
+      "type": "Inspection request",
+      "identifier": "235",
+      "part_id": "199",
+      "verdict": ""
+    },
+    {
+      "frame_number": "102",
+      "direction": "B \u2192 gateway",
+      "type": "Completion",
+      "identifier": "235",
+      "part_id": "199",
+      "verdict": "PASS"
+    }
+  ],
+  "message_sizes": {
+    "configure": 25,
+    "inspect": 21,
+    "reply": 20,
+    "status": 30,
+    "heartbeat": 5,
+    "reset": 9
+  }
+}

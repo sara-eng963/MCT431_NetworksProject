@@ -1,0 +1,779 @@
+{"event": "sign_in_refused", "time_ns": 1798092471033332200, "monotonic_ns": 1125555556937900, "source": "http", "address": "127.0.0.1", "reason": "The username or password is not correct"}
+{"event": "signed_in", "time_ns": 1798092472194951200, "monotonic_ns": 1125556718556600, "source": "http", "address": "127.0.0.1"}
+{"event": "fault", "time_ns": 1798092480286599800, "monotonic_ns": 1125564810205000, "reason": "could not open port 'COM9': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)", "batch_id": 0}
+{"event": "signed_in", "time_ns": 1798092753255296000, "monotonic_ns": 1125837778901900, "source": "http", "address": "127.0.0.1"}
+{"event": "mode_changed", "time_ns": 1798092757160337000, "monotonic_ns": 1125841683942300, "mode": "benchmark"}
+{"event": "benchmark_started", "time_ns": 1798092765127840000, "monotonic_ns": 1125849651445300, "protocol": "usb-serial", "payload_bytes": 64, "rate": 50, "faults": false}
+{"event": "benchmark_completed", "time_ns": 1798092776548540700, "monotonic_ns": 1125861072146000, "protocol": "usb-serial", "payload_bytes": 64, "rate": 50, "faults": false, "sent": 500, "on_time": 500, "late": 0, "lost": 0, "median_ms": 15.9764, "p95_ms": 16.3662, "jitter_ms": 0.1330965931863727, "goodput_bytes_s": 3201.189113708178, "invalid": 0, "duplicates": 0, "recovery_s": null, "test_id": 26018, "folder": "20261224-081245-usb-serial-064B-50pps-normal"}
+{"event": "mode_changed", "time_ns": 1798092870431050500, "monotonic_ns": 1125954954655700, "mode": "production"}
+{"event": "fault", "time_ns": 1798093077470189500, "monotonic_ns": 1126161993794700, "reason": "could not open port 'COM9': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)", "batch_id": 0}
+{"event": "fault", "time_ns": 1798093153626968700, "monotonic_ns": 1126238150574400, "reason": "[WinError 10061] No connection could be made because the target machine actively refused it", "batch_id": 0}
+{"event": "signed_in", "time_ns": 1798093202649307800, "monotonic_ns": 1126287172913500, "source": "http", "address": "127.0.0.1"}
+{"event": "sleep_settings", "time_ns": 1798093218482541500, "monotonic_ns": 1126303006146500, "idle_s": 30, "sensor_failed": false}
+{"event": "fault", "time_ns": 1798094166056162900, "monotonic_ns": 1127250579768100, "reason": "could not open port 'COM9': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)", "batch_id": 0}
+{"event": "signed_in", "time_ns": 1798094258169404200, "monotonic_ns": 1127342693009700, "source": "http", "address": "127.0.0.1"}
+{"event": "fault", "time_ns": 1798094263691485400, "monotonic_ns": 1127348215090900, "reason": "timed out", "batch_id": 0}
+{"event": "connected", "time_ns": 1798094264219942900, "monotonic_ns": 1127348743548400, "serial_port": "COM3", "host": "172.20.10.4", "port": 9000, "link": "tcp"}
+{"event": "command_delivery", "time_ns": 1798094275195394600, "monotonic_ns": 1127359718999700, "cmd_id": 2, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094275195435600, "monotonic_ns": 1127359719040400, "cmd_id": 2, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094275268344300, "monotonic_ns": 1127359791949100, "cmd_id": 2, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094275275018600, "monotonic_ns": 1127359798623600, "cmd_id": 3, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094275275058300, "monotonic_ns": 1127359798663000, "cmd_id": 3, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094275288176200, "monotonic_ns": 1127359811781200, "cmd_id": 3, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094276292965100, "monotonic_ns": 1127360816570200, "part_id": 1, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094276959033300, "monotonic_ns": 1127361482638200, "batch_id": 3358108639, "part_id": 1, "job_id": 4, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094277292536100, "monotonic_ns": 1127361816141000, "part_id": 2, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094277945671800, "monotonic_ns": 1127362469276700, "batch_id": 3358108639, "part_id": 2, "job_id": 5, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094278292445500, "monotonic_ns": 1127362816050300, "part_id": 3, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094278969172900, "monotonic_ns": 1127363492777700, "batch_id": 3358108639, "part_id": 3, "job_id": 6, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094279292641500, "monotonic_ns": 1127363816246500, "part_id": 4, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094279959157400, "monotonic_ns": 1127364482762200, "batch_id": 3358108639, "part_id": 4, "job_id": 7, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094280292359000, "monotonic_ns": 1127364815963800, "part_id": 5, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094280966298000, "monotonic_ns": 1127365489902800, "batch_id": 3358108639, "part_id": 5, "job_id": 8, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094281292424300, "monotonic_ns": 1127365816029200, "part_id": 6, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094281987283900, "monotonic_ns": 1127366510888600, "batch_id": 3358108639, "part_id": 6, "job_id": 9, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094282292277400, "monotonic_ns": 1127366815882100, "part_id": 7, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094283005213200, "monotonic_ns": 1127367528817900, "batch_id": 3358108639, "part_id": 7, "job_id": 10, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094283292383000, "monotonic_ns": 1127367815987900, "part_id": 8, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094283940885500, "monotonic_ns": 1127368464490300, "batch_id": 3358108639, "part_id": 8, "job_id": 11, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094284292510700, "monotonic_ns": 1127368816115600, "part_id": 9, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094284987145100, "monotonic_ns": 1127369510749800, "batch_id": 3358108639, "part_id": 9, "job_id": 12, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094285292429500, "monotonic_ns": 1127369816034400, "part_id": 10, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094286025938000, "monotonic_ns": 1127370549542900, "batch_id": 3358108639, "part_id": 10, "job_id": 13, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094286292410400, "monotonic_ns": 1127370816015200, "part_id": 11, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094286924441600, "monotonic_ns": 1127371448046400, "batch_id": 3358108639, "part_id": 11, "job_id": 14, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094287292297500, "monotonic_ns": 1127371815902300, "part_id": 12, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094287966490000, "monotonic_ns": 1127372490094800, "batch_id": 3358108639, "part_id": 12, "job_id": 15, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094288292168200, "monotonic_ns": 1127372815773000, "part_id": 13, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094289009196600, "monotonic_ns": 1127373532801400, "batch_id": 3358108639, "part_id": 13, "job_id": 16, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094289292287900, "monotonic_ns": 1127373815892700, "part_id": 14, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094289914333400, "monotonic_ns": 1127374437938200, "batch_id": 3358108639, "part_id": 14, "job_id": 17, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094290292177800, "monotonic_ns": 1127374815782600, "part_id": 15, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094290957539400, "monotonic_ns": 1127375481144400, "batch_id": 3358108639, "part_id": 15, "job_id": 18, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094291292128700, "monotonic_ns": 1127375815733600, "part_id": 16, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094291973774200, "monotonic_ns": 1127376497379100, "batch_id": 3358108639, "part_id": 16, "job_id": 19, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094292292492600, "monotonic_ns": 1127376816097500, "part_id": 17, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094293005783100, "monotonic_ns": 1127377529388000, "batch_id": 3358108639, "part_id": 17, "job_id": 20, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094293292028500, "monotonic_ns": 1127377815633300, "part_id": 18, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094293915660900, "monotonic_ns": 1127378439265700, "batch_id": 3358108639, "part_id": 18, "job_id": 21, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094294292125700, "monotonic_ns": 1127378815730500, "part_id": 19, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094294964092300, "monotonic_ns": 1127379487697100, "batch_id": 3358108639, "part_id": 19, "job_id": 22, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094295292006900, "monotonic_ns": 1127379815611700, "part_id": 20, "batch_id": 3358108639, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094296009968100, "monotonic_ns": 1127380533572900, "batch_id": 3358108639, "part_id": 20, "job_id": 23, "verdict": "FAIL"}
+{"event": "batch_completed", "time_ns": 1798094296009999300, "monotonic_ns": 1127380533604200, "batch_id": 3358108639, "target": 20, "accepted": 16, "rejected": 4}
+{"event": "command_delivery", "time_ns": 1798094305379282800, "monotonic_ns": 1127389902888000, "cmd_id": 24, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094305379358700, "monotonic_ns": 1127389902963800, "cmd_id": 24, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094305447944500, "monotonic_ns": 1127389971549400, "cmd_id": 24, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094307197376000, "monotonic_ns": 1127391720981000, "cmd_id": 25, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094307197415700, "monotonic_ns": 1127391721020600, "cmd_id": 25, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094307210583200, "monotonic_ns": 1127391734188300, "cmd_id": 25, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094307611763700, "monotonic_ns": 1127392135368600, "part_id": 21, "batch_id": 1199644724, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798094308011723700, "monotonic_ns": 1127392535328600, "part_id": 22, "batch_id": 1199644724, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798094308411674800, "monotonic_ns": 1127392935279700, "part_id": 23, "batch_id": 1199644724, "waiting": 2}
+{"event": "inspection_completed", "time_ns": 1798094308546310900, "monotonic_ns": 1127393069916000, "batch_id": 1199644724, "part_id": 21, "job_id": 26, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094308811855100, "monotonic_ns": 1127393335460000, "part_id": 24, "batch_id": 1199644724, "waiting": 2}
+{"event": "part_queued", "time_ns": 1798094309211627600, "monotonic_ns": 1127393735232400, "part_id": 25, "batch_id": 1199644724, "waiting": 3}
+{"event": "inspection_completed", "time_ns": 1798094309471294600, "monotonic_ns": 1127393994899500, "batch_id": 1199644724, "part_id": 22, "job_id": 27, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094309611611300, "monotonic_ns": 1127394135216100, "part_id": 26, "batch_id": 1199644724, "waiting": 3}
+{"event": "part_queued", "time_ns": 1798094310011640800, "monotonic_ns": 1127394535245700, "part_id": 27, "batch_id": 1199644724, "waiting": 4}
+{"event": "inspection_completed", "time_ns": 1798094310395981800, "monotonic_ns": 1127394919586700, "batch_id": 1199644724, "part_id": 23, "job_id": 28, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094310411703300, "monotonic_ns": 1127394935308200, "part_id": 28, "batch_id": 1199644724, "waiting": 4}
+{"event": "part_queued", "time_ns": 1798094310811696700, "monotonic_ns": 1127395335301500, "part_id": 29, "batch_id": 1199644724, "waiting": 5}
+{"event": "part_queued", "time_ns": 1798094311211538100, "monotonic_ns": 1127395735142900, "part_id": 30, "batch_id": 1199644724, "waiting": 6}
+{"event": "inspection_completed", "time_ns": 1798094311313999200, "monotonic_ns": 1127395837604000, "batch_id": 1199644724, "part_id": 24, "job_id": 29, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094311611847400, "monotonic_ns": 1127396135452300, "part_id": 31, "batch_id": 1199644724, "waiting": 6}
+{"event": "part_queued", "time_ns": 1798094312011584500, "monotonic_ns": 1127396535189300, "part_id": 32, "batch_id": 1199644724, "waiting": 7}
+{"event": "inspection_completed", "time_ns": 1798094312244554600, "monotonic_ns": 1127396768159500, "batch_id": 1199644724, "part_id": 25, "job_id": 30, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094312411631400, "monotonic_ns": 1127396935236200, "part_id": 33, "batch_id": 1199644724, "waiting": 7}
+{"event": "part_queued", "time_ns": 1798094312811614300, "monotonic_ns": 1127397335219400, "part_id": 34, "batch_id": 1199644724, "waiting": 8}
+{"event": "inspection_completed", "time_ns": 1798094313176633400, "monotonic_ns": 1127397700238400, "batch_id": 1199644724, "part_id": 26, "job_id": 31, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094313211596100, "monotonic_ns": 1127397735201000, "part_id": 35, "batch_id": 1199644724, "waiting": 8}
+{"event": "command_delivery", "time_ns": 1798094313385144400, "monotonic_ns": 1127397908749500, "cmd_id": 33, "action": "pause", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094313385204100, "monotonic_ns": 1127397908809100, "cmd_id": 33, "action": "pause", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094313398363500, "monotonic_ns": 1127397921968700, "cmd_id": 33, "action": "pause", "phase": "completion", "state": "Paused"}
+{"event": "inspection_completed", "time_ns": 1798094314098070900, "monotonic_ns": 1127398621675700, "batch_id": 1199644724, "part_id": 27, "job_id": 32, "verdict": "PASS"}
+{"event": "command_delivery", "time_ns": 1798094316730380200, "monotonic_ns": 1127401253985400, "cmd_id": 34, "action": "resume", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094316730437500, "monotonic_ns": 1127401254042400, "cmd_id": 34, "action": "resume", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094316743649100, "monotonic_ns": 1127401267254400, "cmd_id": 34, "action": "resume", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094317141437100, "monotonic_ns": 1127401665041900, "part_id": 36, "batch_id": 1199644724, "waiting": 8}
+{"event": "part_queued", "time_ns": 1798094317541430100, "monotonic_ns": 1127402065034900, "part_id": 37, "batch_id": 1199644724, "waiting": 9}
+{"event": "inspection_completed", "time_ns": 1798094317744034900, "monotonic_ns": 1127402267639900, "batch_id": 1199644724, "part_id": 28, "job_id": 35, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094317941457800, "monotonic_ns": 1127402465062700, "part_id": 38, "batch_id": 1199644724, "waiting": 9}
+{"event": "part_queued", "time_ns": 1798094318341393100, "monotonic_ns": 1127402864997800, "part_id": 39, "batch_id": 1199644724, "waiting": 10}
+{"event": "inspection_completed", "time_ns": 1798094318675005600, "monotonic_ns": 1127403198610400, "batch_id": 1199644724, "part_id": 29, "job_id": 36, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094318741458300, "monotonic_ns": 1127403265063100, "part_id": 40, "batch_id": 1199644724, "waiting": 10}
+{"event": "sleep_settings", "time_ns": 1798094319072631500, "monotonic_ns": 1127403596236700, "idle_s": 30, "sensor_failed": true}
+{"event": "fault", "time_ns": 1798094319146493000, "monotonic_ns": 1127403670098100, "reason": "The sensor of ESP32 B failed, so B went to sleep", "batch_id": 1199644724}
+{"event": "inspector_asleep", "time_ns": 1798094319152051100, "monotonic_ns": 1127403675657100, "reason": "The sensor of ESP32 B failed, so B went to sleep"}
+{"event": "inspector_back", "time_ns": 1798094336289954900, "monotonic_ns": 1127420813560000}
+{"event": "inspector_asleep", "time_ns": 1798094336345389100, "monotonic_ns": 1127420868994800, "reason": "The sensor of ESP32 B failed, so B went to sleep"}
+{"event": "sleep_settings", "time_ns": 1798094344783485600, "monotonic_ns": 1127429307091000, "idle_s": 30, "sensor_failed": false}
+{"event": "command_delivery", "time_ns": 1798094348320273500, "monotonic_ns": 1127432843879000, "cmd_id": 38, "action": "stop", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094348320382300, "monotonic_ns": 1127432843987300, "cmd_id": 38, "action": "stop", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094353739584500, "monotonic_ns": 1127438263189800, "cmd_id": 38, "action": "stop", "phase": "completion", "state": "Idle"}
+{"event": "inspector_asleep", "time_ns": 1798094383734656800, "monotonic_ns": 1127468258262000, "reason": "ESP32 B went to sleep because nothing happened"}
+{"event": "command_delivery", "time_ns": 1798094397597123200, "monotonic_ns": 1127482120728400, "cmd_id": 39, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094397597192900, "monotonic_ns": 1127482120797800, "cmd_id": 39, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094416263921100, "monotonic_ns": 1127500787526300, "cmd_id": 39, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094416272152200, "monotonic_ns": 1127500795757200, "cmd_id": 40, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094416272197600, "monotonic_ns": 1127500795802500, "cmd_id": 40, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094416285918900, "monotonic_ns": 1127500809523800, "cmd_id": 40, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094416688898200, "monotonic_ns": 1127501212503000, "part_id": 41, "batch_id": 449602767, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798094417088879600, "monotonic_ns": 1127501612484400, "part_id": 42, "batch_id": 449602767, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798094417488825800, "monotonic_ns": 1127502012430600, "part_id": 43, "batch_id": 449602767, "waiting": 2}
+{"event": "inspection_completed", "time_ns": 1798094417652272500, "monotonic_ns": 1127502175877600, "batch_id": 449602767, "part_id": 41, "job_id": 41, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094417888842000, "monotonic_ns": 1127502412446800, "part_id": 44, "batch_id": 449602767, "waiting": 2}
+{"event": "part_queued", "time_ns": 1798094418288798300, "monotonic_ns": 1127502812403000, "part_id": 45, "batch_id": 449602767, "waiting": 3}
+{"event": "inspection_completed", "time_ns": 1798094418586878200, "monotonic_ns": 1127503110483000, "batch_id": 449602767, "part_id": 42, "job_id": 42, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094418688822300, "monotonic_ns": 1127503212427100, "part_id": 46, "batch_id": 449602767, "waiting": 3}
+{"event": "part_queued", "time_ns": 1798094419088835000, "monotonic_ns": 1127503612440000, "part_id": 47, "batch_id": 449602767, "waiting": 4}
+{"event": "part_queued", "time_ns": 1798094419488744900, "monotonic_ns": 1127504012349700, "part_id": 48, "batch_id": 449602767, "waiting": 5}
+{"event": "inspection_completed", "time_ns": 1798094419505889500, "monotonic_ns": 1127504029494300, "batch_id": 449602767, "part_id": 43, "job_id": 43, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094419888751400, "monotonic_ns": 1127504412356200, "part_id": 49, "batch_id": 449602767, "waiting": 5}
+{"event": "part_queued", "time_ns": 1798094420288739000, "monotonic_ns": 1127504812343800, "part_id": 50, "batch_id": 449602767, "waiting": 6}
+{"event": "inspection_completed", "time_ns": 1798094420435899400, "monotonic_ns": 1127504959504200, "batch_id": 449602767, "part_id": 44, "job_id": 44, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094420688751500, "monotonic_ns": 1127505212356400, "part_id": 51, "batch_id": 449602767, "waiting": 6}
+{"event": "part_queued", "time_ns": 1798094421088760300, "monotonic_ns": 1127505612365100, "part_id": 52, "batch_id": 449602767, "waiting": 7}
+{"event": "inspection_completed", "time_ns": 1798094421366124400, "monotonic_ns": 1127505889729100, "batch_id": 449602767, "part_id": 45, "job_id": 45, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094421488883600, "monotonic_ns": 1127506012488400, "part_id": 53, "batch_id": 449602767, "waiting": 7}
+{"event": "part_queued", "time_ns": 1798094421888859000, "monotonic_ns": 1127506412463800, "part_id": 54, "batch_id": 449602767, "waiting": 8}
+{"event": "part_queued", "time_ns": 1798094422288782300, "monotonic_ns": 1127506812387100, "part_id": 55, "batch_id": 449602767, "waiting": 9}
+{"event": "inspection_completed", "time_ns": 1798094422295200900, "monotonic_ns": 1127506818805700, "batch_id": 449602767, "part_id": 46, "job_id": 46, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094422688855700, "monotonic_ns": 1127507212460500, "part_id": 56, "batch_id": 449602767, "waiting": 9}
+{"event": "part_queued", "time_ns": 1798094423088670700, "monotonic_ns": 1127507612275500, "part_id": 57, "batch_id": 449602767, "waiting": 10}
+{"event": "inspection_completed", "time_ns": 1798094423233518800, "monotonic_ns": 1127507757123700, "batch_id": 449602767, "part_id": 47, "job_id": 47, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094423488662700, "monotonic_ns": 1127508012267500, "part_id": 58, "batch_id": 449602767, "waiting": 10}
+{"event": "part_queued", "time_ns": 1798094423888667300, "monotonic_ns": 1127508412272200, "part_id": 59, "batch_id": 449602767, "waiting": 11}
+{"event": "inspection_completed", "time_ns": 1798094424165975700, "monotonic_ns": 1127508689580600, "batch_id": 449602767, "part_id": 48, "job_id": 48, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094424288653500, "monotonic_ns": 1127508812258300, "part_id": 60, "batch_id": 449602767, "waiting": 11}
+{"event": "inspection_completed", "time_ns": 1798094425099127100, "monotonic_ns": 1127509622731900, "batch_id": 449602767, "part_id": 49, "job_id": 49, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094426026655500, "monotonic_ns": 1127510550260300, "batch_id": 449602767, "part_id": 50, "job_id": 50, "verdict": "FAIL"}
+{"event": "inspection_completed", "time_ns": 1798094426966513500, "monotonic_ns": 1127511490118300, "batch_id": 449602767, "part_id": 51, "job_id": 51, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094427896164600, "monotonic_ns": 1127512419769400, "batch_id": 449602767, "part_id": 52, "job_id": 52, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094428825232500, "monotonic_ns": 1127513348837400, "batch_id": 449602767, "part_id": 53, "job_id": 53, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094429744702300, "monotonic_ns": 1127514268307200, "batch_id": 449602767, "part_id": 54, "job_id": 54, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094430680034000, "monotonic_ns": 1127515203638800, "batch_id": 449602767, "part_id": 55, "job_id": 55, "verdict": "FAIL"}
+{"event": "inspection_completed", "time_ns": 1798094431605091900, "monotonic_ns": 1127516128696700, "batch_id": 449602767, "part_id": 56, "job_id": 56, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094432534018900, "monotonic_ns": 1127517057623800, "batch_id": 449602767, "part_id": 57, "job_id": 57, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094433465927700, "monotonic_ns": 1127517989532700, "batch_id": 449602767, "part_id": 58, "job_id": 58, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094434396149100, "monotonic_ns": 1127518919753800, "batch_id": 449602767, "part_id": 59, "job_id": 59, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094435317318500, "monotonic_ns": 1127519840923300, "batch_id": 449602767, "part_id": 60, "job_id": 60, "verdict": "FAIL"}
+{"event": "batch_completed", "time_ns": 1798094435317349100, "monotonic_ns": 1127519840954000, "batch_id": 449602767, "target": 20, "accepted": 16, "rejected": 4}
+{"event": "inspector_asleep", "time_ns": 1798094465193904600, "monotonic_ns": 1127549717509800, "reason": "ESP32 B went to sleep because nothing happened"}
+{"event": "command_delivery", "time_ns": 1798094465335719800, "monotonic_ns": 1127549859324800, "cmd_id": 61, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094465335765000, "monotonic_ns": 1127549859369800, "cmd_id": 61, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094498409420100, "monotonic_ns": 1127582933025700, "cmd_id": 61, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094498409575400, "monotonic_ns": 1127582933180500, "cmd_id": 62, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094498409727500, "monotonic_ns": 1127582933332800, "cmd_id": 62, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094498440059900, "monotonic_ns": 1127582963665200, "cmd_id": 62, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094498440168200, "monotonic_ns": 1127582963773500, "cmd_id": 63, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094498440293100, "monotonic_ns": 1127582963898400, "cmd_id": 63, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094498454037800, "monotonic_ns": 1127582977643000, "cmd_id": 63, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094498956645600, "monotonic_ns": 1127583480250400, "part_id": 61, "batch_id": 2614261507, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798094499456769600, "monotonic_ns": 1127583980374500, "part_id": 62, "batch_id": 2614261507, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798094499956655800, "monotonic_ns": 1127584480260500, "part_id": 63, "batch_id": 2614261507, "waiting": 2}
+{"event": "inspection_completed", "time_ns": 1798094500085250900, "monotonic_ns": 1127584608855700, "batch_id": 2614261507, "part_id": 61, "job_id": 64, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094500456728600, "monotonic_ns": 1127584980333500, "part_id": 64, "batch_id": 2614261507, "waiting": 2}
+{"event": "part_queued", "time_ns": 1798094500956720000, "monotonic_ns": 1127585480324900, "part_id": 65, "batch_id": 2614261507, "waiting": 3}
+{"event": "inspection_completed", "time_ns": 1798094501128629100, "monotonic_ns": 1127585652234000, "batch_id": 2614261507, "part_id": 62, "job_id": 65, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094501456647100, "monotonic_ns": 1127585980251900, "part_id": 66, "batch_id": 2614261507, "waiting": 3}
+{"event": "command_delivery", "time_ns": 1798094501571737700, "monotonic_ns": 1127586095342700, "cmd_id": 67, "action": "pause", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094501571778100, "monotonic_ns": 1127586095382900, "cmd_id": 67, "action": "pause", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094501585076000, "monotonic_ns": 1127586108681100, "cmd_id": 67, "action": "pause", "phase": "completion", "state": "Paused"}
+{"event": "inspection_completed", "time_ns": 1798094502337243000, "monotonic_ns": 1127586860847800, "batch_id": 2614261507, "part_id": 63, "job_id": 66, "verdict": "FAIL"}
+{"event": "command_delivery", "time_ns": 1798094503805427600, "monotonic_ns": 1127588329032600, "cmd_id": 68, "action": "resume", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094503805472200, "monotonic_ns": 1127588329077100, "cmd_id": 68, "action": "resume", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094503818567400, "monotonic_ns": 1127588342172500, "cmd_id": 68, "action": "resume", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094504316691900, "monotonic_ns": 1127588840296900, "part_id": 67, "batch_id": 2614261507, "waiting": 3}
+{"event": "part_queued", "time_ns": 1798094504816555900, "monotonic_ns": 1127589340160700, "part_id": 68, "batch_id": 2614261507, "waiting": 4}
+{"event": "inspection_completed", "time_ns": 1798094504867569100, "monotonic_ns": 1127589391174000, "batch_id": 2614261507, "part_id": 64, "job_id": 69, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094505316518500, "monotonic_ns": 1127589840123200, "part_id": 69, "batch_id": 2614261507, "waiting": 4}
+{"event": "part_queued", "time_ns": 1798094505816617200, "monotonic_ns": 1127590340222100, "part_id": 70, "batch_id": 2614261507, "waiting": 5}
+{"event": "inspection_completed", "time_ns": 1798094505884287100, "monotonic_ns": 1127590407891900, "batch_id": 2614261507, "part_id": 65, "job_id": 70, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094506314844100, "monotonic_ns": 1127590838448900, "part_id": 71, "batch_id": 2614261507, "waiting": 5}
+{"event": "part_queued", "time_ns": 1798094506816651400, "monotonic_ns": 1127591340256300, "part_id": 72, "batch_id": 2614261507, "waiting": 6}
+{"event": "inspection_completed", "time_ns": 1798094506915544900, "monotonic_ns": 1127591439149900, "batch_id": 2614261507, "part_id": 66, "job_id": 71, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094507316480500, "monotonic_ns": 1127591840085300, "part_id": 73, "batch_id": 2614261507, "waiting": 6}
+{"event": "part_queued", "time_ns": 1798094507816897700, "monotonic_ns": 1127592340502600, "part_id": 74, "batch_id": 2614261507, "waiting": 7}
+{"event": "inspection_completed", "time_ns": 1798094507950107300, "monotonic_ns": 1127592473712100, "batch_id": 2614261507, "part_id": 67, "job_id": 72, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094508316781200, "monotonic_ns": 1127592840386100, "part_id": 75, "batch_id": 2614261507, "waiting": 7}
+{"event": "part_queued", "time_ns": 1798094508816804600, "monotonic_ns": 1127593340409500, "part_id": 76, "batch_id": 2614261507, "waiting": 8}
+{"event": "inspection_completed", "time_ns": 1798094508992858300, "monotonic_ns": 1127593516463200, "batch_id": 2614261507, "part_id": 68, "job_id": 73, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094509317130100, "monotonic_ns": 1127593840735000, "part_id": 77, "batch_id": 2614261507, "waiting": 8}
+{"event": "part_queued", "time_ns": 1798094509816436700, "monotonic_ns": 1127594340041500, "part_id": 78, "batch_id": 2614261507, "waiting": 9}
+{"event": "inspection_completed", "time_ns": 1798094510015640400, "monotonic_ns": 1127594539245400, "batch_id": 2614261507, "part_id": 69, "job_id": 74, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094510316383600, "monotonic_ns": 1127594839988400, "part_id": 79, "batch_id": 2614261507, "waiting": 9}
+{"event": "part_queued", "time_ns": 1798094510816376100, "monotonic_ns": 1127595339980900, "part_id": 80, "batch_id": 2614261507, "waiting": 10}
+{"event": "inspection_completed", "time_ns": 1798094511044311600, "monotonic_ns": 1127595567916400, "batch_id": 2614261507, "part_id": 70, "job_id": 75, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094511316363800, "monotonic_ns": 1127595839968600, "part_id": 81, "batch_id": 2614261507, "waiting": 10}
+{"event": "fault", "time_ns": 1798094511816350500, "monotonic_ns": 1127596339955300, "reason": "Inspection queue full; documented policy is Fault", "batch_id": 2614261507}
+{"event": "command_delivery", "time_ns": 1798094539400205500, "monotonic_ns": 1127623923810600, "cmd_id": 77, "action": "stop", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094539400266000, "monotonic_ns": 1127623923870800, "cmd_id": 77, "action": "stop", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094540160514600, "monotonic_ns": 1127624684120100, "cmd_id": 77, "action": "stop", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094549413244500, "monotonic_ns": 1127633936849500, "cmd_id": 78, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094549413296600, "monotonic_ns": 1127633936901400, "cmd_id": 78, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094549528398700, "monotonic_ns": 1127634052003900, "cmd_id": 78, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094551932982200, "monotonic_ns": 1127636456587100, "cmd_id": 79, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094551933022500, "monotonic_ns": 1127636456627300, "cmd_id": 79, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094551946257800, "monotonic_ns": 1127636469862900, "cmd_id": 79, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094552445377400, "monotonic_ns": 1127636968982300, "part_id": 83, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094552775648800, "monotonic_ns": 1127637299253700, "batch_id": 2339530628, "part_id": 83, "job_id": 80, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094552945352700, "monotonic_ns": 1127637468957600, "part_id": 84, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094553286530800, "monotonic_ns": 1127637810135600, "batch_id": 2339530628, "part_id": 84, "job_id": 81, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094553445294700, "monotonic_ns": 1127637968899600, "part_id": 85, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094553873331100, "monotonic_ns": 1127638396936100, "batch_id": 2339530628, "part_id": 85, "job_id": 82, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094553945324400, "monotonic_ns": 1127638468929200, "part_id": 86, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094554343967100, "monotonic_ns": 1127638867571900, "batch_id": 2339530628, "part_id": 86, "job_id": 83, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094554445395900, "monotonic_ns": 1127638969000800, "part_id": 87, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094554797735300, "monotonic_ns": 1127639321340200, "batch_id": 2339530628, "part_id": 87, "job_id": 84, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094554945319700, "monotonic_ns": 1127639468924600, "part_id": 88, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094555337526500, "monotonic_ns": 1127639861131200, "batch_id": 2339530628, "part_id": 88, "job_id": 85, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094555445411500, "monotonic_ns": 1127639969016400, "part_id": 89, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094555803917400, "monotonic_ns": 1127640327522200, "batch_id": 2339530628, "part_id": 89, "job_id": 86, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094555945379300, "monotonic_ns": 1127640468984200, "part_id": 90, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094556333916500, "monotonic_ns": 1127640857521400, "batch_id": 2339530628, "part_id": 90, "job_id": 87, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094556445266400, "monotonic_ns": 1127640968871300, "part_id": 91, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094556794508000, "monotonic_ns": 1127641318112800, "batch_id": 2339530628, "part_id": 91, "job_id": 88, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094556945188300, "monotonic_ns": 1127641468793200, "part_id": 92, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094557334106700, "monotonic_ns": 1127641857711500, "batch_id": 2339530628, "part_id": 92, "job_id": 89, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094557445182700, "monotonic_ns": 1127641968787600, "part_id": 93, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094557794340300, "monotonic_ns": 1127642317945200, "batch_id": 2339530628, "part_id": 93, "job_id": 90, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094557942624600, "monotonic_ns": 1127642466229400, "part_id": 94, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094558342555400, "monotonic_ns": 1127642866160200, "batch_id": 2339530628, "part_id": 94, "job_id": 91, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094558443079500, "monotonic_ns": 1127642966684300, "part_id": 95, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094558814341000, "monotonic_ns": 1127643337945800, "batch_id": 2339530628, "part_id": 95, "job_id": 92, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094558945123700, "monotonic_ns": 1127643468728600, "part_id": 96, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094559357661700, "monotonic_ns": 1127643881266500, "batch_id": 2339530628, "part_id": 96, "job_id": 93, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094559445227300, "monotonic_ns": 1127643968832200, "part_id": 97, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094559803572200, "monotonic_ns": 1127644327177100, "batch_id": 2339530628, "part_id": 97, "job_id": 94, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094559945657900, "monotonic_ns": 1127644469263000, "part_id": 98, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094560354299000, "monotonic_ns": 1127644877903800, "batch_id": 2339530628, "part_id": 98, "job_id": 95, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094560445319400, "monotonic_ns": 1127644968924200, "part_id": 99, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094560805222800, "monotonic_ns": 1127645328827600, "batch_id": 2339530628, "part_id": 99, "job_id": 96, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094560945099500, "monotonic_ns": 1127645468704400, "part_id": 100, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094561383565700, "monotonic_ns": 1127645907170700, "batch_id": 2339530628, "part_id": 100, "job_id": 97, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094561445178800, "monotonic_ns": 1127645968783700, "part_id": 101, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094561835124300, "monotonic_ns": 1127646358729100, "batch_id": 2339530628, "part_id": 101, "job_id": 98, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094561945092000, "monotonic_ns": 1127646468696900, "part_id": 102, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094562375427000, "monotonic_ns": 1127646899031800, "batch_id": 2339530628, "part_id": 102, "job_id": 99, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094562445082400, "monotonic_ns": 1127646968687300, "part_id": 103, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094562837232900, "monotonic_ns": 1127647360837900, "batch_id": 2339530628, "part_id": 103, "job_id": 100, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094562945026400, "monotonic_ns": 1127647468631300, "part_id": 104, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094563265838400, "monotonic_ns": 1127647789443400, "batch_id": 2339530628, "part_id": 104, "job_id": 101, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094563445022700, "monotonic_ns": 1127647968627600, "part_id": 105, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094563853721800, "monotonic_ns": 1127648377326600, "batch_id": 2339530628, "part_id": 105, "job_id": 102, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094563944940500, "monotonic_ns": 1127648468545300, "part_id": 106, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094564287669100, "monotonic_ns": 1127648811273900, "batch_id": 2339530628, "part_id": 106, "job_id": 103, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094564445020400, "monotonic_ns": 1127648968625200, "part_id": 107, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094564764339300, "monotonic_ns": 1127649287944300, "batch_id": 2339530628, "part_id": 107, "job_id": 104, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094564945002800, "monotonic_ns": 1127649468607700, "part_id": 108, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094565274572400, "monotonic_ns": 1127649798177200, "batch_id": 2339530628, "part_id": 108, "job_id": 105, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094565444962000, "monotonic_ns": 1127649968566800, "part_id": 109, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094565867705100, "monotonic_ns": 1127650391309900, "batch_id": 2339530628, "part_id": 109, "job_id": 106, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094565944907300, "monotonic_ns": 1127650468512100, "part_id": 110, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094566263839000, "monotonic_ns": 1127650787443900, "batch_id": 2339530628, "part_id": 110, "job_id": 107, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094566444999600, "monotonic_ns": 1127650968604400, "part_id": 111, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094566900419000, "monotonic_ns": 1127651424023700, "batch_id": 2339530628, "part_id": 111, "job_id": 108, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094566944944700, "monotonic_ns": 1127651468549600, "part_id": 112, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094567262838100, "monotonic_ns": 1127651786442900, "batch_id": 2339530628, "part_id": 112, "job_id": 109, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094567445023900, "monotonic_ns": 1127651968628700, "part_id": 113, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094567867803900, "monotonic_ns": 1127652391408800, "batch_id": 2339530628, "part_id": 113, "job_id": 110, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094567946202100, "monotonic_ns": 1127652469807000, "part_id": 114, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094568277850400, "monotonic_ns": 1127652801455200, "batch_id": 2339530628, "part_id": 114, "job_id": 111, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094568445098000, "monotonic_ns": 1127652968702800, "part_id": 115, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094568869398700, "monotonic_ns": 1127653393003500, "batch_id": 2339530628, "part_id": 115, "job_id": 112, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094568944954000, "monotonic_ns": 1127653468558900, "part_id": 116, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094569283876100, "monotonic_ns": 1127653807480900, "batch_id": 2339530628, "part_id": 116, "job_id": 113, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094569444940900, "monotonic_ns": 1127653968545800, "part_id": 117, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094569763927100, "monotonic_ns": 1127654287531900, "batch_id": 2339530628, "part_id": 117, "job_id": 114, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094569945053900, "monotonic_ns": 1127654468658900, "part_id": 118, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094570295131500, "monotonic_ns": 1127654818736500, "batch_id": 2339530628, "part_id": 118, "job_id": 115, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094570444858900, "monotonic_ns": 1127654968463800, "part_id": 119, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094570765481900, "monotonic_ns": 1127655289086900, "batch_id": 2339530628, "part_id": 119, "job_id": 116, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094570945012100, "monotonic_ns": 1127655468617000, "part_id": 120, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094571293408200, "monotonic_ns": 1127655817013000, "batch_id": 2339530628, "part_id": 120, "job_id": 117, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094571445285300, "monotonic_ns": 1127655968890400, "part_id": 121, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094571778851100, "monotonic_ns": 1127656302455900, "batch_id": 2339530628, "part_id": 121, "job_id": 118, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094571944804200, "monotonic_ns": 1127656468409000, "part_id": 122, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094572327134300, "monotonic_ns": 1127656850739200, "batch_id": 2339530628, "part_id": 122, "job_id": 119, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094572444799100, "monotonic_ns": 1127656968404000, "part_id": 123, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094572784479200, "monotonic_ns": 1127657308084000, "batch_id": 2339530628, "part_id": 123, "job_id": 120, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094572944796400, "monotonic_ns": 1127657468401300, "part_id": 124, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094573263851100, "monotonic_ns": 1127657787456200, "batch_id": 2339530628, "part_id": 124, "job_id": 121, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094573444853600, "monotonic_ns": 1127657968458500, "part_id": 125, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094573864210900, "monotonic_ns": 1127658387815800, "batch_id": 2339530628, "part_id": 125, "job_id": 122, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094573945307900, "monotonic_ns": 1127658468912800, "part_id": 126, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094574313943400, "monotonic_ns": 1127658837548300, "batch_id": 2339530628, "part_id": 126, "job_id": 123, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094574444781500, "monotonic_ns": 1127658968386500, "part_id": 127, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094574765076300, "monotonic_ns": 1127659288681100, "batch_id": 2339530628, "part_id": 127, "job_id": 124, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094574944695500, "monotonic_ns": 1127659468300300, "part_id": 128, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094575353838400, "monotonic_ns": 1127659877443400, "batch_id": 2339530628, "part_id": 128, "job_id": 125, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094575444828700, "monotonic_ns": 1127659968433700, "part_id": 129, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094575813652800, "monotonic_ns": 1127660337257700, "batch_id": 2339530628, "part_id": 129, "job_id": 126, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094575944740600, "monotonic_ns": 1127660468345400, "part_id": 130, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094576283863300, "monotonic_ns": 1127660807468100, "batch_id": 2339530628, "part_id": 130, "job_id": 127, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094576444633400, "monotonic_ns": 1127660968238200, "part_id": 131, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094576777172100, "monotonic_ns": 1127661300777100, "batch_id": 2339530628, "part_id": 131, "job_id": 128, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094576944670000, "monotonic_ns": 1127661468274800, "part_id": 132, "batch_id": 2339530628, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094577263437600, "monotonic_ns": 1127661787042300, "batch_id": 2339530628, "part_id": 132, "job_id": 129, "verdict": "PASS"}
+{"event": "batch_completed", "time_ns": 1798094577263455400, "monotonic_ns": 1127661787060200, "batch_id": 2339530628, "target": 50, "accepted": 40, "rejected": 10}
+{"event": "inspector_asleep", "time_ns": 1798094606967530600, "monotonic_ns": 1127691491136100, "reason": "ESP32 B went to sleep because nothing happened"}
+{"event": "command_delivery", "time_ns": 1798094633808208400, "monotonic_ns": 1127718331813300, "cmd_id": 130, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094633808251600, "monotonic_ns": 1127718331856400, "cmd_id": 130, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094638442142900, "monotonic_ns": 1127722965748400, "cmd_id": 130, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094638450952100, "monotonic_ns": 1127722974557100, "cmd_id": 131, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094638450982200, "monotonic_ns": 1127722974587000, "cmd_id": 131, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094638463993200, "monotonic_ns": 1127722987598300, "cmd_id": 131, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094638963391400, "monotonic_ns": 1127723486996400, "part_id": 133, "batch_id": 2032083144, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094639372413000, "monotonic_ns": 1127723896017900, "batch_id": 2032083144, "part_id": 133, "job_id": 132, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094639463095400, "monotonic_ns": 1127723986700100, "part_id": 134, "batch_id": 2032083144, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094639873972800, "monotonic_ns": 1127724397577600, "batch_id": 2032083144, "part_id": 134, "job_id": 133, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094639963068500, "monotonic_ns": 1127724486673300, "part_id": 135, "batch_id": 2032083144, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094640322384500, "monotonic_ns": 1127724845989400, "batch_id": 2032083144, "part_id": 135, "job_id": 134, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094640463208600, "monotonic_ns": 1127724986813500, "part_id": 136, "batch_id": 2032083144, "waiting": 1}
+{"event": "command_delivery", "time_ns": 1798094640695661800, "monotonic_ns": 1127725219266800, "cmd_id": 136, "action": "stop", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094640695703500, "monotonic_ns": 1127725219308300, "cmd_id": 136, "action": "stop", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094640800212700, "monotonic_ns": 1127725323818200, "cmd_id": 136, "action": "stop", "phase": "completion", "state": "Idle"}
+{"event": "inspector_asleep", "time_ns": 1798094670830280200, "monotonic_ns": 1127755353886000, "reason": "ESP32 B went to sleep because nothing happened"}
+{"event": "command_delivery", "time_ns": 1798094693795263700, "monotonic_ns": 1127778318868700, "cmd_id": 137, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094693795305400, "monotonic_ns": 1127778318910100, "cmd_id": 137, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094704425472600, "monotonic_ns": 1127788949077700, "cmd_id": 137, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094704430032200, "monotonic_ns": 1127788953637200, "cmd_id": 138, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094704430061400, "monotonic_ns": 1127788953666200, "cmd_id": 138, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094704443142500, "monotonic_ns": 1127788966747600, "cmd_id": 138, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094704941569200, "monotonic_ns": 1127789465174300, "part_id": 137, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094705382404800, "monotonic_ns": 1127789906009600, "batch_id": 2728024808, "part_id": 137, "job_id": 139, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094705441325500, "monotonic_ns": 1127789964930300, "part_id": 138, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094705843583800, "monotonic_ns": 1127790367188800, "batch_id": 2728024808, "part_id": 138, "job_id": 140, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094705941439900, "monotonic_ns": 1127790465044800, "part_id": 139, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094706302291400, "monotonic_ns": 1127790825896300, "batch_id": 2728024808, "part_id": 139, "job_id": 141, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094706441424900, "monotonic_ns": 1127790965029800, "part_id": 140, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094706824124500, "monotonic_ns": 1127791347729400, "batch_id": 2728024808, "part_id": 140, "job_id": 142, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094706941783700, "monotonic_ns": 1127791465388600, "part_id": 141, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094707283345800, "monotonic_ns": 1127791806950700, "batch_id": 2728024808, "part_id": 141, "job_id": 143, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094707441524700, "monotonic_ns": 1127791965129600, "part_id": 142, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094707832533800, "monotonic_ns": 1127792356138700, "batch_id": 2728024808, "part_id": 142, "job_id": 144, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094707941332100, "monotonic_ns": 1127792464936900, "part_id": 143, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094708281823200, "monotonic_ns": 1127792805428000, "batch_id": 2728024808, "part_id": 143, "job_id": 145, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094708439626800, "monotonic_ns": 1127792963231700, "part_id": 144, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094708844631900, "monotonic_ns": 1127793368236700, "batch_id": 2728024808, "part_id": 144, "job_id": 146, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094708941218500, "monotonic_ns": 1127793464823300, "part_id": 145, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094709292200800, "monotonic_ns": 1127793815805600, "batch_id": 2728024808, "part_id": 145, "job_id": 147, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094709441229800, "monotonic_ns": 1127793964834600, "part_id": 146, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094709851721500, "monotonic_ns": 1127794375326400, "batch_id": 2728024808, "part_id": 146, "job_id": 148, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094709941525500, "monotonic_ns": 1127794465130400, "part_id": 147, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094710312770100, "monotonic_ns": 1127794836375000, "batch_id": 2728024808, "part_id": 147, "job_id": 149, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094710441742400, "monotonic_ns": 1127794965347400, "part_id": 148, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094710753311100, "monotonic_ns": 1127795276916000, "batch_id": 2728024808, "part_id": 148, "job_id": 150, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094710941221600, "monotonic_ns": 1127795464826500, "part_id": 149, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094711361862800, "monotonic_ns": 1127795885467600, "batch_id": 2728024808, "part_id": 149, "job_id": 151, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094711441151900, "monotonic_ns": 1127795964756700, "part_id": 150, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094711771618200, "monotonic_ns": 1127796295223000, "batch_id": 2728024808, "part_id": 150, "job_id": 152, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094711941171400, "monotonic_ns": 1127796464776300, "part_id": 151, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094712366241500, "monotonic_ns": 1127796889846400, "batch_id": 2728024808, "part_id": 151, "job_id": 153, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094712441292900, "monotonic_ns": 1127796964897800, "part_id": 152, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094712763811100, "monotonic_ns": 1127797287416000, "batch_id": 2728024808, "part_id": 152, "job_id": 154, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094712941165800, "monotonic_ns": 1127797464770800, "part_id": 153, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094713383348400, "monotonic_ns": 1127797906953200, "batch_id": 2728024808, "part_id": 153, "job_id": 155, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094713441134600, "monotonic_ns": 1127797964739400, "part_id": 154, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094713773417900, "monotonic_ns": 1127798297022700, "batch_id": 2728024808, "part_id": 154, "job_id": 156, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094713941185300, "monotonic_ns": 1127798464790100, "part_id": 155, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094714383486100, "monotonic_ns": 1127798907091000, "batch_id": 2728024808, "part_id": 155, "job_id": 157, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094714441150600, "monotonic_ns": 1127798964755500, "part_id": 156, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094714785193000, "monotonic_ns": 1127799308797700, "batch_id": 2728024808, "part_id": 156, "job_id": 158, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094714941137400, "monotonic_ns": 1127799464742400, "part_id": 157, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094715251688300, "monotonic_ns": 1127799775293100, "batch_id": 2728024808, "part_id": 157, "job_id": 159, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094715441087600, "monotonic_ns": 1127799964692400, "part_id": 158, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094715791359800, "monotonic_ns": 1127800314964600, "batch_id": 2728024808, "part_id": 158, "job_id": 160, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094715941047100, "monotonic_ns": 1127800464651900, "part_id": 159, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094716263342700, "monotonic_ns": 1127800786947500, "batch_id": 2728024808, "part_id": 159, "job_id": 161, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094716441057900, "monotonic_ns": 1127800964662700, "part_id": 160, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094716791371200, "monotonic_ns": 1127801314976000, "batch_id": 2728024808, "part_id": 160, "job_id": 162, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094716941066200, "monotonic_ns": 1127801464671100, "part_id": 161, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094717265401000, "monotonic_ns": 1127801789005800, "batch_id": 2728024808, "part_id": 161, "job_id": 163, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094717441216000, "monotonic_ns": 1127801964820900, "part_id": 162, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094717812101100, "monotonic_ns": 1127802335705900, "batch_id": 2728024808, "part_id": 162, "job_id": 164, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094717941191000, "monotonic_ns": 1127802464795900, "part_id": 163, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094718284120800, "monotonic_ns": 1127802807725800, "batch_id": 2728024808, "part_id": 163, "job_id": 165, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094718441058000, "monotonic_ns": 1127802964662900, "part_id": 164, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094718761745600, "monotonic_ns": 1127803285350400, "batch_id": 2728024808, "part_id": 164, "job_id": 166, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094718940975000, "monotonic_ns": 1127803464579800, "part_id": 165, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094719355045700, "monotonic_ns": 1127803878650500, "batch_id": 2728024808, "part_id": 165, "job_id": 167, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094719440982900, "monotonic_ns": 1127803964587700, "part_id": 166, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094719804622900, "monotonic_ns": 1127804328227800, "batch_id": 2728024808, "part_id": 166, "job_id": 168, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094719941078800, "monotonic_ns": 1127804464683700, "part_id": 167, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094720262742000, "monotonic_ns": 1127804786346900, "batch_id": 2728024808, "part_id": 167, "job_id": 169, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094720441349100, "monotonic_ns": 1127804964954000, "part_id": 168, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094720815317500, "monotonic_ns": 1127805338922400, "batch_id": 2728024808, "part_id": 168, "job_id": 170, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094720940949900, "monotonic_ns": 1127805464554600, "part_id": 169, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094721261731200, "monotonic_ns": 1127805785335900, "batch_id": 2728024808, "part_id": 169, "job_id": 171, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094721441025600, "monotonic_ns": 1127805964630400, "part_id": 170, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094721823852500, "monotonic_ns": 1127806347457300, "batch_id": 2728024808, "part_id": 170, "job_id": 172, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094721941090400, "monotonic_ns": 1127806464695300, "part_id": 171, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094722284593400, "monotonic_ns": 1127806808198200, "batch_id": 2728024808, "part_id": 171, "job_id": 173, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094722441001700, "monotonic_ns": 1127806964606500, "part_id": 172, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094722772385200, "monotonic_ns": 1127807295990000, "batch_id": 2728024808, "part_id": 172, "job_id": 174, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094722940900600, "monotonic_ns": 1127807464505400, "part_id": 173, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094723370670600, "monotonic_ns": 1127807894275400, "batch_id": 2728024808, "part_id": 173, "job_id": 175, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094723440946100, "monotonic_ns": 1127807964551000, "part_id": 174, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094723823775800, "monotonic_ns": 1127808347380800, "batch_id": 2728024808, "part_id": 174, "job_id": 176, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094723940904500, "monotonic_ns": 1127808464509400, "part_id": 175, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094724283149800, "monotonic_ns": 1127808806754700, "batch_id": 2728024808, "part_id": 175, "job_id": 177, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094724440936200, "monotonic_ns": 1127808964541100, "part_id": 176, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094724763251600, "monotonic_ns": 1127809286856400, "batch_id": 2728024808, "part_id": 176, "job_id": 178, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094724940793300, "monotonic_ns": 1127809464398100, "part_id": 177, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094725355284400, "monotonic_ns": 1127809878889300, "batch_id": 2728024808, "part_id": 177, "job_id": 179, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094725440917400, "monotonic_ns": 1127809964522200, "part_id": 178, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094725813747500, "monotonic_ns": 1127810337352300, "batch_id": 2728024808, "part_id": 178, "job_id": 180, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094725940864200, "monotonic_ns": 1127810464469000, "part_id": 179, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094726282198300, "monotonic_ns": 1127810805803100, "batch_id": 2728024808, "part_id": 179, "job_id": 181, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094726440931200, "monotonic_ns": 1127810964536100, "part_id": 180, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094726765713500, "monotonic_ns": 1127811289318300, "batch_id": 2728024808, "part_id": 180, "job_id": 182, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094726940752800, "monotonic_ns": 1127811464357600, "part_id": 181, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094727365241800, "monotonic_ns": 1127811888846600, "batch_id": 2728024808, "part_id": 181, "job_id": 183, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094727440759400, "monotonic_ns": 1127811964364200, "part_id": 182, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094727832842900, "monotonic_ns": 1127812356447800, "batch_id": 2728024808, "part_id": 182, "job_id": 184, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094727940851400, "monotonic_ns": 1127812464456200, "part_id": 183, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094728293406700, "monotonic_ns": 1127812817011500, "batch_id": 2728024808, "part_id": 183, "job_id": 185, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094728440854200, "monotonic_ns": 1127812964459100, "part_id": 184, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094728761508200, "monotonic_ns": 1127813285113000, "batch_id": 2728024808, "part_id": 184, "job_id": 186, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094728940846100, "monotonic_ns": 1127813464450900, "part_id": 185, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094729362167200, "monotonic_ns": 1127813885772100, "batch_id": 2728024808, "part_id": 185, "job_id": 187, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094729440947100, "monotonic_ns": 1127813964551800, "part_id": 186, "batch_id": 2728024808, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094729831271100, "monotonic_ns": 1127814354875900, "batch_id": 2728024808, "part_id": 186, "job_id": 188, "verdict": "PASS"}
+{"event": "batch_completed", "time_ns": 1798094729831299200, "monotonic_ns": 1127814354904100, "batch_id": 2728024808, "target": 50, "accepted": 40, "rejected": 10}
+{"event": "inspector_asleep", "time_ns": 1798094759524578800, "monotonic_ns": 1127844048184400, "reason": "ESP32 B went to sleep because nothing happened"}
+{"event": "command_delivery", "time_ns": 1798094810691645900, "monotonic_ns": 1127895215250900, "cmd_id": 189, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094810691688500, "monotonic_ns": 1127895215293400, "cmd_id": 189, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094832891124300, "monotonic_ns": 1127917414729400, "cmd_id": 189, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798094832898480200, "monotonic_ns": 1127917422085100, "cmd_id": 190, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798094832898514800, "monotonic_ns": 1127917422119600, "cmd_id": 190, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798094832911639500, "monotonic_ns": 1127917435244500, "cmd_id": 190, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798094833408139200, "monotonic_ns": 1127917931744000, "part_id": 187, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094833821906600, "monotonic_ns": 1127918345511300, "batch_id": 1228955615, "part_id": 187, "job_id": 191, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094833908076500, "monotonic_ns": 1127918431681200, "part_id": 188, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094834301479900, "monotonic_ns": 1127918825084700, "batch_id": 1228955615, "part_id": 188, "job_id": 192, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094834408187700, "monotonic_ns": 1127918931792500, "part_id": 189, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094834748816200, "monotonic_ns": 1127919272421000, "batch_id": 1228955615, "part_id": 189, "job_id": 193, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094834908371200, "monotonic_ns": 1127919431976000, "part_id": 190, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094835298828000, "monotonic_ns": 1127919822432800, "batch_id": 1228955615, "part_id": 190, "job_id": 194, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094835408752200, "monotonic_ns": 1127919932357300, "part_id": 191, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094835762347600, "monotonic_ns": 1127920285952400, "batch_id": 1228955615, "part_id": 191, "job_id": 195, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094835908908600, "monotonic_ns": 1127920432513600, "part_id": 192, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094836287199400, "monotonic_ns": 1127920810804300, "batch_id": 1228955615, "part_id": 192, "job_id": 196, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094836408023200, "monotonic_ns": 1127920931628000, "part_id": 193, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094836757868900, "monotonic_ns": 1127921281473800, "batch_id": 1228955615, "part_id": 193, "job_id": 197, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094836908215300, "monotonic_ns": 1127921431820200, "part_id": 194, "batch_id": 1228955615, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798094837408003800, "monotonic_ns": 1127921931608700, "part_id": 195, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094837856029400, "monotonic_ns": 1127922379634200, "batch_id": 1228955615, "part_id": 194, "job_id": 198, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094837907925200, "monotonic_ns": 1127922431530000, "part_id": 196, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094838176842400, "monotonic_ns": 1127922700447200, "batch_id": 1228955615, "part_id": 195, "job_id": 199, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094838407962800, "monotonic_ns": 1127922931567600, "part_id": 197, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094838496503000, "monotonic_ns": 1127923020107800, "batch_id": 1228955615, "part_id": 196, "job_id": 200, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798094838817970700, "monotonic_ns": 1127923341575500, "batch_id": 1228955615, "part_id": 197, "job_id": 201, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094838908016900, "monotonic_ns": 1127923431621700, "part_id": 198, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094839309986600, "monotonic_ns": 1127923833591400, "batch_id": 1228955615, "part_id": 198, "job_id": 202, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094839407996500, "monotonic_ns": 1127923931601400, "part_id": 199, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094839767413800, "monotonic_ns": 1127924291018500, "batch_id": 1228955615, "part_id": 199, "job_id": 203, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094839907860800, "monotonic_ns": 1127924431465500, "part_id": 200, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094840321901300, "monotonic_ns": 1127924845506100, "batch_id": 1228955615, "part_id": 200, "job_id": 204, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094840408345000, "monotonic_ns": 1127924931950100, "part_id": 201, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094840762706700, "monotonic_ns": 1127925286311500, "batch_id": 1228955615, "part_id": 201, "job_id": 205, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094840907902700, "monotonic_ns": 1127925431507600, "part_id": 202, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094841350191800, "monotonic_ns": 1127925873796600, "batch_id": 1228955615, "part_id": 202, "job_id": 206, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094841407868700, "monotonic_ns": 1127925931473500, "part_id": 203, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094841798972900, "monotonic_ns": 1127926322577800, "batch_id": 1228955615, "part_id": 203, "job_id": 207, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094841907998000, "monotonic_ns": 1127926431602800, "part_id": 204, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094842235527300, "monotonic_ns": 1127926759132100, "batch_id": 1228955615, "part_id": 204, "job_id": 208, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094842408026100, "monotonic_ns": 1127926931631000, "part_id": 205, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094842816916600, "monotonic_ns": 1127927340521400, "batch_id": 1228955615, "part_id": 205, "job_id": 209, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094842907870900, "monotonic_ns": 1127927431475700, "part_id": 206, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094843227996300, "monotonic_ns": 1127927751601100, "batch_id": 1228955615, "part_id": 206, "job_id": 210, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094843407804400, "monotonic_ns": 1127927931409100, "part_id": 207, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094843830930200, "monotonic_ns": 1127928354535000, "batch_id": 1228955615, "part_id": 207, "job_id": 211, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094843907844800, "monotonic_ns": 1127928431449700, "part_id": 208, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094844246660700, "monotonic_ns": 1127928770265500, "batch_id": 1228955615, "part_id": 208, "job_id": 212, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094844408030500, "monotonic_ns": 1127928931635500, "part_id": 209, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094844837489300, "monotonic_ns": 1127929361094200, "batch_id": 1228955615, "part_id": 209, "job_id": 213, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094844907813900, "monotonic_ns": 1127929431418700, "part_id": 210, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094845240720300, "monotonic_ns": 1127929764325100, "batch_id": 1228955615, "part_id": 210, "job_id": 214, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094845407806100, "monotonic_ns": 1127929931410900, "part_id": 211, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094845818219500, "monotonic_ns": 1127930341824400, "batch_id": 1228955615, "part_id": 211, "job_id": 215, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094845907794700, "monotonic_ns": 1127930431399600, "part_id": 212, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094846256731000, "monotonic_ns": 1127930780335800, "batch_id": 1228955615, "part_id": 212, "job_id": 216, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094846408178900, "monotonic_ns": 1127930931783800, "part_id": 213, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094846727683200, "monotonic_ns": 1127931251288000, "batch_id": 1228955615, "part_id": 213, "job_id": 217, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094846907811600, "monotonic_ns": 1127931431416400, "part_id": 214, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094847247907800, "monotonic_ns": 1127931771512600, "batch_id": 1228955615, "part_id": 214, "job_id": 218, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094847408005900, "monotonic_ns": 1127931931610800, "part_id": 215, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094847848831300, "monotonic_ns": 1127932372436100, "batch_id": 1228955615, "part_id": 215, "job_id": 219, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094847907867800, "monotonic_ns": 1127932431472600, "part_id": 216, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094848267816200, "monotonic_ns": 1127932791421100, "batch_id": 1228955615, "part_id": 216, "job_id": 220, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094848408191700, "monotonic_ns": 1127932931796600, "part_id": 217, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094848737990200, "monotonic_ns": 1127933261595100, "batch_id": 1228955615, "part_id": 217, "job_id": 221, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094848907790400, "monotonic_ns": 1127933431395400, "part_id": 218, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094849281326600, "monotonic_ns": 1127933804931400, "batch_id": 1228955615, "part_id": 218, "job_id": 222, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094849407879700, "monotonic_ns": 1127933931484500, "part_id": 219, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094849727945200, "monotonic_ns": 1127934251550200, "batch_id": 1228955615, "part_id": 219, "job_id": 223, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094849907646800, "monotonic_ns": 1127934431251600, "part_id": 220, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094850297636100, "monotonic_ns": 1127934821240900, "batch_id": 1228955615, "part_id": 220, "job_id": 224, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094850407726600, "monotonic_ns": 1127934931331400, "part_id": 221, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094850737722300, "monotonic_ns": 1127935261327300, "batch_id": 1228955615, "part_id": 221, "job_id": 225, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094850907679200, "monotonic_ns": 1127935431284000, "part_id": 222, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094851310930000, "monotonic_ns": 1127935834534900, "batch_id": 1228955615, "part_id": 222, "job_id": 226, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094851407770100, "monotonic_ns": 1127935931374900, "part_id": 223, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094851761567900, "monotonic_ns": 1127936285172800, "batch_id": 1228955615, "part_id": 223, "job_id": 227, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094851907683900, "monotonic_ns": 1127936431288700, "part_id": 224, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094852330020700, "monotonic_ns": 1127936853625600, "batch_id": 1228955615, "part_id": 224, "job_id": 228, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094852407540400, "monotonic_ns": 1127936931145200, "part_id": 225, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094852787805800, "monotonic_ns": 1127937311410600, "batch_id": 1228955615, "part_id": 225, "job_id": 229, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094852907740500, "monotonic_ns": 1127937431345300, "part_id": 226, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094853255367100, "monotonic_ns": 1127937778971900, "batch_id": 1228955615, "part_id": 226, "job_id": 230, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094853407600300, "monotonic_ns": 1127937931205100, "part_id": 227, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094853741703800, "monotonic_ns": 1127938265308600, "batch_id": 1228955615, "part_id": 227, "job_id": 231, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094853907670400, "monotonic_ns": 1127938431275300, "part_id": 228, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094854317524600, "monotonic_ns": 1127938841129500, "batch_id": 1228955615, "part_id": 228, "job_id": 232, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094854407689500, "monotonic_ns": 1127938931294300, "part_id": 229, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094854777793600, "monotonic_ns": 1127939301398400, "batch_id": 1228955615, "part_id": 229, "job_id": 233, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094854907629300, "monotonic_ns": 1127939431234100, "part_id": 230, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094855246870900, "monotonic_ns": 1127939770475700, "batch_id": 1228955615, "part_id": 230, "job_id": 234, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094855407633400, "monotonic_ns": 1127939931238200, "part_id": 231, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094855853212100, "monotonic_ns": 1127940376816900, "batch_id": 1228955615, "part_id": 231, "job_id": 235, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094855907554700, "monotonic_ns": 1127940431159600, "part_id": 232, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094856306288900, "monotonic_ns": 1127940829893700, "batch_id": 1228955615, "part_id": 232, "job_id": 236, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094856407507100, "monotonic_ns": 1127940931111900, "part_id": 233, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094856768076700, "monotonic_ns": 1127941291681700, "batch_id": 1228955615, "part_id": 233, "job_id": 237, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798094856907660600, "monotonic_ns": 1127941431265400, "part_id": 234, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094857240999700, "monotonic_ns": 1127941764604400, "batch_id": 1228955615, "part_id": 234, "job_id": 238, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094857407501100, "monotonic_ns": 1127941931106000, "part_id": 235, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094857836958100, "monotonic_ns": 1127942360563000, "batch_id": 1228955615, "part_id": 235, "job_id": 239, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798094857907557800, "monotonic_ns": 1127942431162600, "part_id": 236, "batch_id": 1228955615, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798094858310814700, "monotonic_ns": 1127942834419800, "batch_id": 1228955615, "part_id": 236, "job_id": 240, "verdict": "PASS"}
+{"event": "batch_completed", "time_ns": 1798094858310855600, "monotonic_ns": 1127942834460600, "batch_id": 1228955615, "target": 50, "accepted": 40, "rejected": 10}
+{"event": "inspector_asleep", "time_ns": 1798094888023780700, "monotonic_ns": 1127972547386900, "reason": "ESP32 B went to sleep because nothing happened"}
+{"event": "mode_changed", "time_ns": 1798095075068915200, "monotonic_ns": 1128159592520900, "mode": "benchmark"}
+{"event": "mode_changed", "time_ns": 1798095443992399500, "monotonic_ns": 1128528516004700, "mode": "production"}
+{"event": "connected", "time_ns": 1798095755565480900, "monotonic_ns": 1128840089086300, "serial_port": "COM3", "host": "172.20.10.4", "port": 9000, "link": "tcp"}
+{"event": "command_delivery", "time_ns": 1798095768810399600, "monotonic_ns": 1128853334004600, "cmd_id": 242, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095768810440000, "monotonic_ns": 1128853334044800, "cmd_id": 242, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095768938939200, "monotonic_ns": 1128853462544700, "cmd_id": 242, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798095768947576600, "monotonic_ns": 1128853471181700, "cmd_id": 243, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095768947628300, "monotonic_ns": 1128853471233200, "cmd_id": 243, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095768961072000, "monotonic_ns": 1128853484677800, "cmd_id": 243, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798095769465469200, "monotonic_ns": 1128853989074200, "part_id": 237, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095769848771700, "monotonic_ns": 1128854372376500, "batch_id": 1328458416, "part_id": 237, "job_id": 244, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095769965228000, "monotonic_ns": 1128854488832800, "part_id": 238, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095770320606100, "monotonic_ns": 1128854844210900, "batch_id": 1328458416, "part_id": 238, "job_id": 245, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095770465195000, "monotonic_ns": 1128854988799800, "part_id": 239, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095770858748700, "monotonic_ns": 1128855382353500, "batch_id": 1328458416, "part_id": 239, "job_id": 246, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095770965260900, "monotonic_ns": 1128855488865700, "part_id": 240, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095771307284600, "monotonic_ns": 1128855830889400, "batch_id": 1328458416, "part_id": 240, "job_id": 247, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095771465337800, "monotonic_ns": 1128855988942700, "part_id": 241, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095771864464900, "monotonic_ns": 1128856388069800, "batch_id": 1328458416, "part_id": 241, "job_id": 248, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095771965780000, "monotonic_ns": 1128856489384800, "part_id": 242, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095772317374300, "monotonic_ns": 1128856840979100, "batch_id": 1328458416, "part_id": 242, "job_id": 249, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095772465593100, "monotonic_ns": 1128856989198000, "part_id": 243, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095772869114300, "monotonic_ns": 1128857392719100, "batch_id": 1328458416, "part_id": 243, "job_id": 250, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095773465190300, "monotonic_ns": 1128857988795100, "part_id": 244, "batch_id": 1328458416, "waiting": 1}
+{"event": "part_queued", "time_ns": 1798095773472818800, "monotonic_ns": 1128857996423600, "part_id": 245, "batch_id": 1328458416, "waiting": 2}
+{"event": "inspection_completed", "time_ns": 1798095773879502100, "monotonic_ns": 1128858403106900, "batch_id": 1328458416, "part_id": 244, "job_id": 251, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095773965262600, "monotonic_ns": 1128858488867400, "part_id": 246, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095774201348700, "monotonic_ns": 1128858724953500, "batch_id": 1328458416, "part_id": 245, "job_id": 252, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095774465099400, "monotonic_ns": 1128858988704200, "part_id": 247, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095774519201700, "monotonic_ns": 1128859042806500, "batch_id": 1328458416, "part_id": 246, "job_id": 253, "verdict": "PASS"}
+{"event": "inspection_completed", "time_ns": 1798095774849960600, "monotonic_ns": 1128859373565400, "batch_id": 1328458416, "part_id": 247, "job_id": 254, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095774965212300, "monotonic_ns": 1128859488817100, "part_id": 248, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095775307180300, "monotonic_ns": 1128859830785000, "batch_id": 1328458416, "part_id": 248, "job_id": 255, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095775465133500, "monotonic_ns": 1128859988738300, "part_id": 249, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095775798587000, "monotonic_ns": 1128860322191700, "batch_id": 1328458416, "part_id": 249, "job_id": 256, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095775965193400, "monotonic_ns": 1128860488798300, "part_id": 250, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095776288705300, "monotonic_ns": 1128860812310100, "batch_id": 1328458416, "part_id": 250, "job_id": 257, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095776465261500, "monotonic_ns": 1128860988866500, "part_id": 251, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095776807390100, "monotonic_ns": 1128861330994900, "batch_id": 1328458416, "part_id": 251, "job_id": 258, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095776965386800, "monotonic_ns": 1128861488992000, "part_id": 252, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095777398562700, "monotonic_ns": 1128861922167400, "batch_id": 1328458416, "part_id": 252, "job_id": 259, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095777465134100, "monotonic_ns": 1128861988738900, "part_id": 253, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095777779929100, "monotonic_ns": 1128862303533900, "batch_id": 1328458416, "part_id": 253, "job_id": 260, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095777965128600, "monotonic_ns": 1128862488733400, "part_id": 254, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095778378706200, "monotonic_ns": 1128862902311000, "batch_id": 1328458416, "part_id": 254, "job_id": 261, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095778465106000, "monotonic_ns": 1128862988710900, "part_id": 255, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095778788144100, "monotonic_ns": 1128863311748900, "batch_id": 1328458416, "part_id": 255, "job_id": 262, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095778965184900, "monotonic_ns": 1128863488789700, "part_id": 256, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095779368491500, "monotonic_ns": 1128863892096200, "batch_id": 1328458416, "part_id": 256, "job_id": 263, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095779465208700, "monotonic_ns": 1128863988813500, "part_id": 257, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095779806805900, "monotonic_ns": 1128864330410700, "batch_id": 1328458416, "part_id": 257, "job_id": 264, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095779965062000, "monotonic_ns": 1128864488666800, "part_id": 258, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095780288376000, "monotonic_ns": 1128864811980800, "batch_id": 1328458416, "part_id": 258, "job_id": 265, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095780465005400, "monotonic_ns": 1128864988610200, "part_id": 259, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095780817214400, "monotonic_ns": 1128865340819200, "batch_id": 1328458416, "part_id": 259, "job_id": 266, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095780964982900, "monotonic_ns": 1128865488587700, "part_id": 260, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095781298641100, "monotonic_ns": 1128865822245800, "batch_id": 1328458416, "part_id": 260, "job_id": 267, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095781464944000, "monotonic_ns": 1128865988548800, "part_id": 261, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095781828652100, "monotonic_ns": 1128866352257000, "batch_id": 1328458416, "part_id": 261, "job_id": 268, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095781965307200, "monotonic_ns": 1128866488912100, "part_id": 262, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095782287375800, "monotonic_ns": 1128866810980600, "batch_id": 1328458416, "part_id": 262, "job_id": 269, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095782464909800, "monotonic_ns": 1128866988514500, "part_id": 263, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095782834803200, "monotonic_ns": 1128867358408000, "batch_id": 1328458416, "part_id": 263, "job_id": 270, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095782965635200, "monotonic_ns": 1128867489240000, "part_id": 264, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095783287840900, "monotonic_ns": 1128867811445700, "batch_id": 1328458416, "part_id": 264, "job_id": 271, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095783464986600, "monotonic_ns": 1128867988591500, "part_id": 265, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095783817005700, "monotonic_ns": 1128868340610500, "batch_id": 1328458416, "part_id": 265, "job_id": 272, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095783965033300, "monotonic_ns": 1128868488638100, "part_id": 266, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095784286866400, "monotonic_ns": 1128868810471200, "batch_id": 1328458416, "part_id": 266, "job_id": 273, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095784464924600, "monotonic_ns": 1128868988529400, "part_id": 267, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095784817010200, "monotonic_ns": 1128869340614900, "batch_id": 1328458416, "part_id": 267, "job_id": 274, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095784964912400, "monotonic_ns": 1128869488517200, "part_id": 268, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095785289866000, "monotonic_ns": 1128869813470700, "batch_id": 1328458416, "part_id": 268, "job_id": 275, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095785464912000, "monotonic_ns": 1128869988516800, "part_id": 269, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095785827049700, "monotonic_ns": 1128870350654600, "batch_id": 1328458416, "part_id": 269, "job_id": 276, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095785964953800, "monotonic_ns": 1128870488558700, "part_id": 270, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095786297176800, "monotonic_ns": 1128870820781600, "batch_id": 1328458416, "part_id": 270, "job_id": 277, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095786465279500, "monotonic_ns": 1128870988884300, "part_id": 271, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095786851382200, "monotonic_ns": 1128871374986900, "batch_id": 1328458416, "part_id": 271, "job_id": 278, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095786965116400, "monotonic_ns": 1128871488721400, "part_id": 272, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095787297362400, "monotonic_ns": 1128871820967300, "batch_id": 1328458416, "part_id": 272, "job_id": 279, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095787464772400, "monotonic_ns": 1128871988377200, "part_id": 273, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095787851745300, "monotonic_ns": 1128872375350100, "batch_id": 1328458416, "part_id": 273, "job_id": 280, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095787964846900, "monotonic_ns": 1128872488451700, "part_id": 274, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095788319022600, "monotonic_ns": 1128872842627400, "batch_id": 1328458416, "part_id": 274, "job_id": 281, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095788464769700, "monotonic_ns": 1128872988374500, "part_id": 275, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095788790893900, "monotonic_ns": 1128873314498700, "batch_id": 1328458416, "part_id": 275, "job_id": 282, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095788964770300, "monotonic_ns": 1128873488375100, "part_id": 276, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095789386898600, "monotonic_ns": 1128873910503400, "batch_id": 1328458416, "part_id": 276, "job_id": 283, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095789464848200, "monotonic_ns": 1128873988453000, "part_id": 277, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095789853535500, "monotonic_ns": 1128874377140200, "batch_id": 1328458416, "part_id": 277, "job_id": 284, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095789965058700, "monotonic_ns": 1128874488663500, "part_id": 278, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095790307913800, "monotonic_ns": 1128874831518500, "batch_id": 1328458416, "part_id": 278, "job_id": 285, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095790464815600, "monotonic_ns": 1128874988420400, "part_id": 279, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095790787357700, "monotonic_ns": 1128875310962400, "batch_id": 1328458416, "part_id": 279, "job_id": 286, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095790964991000, "monotonic_ns": 1128875488595800, "part_id": 280, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095791397595600, "monotonic_ns": 1128875921200300, "batch_id": 1328458416, "part_id": 280, "job_id": 287, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095791464842400, "monotonic_ns": 1128875988447200, "part_id": 281, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095791847570300, "monotonic_ns": 1128876371175200, "batch_id": 1328458416, "part_id": 281, "job_id": 288, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095791964735100, "monotonic_ns": 1128876488339800, "part_id": 282, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095792308655700, "monotonic_ns": 1128876832260500, "batch_id": 1328458416, "part_id": 282, "job_id": 289, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095792464924500, "monotonic_ns": 1128876988529300, "part_id": 283, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095792787214900, "monotonic_ns": 1128877310819700, "batch_id": 1328458416, "part_id": 283, "job_id": 290, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095792965135100, "monotonic_ns": 1128877488740000, "part_id": 284, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095793358196600, "monotonic_ns": 1128877881801400, "batch_id": 1328458416, "part_id": 284, "job_id": 291, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095793465396200, "monotonic_ns": 1128877989001100, "part_id": 285, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095793798447300, "monotonic_ns": 1128878322052000, "batch_id": 1328458416, "part_id": 285, "job_id": 292, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095793964771300, "monotonic_ns": 1128878488376100, "part_id": 286, "batch_id": 1328458416, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095794405414500, "monotonic_ns": 1128878929019300, "batch_id": 1328458416, "part_id": 286, "job_id": 293, "verdict": "PASS"}
+{"event": "batch_completed", "time_ns": 1798095794405429400, "monotonic_ns": 1128878929034100, "batch_id": 1328458416, "target": 50, "accepted": 40, "rejected": 10}
+{"event": "command_delivery", "time_ns": 1798095796859796400, "monotonic_ns": 1128881383401300, "cmd_id": 294, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095796859833900, "monotonic_ns": 1128881383438800, "cmd_id": 294, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095796897386700, "monotonic_ns": 1128881420991700, "cmd_id": 294, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798095796903754200, "monotonic_ns": 1128881427359100, "cmd_id": 295, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095796903785100, "monotonic_ns": 1128881427389900, "cmd_id": 295, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095796917050300, "monotonic_ns": 1128881440655300, "cmd_id": 295, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798095797414701800, "monotonic_ns": 1128881938306500, "part_id": 287, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095797807219500, "monotonic_ns": 1128882330824300, "batch_id": 818150635, "part_id": 287, "job_id": 296, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095797914836800, "monotonic_ns": 1128882438441700, "part_id": 288, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095798270286700, "monotonic_ns": 1128882793891600, "batch_id": 818150635, "part_id": 288, "job_id": 297, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095798414719000, "monotonic_ns": 1128882938323700, "part_id": 289, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095798751312000, "monotonic_ns": 1128883274916800, "batch_id": 818150635, "part_id": 289, "job_id": 298, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095798914763300, "monotonic_ns": 1128883438368100, "part_id": 290, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095799318315600, "monotonic_ns": 1128883841920500, "batch_id": 818150635, "part_id": 290, "job_id": 299, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095799414567600, "monotonic_ns": 1128883938172400, "part_id": 291, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095799781032300, "monotonic_ns": 1128884304637100, "batch_id": 818150635, "part_id": 291, "job_id": 300, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095799914582500, "monotonic_ns": 1128884438187400, "part_id": 292, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095800241382300, "monotonic_ns": 1128884764987100, "batch_id": 818150635, "part_id": 292, "job_id": 301, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095800414471200, "monotonic_ns": 1128884938076000, "part_id": 293, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095800837298300, "monotonic_ns": 1128885360903100, "batch_id": 818150635, "part_id": 293, "job_id": 302, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095800914554900, "monotonic_ns": 1128885438159700, "part_id": 294, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095801278779300, "monotonic_ns": 1128885802384100, "batch_id": 818150635, "part_id": 294, "job_id": 303, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095801414774900, "monotonic_ns": 1128885938379700, "part_id": 295, "batch_id": 818150635, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095801737219200, "monotonic_ns": 1128886260823900, "batch_id": 818150635, "part_id": 295, "job_id": 304, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095801914496800, "monotonic_ns": 1128886438101700, "part_id": 296, "batch_id": 818150635, "waiting": 1}
+{"event": "sleep_settings", "time_ns": 1798095802011207800, "monotonic_ns": 1128886534812800, "idle_s": 30, "sensor_failed": true}
+{"event": "fault", "time_ns": 1798095802031028300, "monotonic_ns": 1128886554633200, "reason": "The sensor of ESP32 B failed, so B went to sleep", "batch_id": 818150635}
+{"event": "inspector_asleep", "time_ns": 1798095802033288300, "monotonic_ns": 1128886556893400, "reason": "The sensor of ESP32 B failed, so B went to sleep"}
+{"event": "sleep_settings", "time_ns": 1798095809644130200, "monotonic_ns": 1128894167735200, "idle_s": 30, "sensor_failed": false}
+{"event": "inspector_back", "time_ns": 1798095819352595300, "monotonic_ns": 1128903876200200}
+{"event": "inspector_asleep", "time_ns": 1798095849357514000, "monotonic_ns": 1128933881119500, "reason": "ESP32 B went to sleep because nothing happened"}
+{"event": "command_delivery", "time_ns": 1798095860071685400, "monotonic_ns": 1128944595290500, "cmd_id": 306, "action": "stop", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095860071735700, "monotonic_ns": 1128944595340500, "cmd_id": 306, "action": "stop", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095882269898100, "monotonic_ns": 1128966793503300, "cmd_id": 306, "action": "stop", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798095890961341100, "monotonic_ns": 1128975484946100, "cmd_id": 307, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095890961571100, "monotonic_ns": 1128975485195000, "cmd_id": 307, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095891016315300, "monotonic_ns": 1128975539920300, "cmd_id": 307, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798095891022243300, "monotonic_ns": 1128975545851200, "cmd_id": 308, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095891022291000, "monotonic_ns": 1128975545895900, "cmd_id": 308, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095891036028900, "monotonic_ns": 1128975559633800, "cmd_id": 308, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798095891532641900, "monotonic_ns": 1128976056246700, "part_id": 298, "batch_id": 1553838016, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095891937288800, "monotonic_ns": 1128976460893600, "batch_id": 1553838016, "part_id": 298, "job_id": 309, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095892032489800, "monotonic_ns": 1128976556094700, "part_id": 299, "batch_id": 1553838016, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095892391777400, "monotonic_ns": 1128976915382200, "batch_id": 1553838016, "part_id": 299, "job_id": 310, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095892532306200, "monotonic_ns": 1128977055911100, "part_id": 300, "batch_id": 1553838016, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095892847713200, "monotonic_ns": 1128977371318000, "batch_id": 1553838016, "part_id": 300, "job_id": 311, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095893032430100, "monotonic_ns": 1128977556034900, "part_id": 301, "batch_id": 1553838016, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095893429627500, "monotonic_ns": 1128977953232300, "batch_id": 1553838016, "part_id": 301, "job_id": 312, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095893532483400, "monotonic_ns": 1128978056088100, "part_id": 302, "batch_id": 1553838016, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095893888774200, "monotonic_ns": 1128978412379000, "batch_id": 1553838016, "part_id": 302, "job_id": 313, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095894032376500, "monotonic_ns": 1128978555981300, "part_id": 303, "batch_id": 1553838016, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095894356904800, "monotonic_ns": 1128978880509600, "batch_id": 1553838016, "part_id": 303, "job_id": 314, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095894532443900, "monotonic_ns": 1128979056048900, "part_id": 304, "batch_id": 1553838016, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095894959505200, "monotonic_ns": 1128979483110000, "batch_id": 1553838016, "part_id": 304, "job_id": 315, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095895032402600, "monotonic_ns": 1128979556007500, "part_id": 305, "batch_id": 1553838016, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095895406976300, "monotonic_ns": 1128979930581100, "batch_id": 1553838016, "part_id": 305, "job_id": 316, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095895532551500, "monotonic_ns": 1128980056156300, "part_id": 306, "batch_id": 1553838016, "waiting": 1}
+{"event": "sleep_settings", "time_ns": 1798095895773742800, "monotonic_ns": 1128980297347800, "idle_s": 30, "sensor_failed": true}
+{"event": "inspection_completed", "time_ns": 1798095895858142800, "monotonic_ns": 1128980381747600, "batch_id": 1553838016, "part_id": 306, "job_id": 317, "verdict": "PASS"}
+{"event": "inspector_asleep", "time_ns": 1798095895923376900, "monotonic_ns": 1128980446983500, "reason": "The sensor of ESP32 B failed, so B went to sleep"}
+{"event": "fault", "time_ns": 1798095895923449600, "monotonic_ns": 1128980447054400, "reason": "The sensor of ESP32 B failed, so B went to sleep", "batch_id": 1553838016}
+{"event": "sleep_settings", "time_ns": 1798095896350877400, "monotonic_ns": 1128980874482700, "idle_s": 30, "sensor_failed": false}
+{"event": "inspector_back", "time_ns": 1798095913341315200, "monotonic_ns": 1128997864920000}
+{"event": "command_delivery", "time_ns": 1798095922486470700, "monotonic_ns": 1129007010075700, "cmd_id": 318, "action": "stop", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095922486580800, "monotonic_ns": 1129007010186000, "cmd_id": 318, "action": "stop", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095923157891600, "monotonic_ns": 1129007681497200, "cmd_id": 318, "action": "stop", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798095924327815600, "monotonic_ns": 1129008851420600, "cmd_id": 319, "action": "configure", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095924327852800, "monotonic_ns": 1129008851457600, "cmd_id": 319, "action": "configure", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095924415397600, "monotonic_ns": 1129008939002400, "cmd_id": 319, "action": "configure", "phase": "completion", "state": "Idle"}
+{"event": "command_delivery", "time_ns": 1798095924420057000, "monotonic_ns": 1129008943661900, "cmd_id": 320, "action": "start", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095924420085200, "monotonic_ns": 1129008943690000, "cmd_id": 320, "action": "start", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095924433240600, "monotonic_ns": 1129008956845600, "cmd_id": 320, "action": "start", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798095924931483200, "monotonic_ns": 1129009455088000, "part_id": 308, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095925347265300, "monotonic_ns": 1129009870870000, "batch_id": 4178838432, "part_id": 308, "job_id": 321, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798095925431445500, "monotonic_ns": 1129009955050300, "part_id": 309, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095925778914600, "monotonic_ns": 1129010302519400, "batch_id": 4178838432, "part_id": 309, "job_id": 322, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798095925931812400, "monotonic_ns": 1129010455417300, "part_id": 310, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798095926256652000, "monotonic_ns": 1129010780256800, "batch_id": 4178838432, "part_id": 310, "job_id": 323, "verdict": "PASS"}
+{"event": "command_delivery", "time_ns": 1798095926419475900, "monotonic_ns": 1129010943080900, "cmd_id": 324, "action": "pause", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798095926419519900, "monotonic_ns": 1129010943124700, "cmd_id": 324, "action": "pause", "source": "http"}
+{"event": "command_completion", "time_ns": 1798095926432726000, "monotonic_ns": 1129010956331100, "cmd_id": 324, "action": "pause", "phase": "completion", "state": "Paused"}
+{"event": "command_delivery", "time_ns": 1798096030570273400, "monotonic_ns": 1129115093878400, "cmd_id": 325, "action": "resume", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798096030570310000, "monotonic_ns": 1129115093914800, "cmd_id": 325, "action": "resume", "source": "http"}
+{"event": "command_completion", "time_ns": 1798096030583656100, "monotonic_ns": 1129115107261000, "cmd_id": 325, "action": "resume", "phase": "completion", "state": "Running"}
+{"event": "part_queued", "time_ns": 1798096031078901200, "monotonic_ns": 1129115602506100, "part_id": 311, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096031424915200, "monotonic_ns": 1129115948520000, "batch_id": 4178838432, "part_id": 311, "job_id": 326, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096031578889300, "monotonic_ns": 1129116102494100, "part_id": 312, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096031918923500, "monotonic_ns": 1129116442528300, "batch_id": 4178838432, "part_id": 312, "job_id": 327, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096032078821800, "monotonic_ns": 1129116602426600, "part_id": 313, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096032504373100, "monotonic_ns": 1129117027977900, "batch_id": 4178838432, "part_id": 313, "job_id": 328, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798096032578922100, "monotonic_ns": 1129117102526900, "part_id": 314, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096032955637400, "monotonic_ns": 1129117479242200, "batch_id": 4178838432, "part_id": 314, "job_id": 329, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096033078722200, "monotonic_ns": 1129117602327000, "part_id": 315, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096033404960000, "monotonic_ns": 1129117928564800, "batch_id": 4178838432, "part_id": 315, "job_id": 330, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096033578767800, "monotonic_ns": 1129118102372700, "part_id": 316, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096033903524800, "monotonic_ns": 1129118427129500, "batch_id": 4178838432, "part_id": 316, "job_id": 331, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096034078777800, "monotonic_ns": 1129118602382700, "part_id": 317, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096034483342400, "monotonic_ns": 1129119006947200, "batch_id": 4178838432, "part_id": 317, "job_id": 332, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096034578749400, "monotonic_ns": 1129119102354300, "part_id": 318, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096034925260100, "monotonic_ns": 1129119448864900, "batch_id": 4178838432, "part_id": 318, "job_id": 333, "verdict": "FAIL"}
+{"event": "part_queued", "time_ns": 1798096035078672500, "monotonic_ns": 1129119602277300, "part_id": 319, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096035395441200, "monotonic_ns": 1129119919045900, "batch_id": 4178838432, "part_id": 319, "job_id": 334, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096035578738300, "monotonic_ns": 1129120102343100, "part_id": 320, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096035924220500, "monotonic_ns": 1129120447825400, "batch_id": 4178838432, "part_id": 320, "job_id": 335, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096036078907100, "monotonic_ns": 1129120602511900, "part_id": 321, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096036395656500, "monotonic_ns": 1129120919261300, "batch_id": 4178838432, "part_id": 321, "job_id": 336, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096036578890900, "monotonic_ns": 1129121102495900, "part_id": 322, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096036944563500, "monotonic_ns": 1129121468168300, "batch_id": 4178838432, "part_id": 322, "job_id": 337, "verdict": "PASS"}
+{"event": "part_queued", "time_ns": 1798096037079386300, "monotonic_ns": 1129121602991200, "part_id": 323, "batch_id": 4178838432, "waiting": 1}
+{"event": "inspection_completed", "time_ns": 1798096037396318900, "monotonic_ns": 1129121919923700, "batch_id": 4178838432, "part_id": 323, "job_id": 338, "verdict": "FAIL"}
+{"event": "sleep_settings", "time_ns": 1798096037460526600, "monotonic_ns": 1129121984132100, "idle_s": 30, "sensor_failed": true}
+{"event": "inspector_asleep", "time_ns": 1798096037561073800, "monotonic_ns": 1129122084678900, "reason": "The sensor of ESP32 B failed, so B went to sleep"}
+{"event": "fault", "time_ns": 1798096037561187000, "monotonic_ns": 1129122084792200, "reason": "The sensor of ESP32 B failed, so B went to sleep", "batch_id": 4178838432}
+{"event": "sleep_settings", "time_ns": 1798096039601245700, "monotonic_ns": 1129124124850700, "idle_s": 30, "sensor_failed": false}
+{"event": "inspector_back", "time_ns": 1798096056310378200, "monotonic_ns": 1129140833983300}
+{"event": "inspector_asleep", "time_ns": 1798096086305111900, "monotonic_ns": 1129170828718300, "reason": "ESP32 B went to sleep because nothing happened"}

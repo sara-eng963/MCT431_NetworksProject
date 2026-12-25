@@ -1,0 +1,465 @@
+[
+  {
+    "monotonic_ns": 1072901186934200,
+    "path": "/api/connect",
+    "request": {
+      "serial_port": "COM9",
+      "host": "192.168.1.60",
+      "port": 9000
+    },
+    "response": {
+      "state": "Idle",
+      "connected": true,
+      "configured": false,
+      "fault": null,
+      "batch_id": 0,
+      "config": {},
+      "produced": 0,
+      "inspected": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "waiting": 0,
+      "inflight": null,
+      "outcome": "Ready to configure",
+      "serial_port": "COM9",
+      "inspector_host": "192.168.1.60",
+      "events": [
+        {
+          "event": "connected",
+          "time_ns": 1798039815168837600,
+          "monotonic_ns": 1072901185473100,
+          "serial_port": "COM9",
+          "host": "192.168.1.60",
+          "port": 9000
+        }
+      ],
+      "parts": []
+    }
+  },
+  {
+    "monotonic_ns": 1072901207604100,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 14,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072901352891400,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 14,
+      "action": "configure",
+      "values": {
+        "target": 12,
+        "cycle_ms": 200,
+        "inspection_ms": 50,
+        "n": 5,
+        "k": 0,
+        "capacity": 8
+      }
+    },
+    "response": {
+      "cmd_id": 14,
+      "action": "configure",
+      "phase": "completion",
+      "state": "Idle"
+    }
+  },
+  {
+    "monotonic_ns": 1072901382432700,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 15,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072901412963100,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 15,
+      "action": "start",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 15,
+      "action": "start",
+      "phase": "completion",
+      "state": "Running"
+    }
+  },
+  {
+    "monotonic_ns": 1072903981599100,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 28,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072904082207400,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 28,
+      "action": "configure",
+      "values": {
+        "target": 12,
+        "cycle_ms": 80,
+        "inspection_ms": 180,
+        "n": 3,
+        "k": 1,
+        "capacity": 16
+      }
+    },
+    "response": {
+      "cmd_id": 28,
+      "action": "configure",
+      "phase": "completion",
+      "state": "Idle"
+    }
+  },
+  {
+    "monotonic_ns": 1072904096698300,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 29,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072904127020600,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 29,
+      "action": "start",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 29,
+      "action": "start",
+      "phase": "completion",
+      "state": "Running"
+    }
+  },
+  {
+    "monotonic_ns": 1072906825707300,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 42,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072906921745900,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 42,
+      "action": "configure",
+      "values": {
+        "target": 20,
+        "cycle_ms": 120,
+        "inspection_ms": 150,
+        "n": 7,
+        "k": 3,
+        "capacity": 20
+      }
+    },
+    "response": {
+      "cmd_id": 42,
+      "action": "configure",
+      "phase": "completion",
+      "state": "Idle"
+    }
+  },
+  {
+    "monotonic_ns": 1072906941941200,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 43,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072906971209700,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 43,
+      "action": "start",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 43,
+      "action": "start",
+      "phase": "completion",
+      "state": "Running"
+    }
+  },
+  {
+    "monotonic_ns": 1072907409637200,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 46,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072907443390400,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 46,
+      "action": "pause",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 46,
+      "action": "pause",
+      "phase": "completion",
+      "state": "Paused"
+    }
+  },
+  {
+    "monotonic_ns": 1072908091684600,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 47,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072908127086100,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 47,
+      "action": "resume",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 47,
+      "action": "resume",
+      "phase": "completion",
+      "state": "Running"
+    }
+  },
+  {
+    "monotonic_ns": 1072911446663800,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 66,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072911520518300,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 66,
+      "action": "configure",
+      "values": {
+        "target": 100,
+        "cycle_ms": 100,
+        "inspection_ms": 150,
+        "n": 5,
+        "k": 1,
+        "capacity": 20
+      }
+    },
+    "response": {
+      "cmd_id": 66,
+      "action": "configure",
+      "phase": "completion",
+      "state": "Idle"
+    }
+  },
+  {
+    "monotonic_ns": 1072911542940200,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 67,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072911572595400,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 67,
+      "action": "start",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 67,
+      "action": "start",
+      "phase": "completion",
+      "state": "Running"
+    }
+  },
+  {
+    "monotonic_ns": 1072911903287400,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 70,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072912004765600,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 70,
+      "action": "stop",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 70,
+      "action": "stop",
+      "phase": "completion",
+      "state": "Idle"
+    }
+  },
+  {
+    "monotonic_ns": 1072912385985400,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 71,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072912462361200,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 71,
+      "action": "configure",
+      "values": {
+        "target": 100,
+        "cycle_ms": 50,
+        "inspection_ms": 400,
+        "n": 4,
+        "k": 2,
+        "capacity": 2
+      }
+    },
+    "response": {
+      "cmd_id": 71,
+      "action": "configure",
+      "phase": "completion",
+      "state": "Idle"
+    }
+  },
+  {
+    "monotonic_ns": 1072912476896900,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 72,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072912506136700,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 72,
+      "action": "start",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 72,
+      "action": "start",
+      "phase": "completion",
+      "state": "Running"
+    }
+  },
+  {
+    "monotonic_ns": 1072916248160300,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 74,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072917196520400,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 74,
+      "action": "stop",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 74,
+      "action": "stop",
+      "phase": "completion",
+      "state": "Idle"
+    }
+  },
+  {
+    "monotonic_ns": 1072917224335500,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 75,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072917273345200,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 75,
+      "action": "configure",
+      "values": {
+        "target": 12,
+        "cycle_ms": 180,
+        "inspection_ms": 70,
+        "n": 4,
+        "k": 2,
+        "capacity": 16
+      }
+    },
+    "response": {
+      "cmd_id": 75,
+      "action": "configure",
+      "phase": "completion",
+      "state": "Idle"
+    }
+  },
+  {
+    "monotonic_ns": 1072917282859900,
+    "path": "/api/command-id",
+    "request": {},
+    "response": {
+      "cmd_id": 76,
+      "expires_in_seconds": 5
+    }
+  },
+  {
+    "monotonic_ns": 1072917316258700,
+    "path": "/api/command",
+    "request": {
+      "cmd_id": 76,
+      "action": "start",
+      "values": {}
+    },
+    "response": {
+      "cmd_id": 76,
+      "action": "start",
+      "phase": "completion",
+      "state": "Running"
+    }
+  }
+]

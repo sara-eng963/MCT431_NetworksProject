@@ -1,0 +1,19 @@
+{
+  "test": "Gateway disappears during a 30 s inspection",
+  "b_ended_session_after_s": 4.8,
+  "verdicts_after_reconnecting": [
+    1,
+    2
+  ],
+  "board_messages": [
+    "{\"event\":\"relay_session_started\"}",
+    "{\"event\":\"inspection_request\",\"job_id\":3,\"batch_id\":5,\"part_id\":\"1\"}",
+    "{\"event\":\"inspection_request\",\"job_id\":3,\"batch_id\":5,\"part_id\":\"1\"}",
+    "{\"event\":\"relay_session_ended\"}",
+    "{\"event\":\"relay_session_started\"}",
+    "{\"event\":\"inspection_request\",\"job_id\":6,\"batch_id\":5,\"part_id\":\"3\"}",
+    "{\"event\":\"inspection_completed\",\"job_id\":6,\"part_id\":\"3\",\"verdict\":\"PASS\"}",
+    "{\"event\":\"inspection_request\",\"job_id\":7,\"batch_id\":5,\"part_id\":\"4\"}",
+    "{\"event\":\"inspection_completed\",\"job_id\":7,\"part_id\":\"4\",\"verdict\":\"FAIL\"}"
+  ]
+}

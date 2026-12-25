@@ -1,0 +1,41 @@
+[
+  {
+    "test": "B was reset halfway through the update",
+    "passed": true,
+    "time_ns": 1798087084955825600,
+    "sent": 530432,
+    "size": 1046912
+  },
+  {
+    "test": "B updates itself to 1.4.0 without USB",
+    "passed": true,
+    "time_ns": 1798087084955875400,
+    "running": {
+      "version": "1.4.0",
+      "slot": 1,
+      "returned": false
+    },
+    "sent_s": 67.3,
+    "total_s": 77.6,
+    "message": "ESP32 B runs the new firmware"
+  },
+  {
+    "test": "B confirms the new firmware after the gateway's contact",
+    "passed": true,
+    "time_ns": 1798087084955896000
+  },
+  {
+    "test": "The gateway is connected and Idle",
+    "passed": true,
+    "time_ns": 1798087084955900800,
+    "fault": null
+  },
+  {
+    "test": "A batch of 20 is correct afterwards",
+    "passed": true,
+    "time_ns": 1798087091254332000,
+    "parts": 20,
+    "outcome": "Completed",
+    "fault": null
+  }
+]

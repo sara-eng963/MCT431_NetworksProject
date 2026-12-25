@@ -1,0 +1,62 @@
+[
+  {
+    "test": "A paused batch keeps B awake for longer than the idle time",
+    "passed": true,
+    "time_ns": 1798086499924831200,
+    "idle_limit_s": 20,
+    "paused_s": 26
+  },
+  {
+    "test": "The paused batch completes",
+    "passed": true,
+    "time_ns": 1798086501261165900
+  },
+  {
+    "test": "B goes to sleep by itself when nothing happens",
+    "passed": true,
+    "time_ns": 1798086521250758100,
+    "after_s": 20.0
+  },
+  {
+    "test": "Idle sleep is not a fault",
+    "passed": true,
+    "time_ns": 1798086521250806400
+  },
+  {
+    "test": "B wakes up, finds no work and sleeps again",
+    "passed": true,
+    "time_ns": 1798086607889420300,
+    "awake_s": [
+      13.4,
+      13.3
+    ],
+    "asleep_s": [
+      30,
+      30,
+      30
+    ]
+  },
+  {
+    "test": "Applying settings wakes B",
+    "passed": true,
+    "time_ns": 1798086643150553600,
+    "answer": null,
+    "seconds": 35.3
+  },
+  {
+    "test": "A batch of 20 is correct after sleeping",
+    "passed": true,
+    "time_ns": 1798086651400390700,
+    "parts": 20,
+    "outcome": "Completed",
+    "fault": null
+  },
+  {
+    "test": "B sends no packet while it sleeps",
+    "passed": true,
+    "time_ns": 1798086653177569500,
+    "sleeps_checked": 3,
+    "packets_while_asleep": 0,
+    "packets_in_total": 328
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "test": "Batch through the internet broker, all verdicts correct",
+    "passed": true,
+    "time_ns": 1798087178529107800,
+    "parts": 20,
+    "outcome": "Completed"
+  },
+  {
+    "test": "Replayed messages changed nothing",
+    "passed": true,
+    "time_ns": 1798087178529155800,
+    "replayed": 19
+  },
+  {
+    "test": "Broker sees only encrypted messages",
+    "passed": true,
+    "time_ns": 1798087178529343200,
+    "messages": 172
+  },
+  {
+    "test": "A wrong key gets no answer",
+    "passed": true,
+    "time_ns": 1798087180529694300
+  },
+  {
+    "test": "Every job was answered",
+    "passed": true,
+    "time_ns": 1798087180542501700,
+    "median_ms": 134.4,
+    "slowest_ms": 335.9
+  },
+  {
+    "test": "Restarting ESP32 B stops the batch safely",
+    "passed": true,
+    "time_ns": 1798087185383155800,
+    "seconds": 3.3,
+    "fault": "Inspector status is stale"
+  },
+  {
+    "test": "Stop recovers the link after the restart",
+    "passed": true,
+    "time_ns": 1798087199959353300,
+    "seconds": 17.9
+  },
+  {
+    "test": "No parts were made after the fault",
+    "passed": true,
+    "time_ns": 1798087199976507600
+  },
+  {
+    "test": "A new batch works after recovery",
+    "passed": true,
+    "time_ns": 1798087202084653400
+  },
+  {
+    "test": "Direct TCP link still works",
+    "passed": true,
+    "time_ns": 1798087205124276700
+  },
+  {
+    "test": "No login or topic is readable on the internet link",
+    "passed": true,
+    "time_ns": 1798087206611921300,
+    "bytes": 104936
+  }
+]

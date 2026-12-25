@@ -1,0 +1,34 @@
+[
+  {
+    "test": "B gives up version 1.4.1 and returns",
+    "passed": true,
+    "time_ns": 1798086875160360100,
+    "running": {
+      "version": "1.3.3",
+      "slot": 0,
+      "returned": true
+    },
+    "sent_s": 7.6,
+    "total_s": 20.9,
+    "message": "The new firmware did not work, so ESP32 B went back to the previous one"
+  },
+  {
+    "test": "The new firmware really was started",
+    "passed": true,
+    "time_ns": 1798086875160400000
+  },
+  {
+    "test": "The gateway is connected and Idle",
+    "passed": true,
+    "time_ns": 1798086875160405900,
+    "fault": null
+  },
+  {
+    "test": "A batch of 20 is correct afterwards",
+    "passed": true,
+    "time_ns": 1798086881428367800,
+    "parts": 20,
+    "outcome": "Completed",
+    "fault": null
+  }
+]

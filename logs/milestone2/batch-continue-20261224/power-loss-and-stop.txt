@@ -1,0 +1,6 @@
+PASS B restarts in the middle of a batch {'after_s': 3.2, 'fault': 'Inspector status is stale', 'inspected': 3}
+PASS batch continues {'after_s': 9.3, 'inspected': 3}
+PASS complete and correct {'accepted': 16, 'rejected': 4}
+PASS Stop while the batch waits {'seconds': 16.6, 'answer': {'cmd_id': 453, 'action': 'stop', 'phase': 'completion', 'state': 'Idle'}}
+PASS a stopped batch does not come back {}
+completion - user settings put back

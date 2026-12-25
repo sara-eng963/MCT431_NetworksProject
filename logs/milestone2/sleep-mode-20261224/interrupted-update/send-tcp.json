@@ -1,0 +1,41 @@
+[
+  {
+    "test": "B updates itself to 1.3.3 without USB",
+    "passed": false,
+    "time_ns": 1798085265637619900,
+    "running": {
+      "version": "1.3.2",
+      "slot": 1,
+      "returned": false
+    },
+    "sent_s": null,
+    "total_s": 56.2,
+    "message": "Inspector disconnected; active outcome is unknown"
+  },
+  {
+    "test": "B confirms the new firmware after the gateway's contact",
+    "passed": false,
+    "time_ns": 1798085265637679600
+  },
+  {
+    "test": "The gateway is connected and Idle",
+    "passed": false,
+    "time_ns": 1798085265637691000,
+    "fault": "Inspector disconnected; active outcome is unknown"
+  },
+  {
+    "test": "A batch of 20 is correct afterwards",
+    "passed": false,
+    "time_ns": 1798085265662396000,
+    "parts": 20,
+    "outcome": "Fault \u2014 batch incomplete",
+    "fault": "Inspector disconnected; active outcome is unknown"
+  },
+  {
+    "test": "No piece of the firmware is readable in the capture",
+    "passed": true,
+    "time_ns": 1798085266862879600,
+    "pieces_checked": 241,
+    "captured_bytes": 1378624
+  }
+]

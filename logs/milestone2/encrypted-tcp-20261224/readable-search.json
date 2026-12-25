@@ -1,0 +1,15 @@
+{
+  "note": "The same search on an older unencrypted capture (first log) and on the encrypted one",
+  "unencrypted": {
+    "pcap": "logs/milestone2/mode-switch-20261224/mode-switch.pcapng",
+    "messages": 39,
+    "readable": 39,
+    "bytes": 1719
+  },
+  "encrypted": {
+    "pcap": "logs/milestone2/encrypted-tcp-20261224/encrypted-tcp.pcapng",
+    "messages": 167,
+    "readable": 0,
+    "bytes": 10075
+  }
+}

@@ -1,0 +1,13 @@
+{"event": "mqtt_connected", "time_ns": 1798064980772172400, "monotonic_ns": 1098065295778100}
+{"event": "mode_changed", "time_ns": 1798064981162873000, "monotonic_ns": 1098065686478400, "mode": "benchmark"}
+{"event": "command_received", "time_ns": 1798064981526871600, "monotonic_ns": 1098066050476600, "source": "mqtt", "cmd_id": 1, "action": "start"}
+{"event": "command_rejected", "time_ns": 1798064981527098000, "monotonic_ns": 1098066050703100, "source": "mqtt", "cmd_id": 1, "reason": "Switch to Production mode first", "action": "start"}
+{"event": "mode_changed", "time_ns": 1798064981596013700, "monotonic_ns": 1098066119618600, "mode": "production"}
+{"event": "connected", "time_ns": 1798064981783409400, "monotonic_ns": 1098066307014900, "serial_port": "COM9", "host": "192.168.1.60", "port": 9000}
+{"event": "mqtt_connected", "time_ns": 1798065016026125300, "monotonic_ns": 1098100549730500}
+{"event": "connected", "time_ns": 1798065016783422400, "monotonic_ns": 1098101307027400, "serial_port": "COM9", "host": "192.168.1.60", "port": 9000}
+{"event": "fault", "time_ns": 1798065352345702300, "monotonic_ns": 1098436869308500, "reason": "Inspector status is stale", "batch_id": 0}
+{"event": "command_delivery", "time_ns": 1798068229692513900, "monotonic_ns": 1101314216118800, "cmd_id": 67, "action": "stop", "source": "http"}
+{"event": "command_acceptance", "time_ns": 1798068229692599800, "monotonic_ns": 1101314216204700, "cmd_id": 67, "action": "stop", "source": "http"}
+{"event": "command_completion", "time_ns": 1798068229730215100, "monotonic_ns": 1101314253820200, "cmd_id": 67, "action": "stop", "phase": "completion", "state": "Idle"}
+{"event": "fault", "time_ns": 1798070088366882600, "monotonic_ns": 1103172890487900, "reason": "Inspector status is stale", "batch_id": 0}

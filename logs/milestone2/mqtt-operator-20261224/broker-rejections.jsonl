@@ -1,0 +1,8 @@
+{"time_ns": 1798061818547592800, "kind": "login", "reason": "Wrong username or password", "username": "operator", "client_id": "operator-bbf0df88", "address": "192.168.1.47", "topic": null}
+{"time_ns": 1798061818549768800, "kind": "login", "reason": "Wrong username or password", "username": "intruder", "client_id": "intruder-9c68dc64", "address": "192.168.1.47", "topic": null}
+{"time_ns": 1798061818560997400, "kind": "login", "reason": "Login without a username", "username": "", "client_id": "-574bb8dd", "address": "192.168.1.47", "topic": null}
+{"time_ns": 1798061818595049200, "kind": "login", "reason": "Client ID belongs to account 'production-gateway'", "username": "viewer", "client_id": "production-gateway", "address": "192.168.1.47", "topic": null}
+{"time_ns": 1798061818619827100, "kind": "publish", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-e0bc644b", "address": "192.168.1.47", "topic": "mct431/operator/command"}
+{"time_ns": 1798061843261240400, "kind": "publish", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-bdadafa4", "address": "192.168.1.47", "topic": "mct431/operator/command-id"}
+{"time_ns": 1798064474312908200, "kind": "publish", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-47547907", "address": "192.168.1.47", "topic": "mct431/operator/command-id"}
+{"time_ns": 1798064486187749400, "kind": "publish", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-3db76e95", "address": "192.168.1.47", "topic": "mct431/operator/command-id"}

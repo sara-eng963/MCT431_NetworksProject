@@ -1,0 +1,113 @@
+Processing inspection (platform: espressif32@6.12.0; board: esp32dev; framework: espidf)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (6.12.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-espidf @ 3.50500.0 (5.5.0) 
+ - tool-cmake @ 3.30.2 
+ - tool-esp-rom-elfs @ 0.0.1+20241011 
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0) 
+ - tool-idf @ 1.0.1 
+ - tool-mconf @ 1.4060000.20190628 (406.0.0) 
+ - tool-mkfatfs @ 2.0.1 
+ - tool-mklittlefs @ 1.203.210628 (2.3) 
+ - tool-mkspiffs @ 2.230.0 (2.30) 
+ - tool-ninja @ 1.9.0 
+ - tool-riscv32-esp-elf-gdb @ 11.2.0+20220823 
+ - tool-xtensa-esp-elf-gdb @ 11.2.0+20230208 
+ - toolchain-esp32ulp @ 1.23800.240113 (2.38.0) 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20241119
+Reading CMake configuration...
+Warning! Flash memory size mismatch detected. Expected 4MB, found 2MB!
+Please select a proper value in your `sdkconfig.defaults` or via the `menuconfig` target!
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Compiling .pio\build\inspection\main\main.c.o
+Linking .pio\build\inspection\firmware.elf
+Retrieving maximum program size .pio\build\inspection\firmware.elf
+Checking size .pio\build\inspection\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  10.1% (used 33040 bytes from 327680 bytes)
+Flash: [========  ]  77.1% (used 808753 bytes from 1048576 bytes)
+Building .pio\build\inspection\firmware.bin with action:
+  "$PYTHONEXE" "$OBJCOPY" --chip esp32 elf2image --flash_mode ${__get_board_flash_mode(__env__)} --flash_freq ${__get_board_f_image(__env__)} --flash_size 4MB --elf-sha256-offset 0xb0 -o $TARGET $SOURCES
+Building .pio\build\inspection\firmware.bin
+esptool.py v4.9.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Configuring upload protocol...
+AVAILABLE: cmsis-dap, esp-bridge, esp-prog, espota, esptool, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa
+CURRENT: upload_protocol = esptool
+Looking for upload port...
+Using manually specified: COM3
+Uploading .pio\build\inspection\firmware.bin
+esptool.py v4.9.0
+Serial port COM3
+Connecting....
+Chip is ESP32-D0WD-V3 (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 3c:8a:1f:b0:4b:a8
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000d5fff...
+SHA digest in image updated
+Compressed 26896 bytes to 16614...
+Writing at 0x00001000... (50 %)
+Writing at 0x000077df... (100 %)
+Wrote 26896 bytes (16614 compressed) at 0x00001000 in 1.8 seconds (effective 117.1 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 383.4 kbit/s)...
+Hash of data verified.
+Compressed 809152 bytes to 500269...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001e653... (6 %)
+Writing at 0x00027f1a... (9 %)
+Writing at 0x000321bc... (12 %)
+Writing at 0x00037a52... (16 %)
+Writing at 0x0003d429... (19 %)
+Writing at 0x00042c9a... (22 %)
+Writing at 0x000488f4... (25 %)
+Writing at 0x0004e6a6... (29 %)
+Writing at 0x000546c4... (32 %)
+Writing at 0x0005a1bb... (35 %)
+Writing at 0x0005fffc... (38 %)
+Writing at 0x00065e31... (41 %)
+Writing at 0x0006c3c2... (45 %)
+Writing at 0x00072216... (48 %)
+Writing at 0x000777db... (51 %)
+Writing at 0x0007cc28... (54 %)
+Writing at 0x00082978... (58 %)
+Writing at 0x0008852c... (61 %)
+Writing at 0x0008dd88... (64 %)
+Writing at 0x00093600... (67 %)
+Writing at 0x0009954d... (70 %)
+Writing at 0x000a0773... (74 %)
+Writing at 0x000a945b... (77 %)
+Writing at 0x000aee9b... (80 %)
+Writing at 0x000b5271... (83 %)
+Writing at 0x000baf12... (87 %)
+Writing at 0x000c12d5... (90 %)
+Writing at 0x000c6e54... (93 %)
+Writing at 0x000cd192... (96 %)
+Writing at 0x000d24ae... (100 %)
+Wrote 809152 bytes (500269 compressed) at 0x00010000 in 44.4 seconds (effective 145.8 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+========================= [SUCCESS] Took 60.12 seconds =========================

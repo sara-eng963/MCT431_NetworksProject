@@ -1,0 +1,41 @@
+[
+  {
+    "test": "B updates itself to 1.2.0 without USB",
+    "passed": true,
+    "time_ns": 1798080771957553900,
+    "running": {
+      "version": "1.2.0",
+      "slot": 1,
+      "returned": false
+    },
+    "sent_s": 29.2,
+    "total_s": 39.5,
+    "message": "ESP32 B runs the new firmware"
+  },
+  {
+    "test": "B confirms the new firmware after the gateway's contact",
+    "passed": true,
+    "time_ns": 1798080771957590200
+  },
+  {
+    "test": "The gateway is connected and Idle",
+    "passed": true,
+    "time_ns": 1798080771957596300,
+    "fault": null
+  },
+  {
+    "test": "A batch of 20 is correct afterwards",
+    "passed": true,
+    "time_ns": 1798080778270454500,
+    "parts": 20,
+    "outcome": "Completed",
+    "fault": null
+  },
+  {
+    "test": "No piece of the firmware is readable in the capture",
+    "passed": true,
+    "time_ns": 1798080779592577300,
+    "pieces_checked": 245,
+    "captured_bytes": 1432760
+  }
+]

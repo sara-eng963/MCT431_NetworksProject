@@ -1,0 +1,160 @@
+INFO:     Started server process [30188]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59477 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:64211 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     192.168.100.38:64212 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     192.168.100.38:61047 - "GET / HTTP/1.1" 200 OK
+INFO:     192.168.100.38:55745 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+INFO:     192.168.100.38:61047 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     192.168.100.38:61047 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.100.22:60627 - "GET / HTTP/1.1" 200 OK
+INFO:     192.168.100.22:60627 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     192.168.100.22:62622 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+INFO:     192.168.100.22:60627 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+Connected: boot=2633902619, state=IDLE, batch=3763786410
+cmd 322: delivery OK
+cmd 322: acceptance OK
+cmd 322: completion OK
+INFO:     192.168.100.22:53194 - "POST /api/connect HTTP/1.1" 200 OK
+Connected: boot=2633902619, state=IDLE, batch=3763786410
+cmd 323: delivery OK
+cmd 323: acceptance OK
+cmd 323: completion OK
+INFO:     192.168.100.22:53194 - "POST /api/connect HTTP/1.1" 200 OK
+INFO:     192.168.100.22:54095 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 324: delivery OK
+cmd 324: acceptance OK
+cmd 324: completion OK
+INFO:     192.168.100.22:54095 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64172 - "GET /api/status HTTP/1.1" 200 OK
+Connection stopped: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5))
+INFO:     192.168.100.22:50413 - "POST /api/connect HTTP/1.1" 409 Conflict
+Connected: boot=3658617762, state=IDLE, batch=0
+INFO:     127.0.0.1:51964 - "POST /api/connect HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55433 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     192.168.100.22:52153 - "GET / HTTP/1.1" 200 OK
+INFO:     192.168.100.22:52153 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     192.168.100.22:49908 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+Connected: boot=3658617762, state=IDLE, batch=0
+INFO:     192.168.100.22:57845 - "POST /api/connect HTTP/1.1" 200 OK
+INFO:     192.168.100.22:65317 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 327: delivery OK
+cmd 327: acceptance OK
+cmd 327: completion OK
+INFO:     192.168.100.22:65317 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     192.168.100.22:65317 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 328: delivery OK
+cmd 328: acceptance OK
+cmd 328: completion OK
+INFO:     192.168.100.22:65317 - "POST /api/command HTTP/1.1" 200 OK
+Part 1: produced #1
+Part 2: produced #2
+Part 3: produced #3
+Part 4: produced #4
+Part 5: produced #5
+Part 6: produced #6
+Part 7: produced #7
+Part 8: produced #8
+Part 9: produced #9
+Part 10: produced #10
+Part 11: produced #11
+Part 12: produced #12
+Part 13: produced #13
+Part 14: produced #14
+Part 15: produced #15
+Part 16: produced #16
+Part 17: produced #17
+Part 18: produced #18
+Part 19: produced #19
+Part 20: produced #20
+Part 21: produced #21
+Part 22: produced #22
+Part 23: produced #23
+Part 24: produced #24
+Part 25: produced #25
+Part 26: produced #26
+Part 27: produced #27
+Part 28: produced #28
+Part 29: produced #29
+Part 30: produced #30
+Part 31: produced #31
+Part 32: produced #32
+Part 33: produced #33
+Part 34: produced #34
+Part 35: produced #35
+Part 36: produced #36
+Part 37: produced #37
+Part 38: produced #38
+Part 39: produced #39
+Part 40: produced #40
+Part 41: produced #41
+Part 42: produced #42
+Part 43: produced #43
+Part 44: produced #44
+Part 45: produced #45
+Part 46: produced #46
+Part 47: produced #47
+Part 48: produced #48
+Part 49: produced #49
+Part 50: produced #50 (production finished; inspection not implemented)
+INFO:     192.168.100.22:53267 - "POST /api/command-id HTTP/1.1" 200 OK
+Connected: boot=3658617762, state=IDLE, batch=4191637809
+cmd 379: delivery OK
+cmd 379: acceptance OK
+cmd 379: completion OK
+INFO:     192.168.100.22:53267 - "POST /api/command HTTP/1.1" 200 OK
+Connected: boot=3658617762, state=IDLE, batch=4191637809
+cmd 380: delivery OK
+cmd 380: acceptance OK
+cmd 380: completion OK
+INFO:     192.168.100.22:56439 - "POST /api/connect HTTP/1.1" 200 OK
+INFO:     192.168.100.22:55415 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 381: delivery OK
+cmd 381: acceptance OK
+cmd 381: completion OK
+INFO:     192.168.100.22:55415 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     192.168.100.22:55415 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 382: delivery OK
+cmd 382: acceptance OK
+cmd 382: completion OK
+INFO:     192.168.100.22:55415 - "POST /api/command HTTP/1.1" 200 OK
+Part 51: produced #1
+Part 52: produced #2
+Part 53: produced #3
+Part 54: produced #4
+Part 55: produced #5
+Part 56: produced #6
+Part 57: produced #7
+Part 58: produced #8
+Part 59: produced #9
+Part 60: produced #10
+Part 61: produced #11
+Part 62: produced #12
+Part 63: produced #13
+Part 64: produced #14
+Part 65: produced #15
+Part 66: produced #16
+Part 67: produced #17
+Part 68: produced #18
+Part 69: produced #19
+Part 70: produced #20
+Part 71: produced #21
+Part 72: produced #22
+Part 73: produced #23
+Part 74: produced #24
+Part 75: produced #25
+Part 76: produced #26
+Part 77: produced #27
+Part 78: produced #28
+Part 79: produced #29
+Part 80: produced #30 (production finished; inspection not implemented)
+INFO:     192.168.100.38:56314 - "GET / HTTP/1.1" 200 OK
+INFO:     192.168.100.38:50253 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+INFO:     192.168.100.38:56314 - "GET /api/setup HTTP/1.1" 200 OK

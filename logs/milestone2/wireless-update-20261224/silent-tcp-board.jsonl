@@ -1,0 +1,69 @@
+{"time_ns": 1798080868053062100, "text": "{\"event\":\"health\",\"rssi\":-68,\"broker\":true,\"free_heap\":133336,\"lowest_heap\":123960}"}
+{"time_ns": 1798080874606003800, "text": "{\"event\":\"firmware_received\"}"}
+{"time_ns": 1798080875621048900, "text": "{\"event\":\"wifi_lost\",\"reason\":8}"}
+{"time_ns": 1798080875703275900, "text": "ets Jul 29 2019 12:21:46"}
+{"time_ns": 1798080875708130200, "text": "rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)"}
+{"time_ns": 1798080875711005300, "text": "configsip: 0, SPIWP:0xee"}
+{"time_ns": 1798080875717051400, "text": "clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00"}
+{"time_ns": 1798080875719003700, "text": "mode:DIO, clock div:2"}
+{"time_ns": 1798080875721070000, "text": "load:0x3fff0040,len:7056"}
+{"time_ns": 1798080875723988600, "text": "load:0x40078000,len:16044"}
+{"time_ns": 1798080875726034100, "text": "load:0x40080400,len:3788"}
+{"time_ns": 1798080875727075000, "text": "entry 0x40080620"}
+{"time_ns": 1798080875907069900, "text": "{\"event\":\"firmware\",\"version\":\"1.2.2\",\"slot\":0,\"on_trial\":true,\"returned\":false}"}
+{"time_ns": 1798080875909138600, "text": "{\"event\":\"test_never_joins\"}"}
+{"time_ns": 1798080995892444900, "text": "{\"event\":\"firmware_returned\",\"reason\":\"no_gateway\"}"}
+{"time_ns": 1798080996352078500, "text": "ets Jul 29 2019 12:21:46"}
+{"time_ns": 1798080996357128700, "text": "rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)"}
+{"time_ns": 1798080996359145200, "text": "configsip: 0, SPIWP:0xee"}
+{"time_ns": 1798080996365278500, "text": "clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00"}
+{"time_ns": 1798080996367342400, "text": "mode:DIO, clock div:2"}
+{"time_ns": 1798080996370014500, "text": "load:0x3fff0040,len:7056"}
+{"time_ns": 1798080996372075300, "text": "load:0x40078000,len:16044"}
+{"time_ns": 1798080996374249400, "text": "load:0x40080400,len:3788"}
+{"time_ns": 1798080996376229200, "text": "entry 0x40080620"}
+{"time_ns": 1798080996888138600, "text": "{\"event\":\"firmware\",\"version\":\"1.2.0\",\"slot\":1,\"on_trial\":false,\"returned\":true}"}
+{"time_ns": 1798080996892151700, "text": "{\"setup_required\":true,\"saved_network\":true}"}
+{"time_ns": 1798081005297142600, "text": "{\"ip\":\"192.168.1.60\",\"port\":9000}"}
+{"time_ns": 1798081005304164800, "text": "{\"event\":\"health\",\"rssi\":-66,\"broker\":false,\"free_heap\":168740,\"lowest_heap\":166028}"}
+{"time_ns": 1798081007581214400, "text": "{\"event\":\"health\",\"rssi\":-74,\"broker\":true,\"free_heap\":132532,\"lowest_heap\":125180}"}
+{"time_ns": 1798081008705334900, "text": "{\"event\":\"inspection_request\",\"job_id\":978,\"batch_id\":4055583687,\"part_id\":\"867\"}"}
+{"time_ns": 1798081008769222600, "text": "{\"event\":\"inspection_completed\",\"job_id\":978,\"part_id\":\"867\",\"verdict\":\"FAIL\"}"}
+{"time_ns": 1798081009060021900, "text": "{\"event\":\"inspection_request\",\"job_id\":979,\"batch_id\":4055583687,\"part_id\":\"868\"}"}
+{"time_ns": 1798081009109270200, "text": "{\"event\":\"inspection_completed\",\"job_id\":979,\"part_id\":\"868\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081009281200800, "text": "{\"event\":\"inspection_request\",\"job_id\":980,\"batch_id\":4055583687,\"part_id\":\"869\"}"}
+{"time_ns": 1798081009350194100, "text": "{\"event\":\"inspection_completed\",\"job_id\":980,\"part_id\":\"869\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081009641035300, "text": "{\"event\":\"inspection_request\",\"job_id\":981,\"batch_id\":4055583687,\"part_id\":\"870\"}"}
+{"time_ns": 1798081009709264000, "text": "{\"event\":\"inspection_completed\",\"job_id\":981,\"part_id\":\"870\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081009877290100, "text": "{\"event\":\"inspection_request\",\"job_id\":982,\"batch_id\":4055583687,\"part_id\":\"871\"}"}
+{"time_ns": 1798081009940038700, "text": "{\"event\":\"inspection_completed\",\"job_id\":982,\"part_id\":\"871\",\"verdict\":\"FAIL\"}"}
+{"time_ns": 1798081010220154400, "text": "{\"event\":\"inspection_request\",\"job_id\":983,\"batch_id\":4055583687,\"part_id\":\"872\"}"}
+{"time_ns": 1798081010290068100, "text": "{\"event\":\"inspection_completed\",\"job_id\":983,\"part_id\":\"872\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081010564206900, "text": "{\"event\":\"inspection_request\",\"job_id\":984,\"batch_id\":4055583687,\"part_id\":\"873\"}"}
+{"time_ns": 1798081010629187900, "text": "{\"event\":\"inspection_completed\",\"job_id\":984,\"part_id\":\"873\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081010782132800, "text": "{\"event\":\"inspection_request\",\"job_id\":985,\"batch_id\":4055583687,\"part_id\":\"874\"}"}
+{"time_ns": 1798081010849141100, "text": "{\"event\":\"inspection_completed\",\"job_id\":985,\"part_id\":\"874\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081011106328700, "text": "{\"event\":\"inspection_request\",\"job_id\":986,\"batch_id\":4055583687,\"part_id\":\"875\"}"}
+{"time_ns": 1798081011169267100, "text": "{\"event\":\"inspection_completed\",\"job_id\":986,\"part_id\":\"875\",\"verdict\":\"FAIL\"}"}
+{"time_ns": 1798081011455070000, "text": "{\"event\":\"inspection_request\",\"job_id\":987,\"batch_id\":4055583687,\"part_id\":\"876\"}"}
+{"time_ns": 1798081011519135000, "text": "{\"event\":\"inspection_completed\",\"job_id\":987,\"part_id\":\"876\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081011684346800, "text": "{\"event\":\"inspection_request\",\"job_id\":988,\"batch_id\":4055583687,\"part_id\":\"877\"}"}
+{"time_ns": 1798081011749297300, "text": "{\"event\":\"inspection_completed\",\"job_id\":988,\"part_id\":\"877\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081012045088400, "text": "{\"event\":\"inspection_request\",\"job_id\":989,\"batch_id\":4055583687,\"part_id\":\"878\"}"}
+{"time_ns": 1798081012109111500, "text": "{\"event\":\"inspection_completed\",\"job_id\":989,\"part_id\":\"878\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081012279317600, "text": "{\"event\":\"inspection_request\",\"job_id\":990,\"batch_id\":4055583687,\"part_id\":\"879\"}"}
+{"time_ns": 1798081012339327400, "text": "{\"event\":\"inspection_completed\",\"job_id\":990,\"part_id\":\"879\",\"verdict\":\"FAIL\"}"}
+{"time_ns": 1798081012638367100, "text": "{\"event\":\"inspection_request\",\"job_id\":991,\"batch_id\":4055583687,\"part_id\":\"880\"}"}
+{"time_ns": 1798081012692206900, "text": "{\"event\":\"inspection_completed\",\"job_id\":991,\"part_id\":\"880\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081012979210500, "text": "{\"event\":\"inspection_request\",\"job_id\":992,\"batch_id\":4055583687,\"part_id\":\"881\"}"}
+{"time_ns": 1798081013039313700, "text": "{\"event\":\"inspection_completed\",\"job_id\":992,\"part_id\":\"881\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081013262990400, "text": "{\"event\":\"inspection_request\",\"job_id\":993,\"batch_id\":4055583687,\"part_id\":\"882\"}"}
+{"time_ns": 1798081013329152600, "text": "{\"event\":\"inspection_completed\",\"job_id\":993,\"part_id\":\"882\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081013483123600, "text": "{\"event\":\"inspection_request\",\"job_id\":994,\"batch_id\":4055583687,\"part_id\":\"883\"}"}
+{"time_ns": 1798081013549338100, "text": "{\"event\":\"inspection_completed\",\"job_id\":994,\"part_id\":\"883\",\"verdict\":\"FAIL\"}"}
+{"time_ns": 1798081013842283500, "text": "{\"event\":\"inspection_request\",\"job_id\":995,\"batch_id\":4055583687,\"part_id\":\"884\"}"}
+{"time_ns": 1798081013909168300, "text": "{\"event\":\"inspection_completed\",\"job_id\":995,\"part_id\":\"884\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081014074213800, "text": "{\"event\":\"inspection_request\",\"job_id\":996,\"batch_id\":4055583687,\"part_id\":\"885\"}"}
+{"time_ns": 1798081014139148000, "text": "{\"event\":\"inspection_completed\",\"job_id\":996,\"part_id\":\"885\",\"verdict\":\"PASS\"}"}
+{"time_ns": 1798081014456994800, "text": "{\"event\":\"inspection_request\",\"job_id\":997,\"batch_id\":4055583687,\"part_id\":\"886\"}"}
+{"time_ns": 1798081014519333600, "text": "{\"event\":\"inspection_completed\",\"job_id\":997,\"part_id\":\"886\",\"verdict\":\"PASS\"}"}

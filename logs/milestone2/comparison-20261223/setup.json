@@ -1,0 +1,13 @@
+{
+  "role": "replacement ESP32 B",
+  "mac": "3c:8a:1f:af:c2:18",
+  "host": "192.168.1.60",
+  "gateway_ip": "192.168.1.47",
+  "usb_port": "COM3",
+  "ports": {"tcp": 9001, "udp": 9002, "modbus-tcp": 502, "mqtt_broker": 18883},
+  "started_utc": "2026-12-23T18:42:42Z",
+  "last_run_started_utc": "2026-12-23T20:15:25Z",
+  "tcp_nodelay": "all TCP-based protocols, including B's MQTT client and the broker",
+  "inspection_firmware_sha256": "9bcfa4dd4f79e808729ddd0c5289c3a22342aa27ad380a753ee3c0eec35d268a",
+  "supersedes_for_comparison": "mqtt-replacement-20261223-020004"
+}

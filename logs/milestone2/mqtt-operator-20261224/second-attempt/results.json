@@ -1,0 +1,222 @@
+[
+  {
+    "test": "Operator and viewer log in",
+    "passed": true,
+    "time_ns": 1798061783490327300
+  },
+  {
+    "test": "Wrong password refused",
+    "passed": true,
+    "time_ns": 1798061783526532100,
+    "answer": "Login refused: Not authorized"
+  },
+  {
+    "test": "Unknown account refused",
+    "passed": true,
+    "time_ns": 1798061783528266100,
+    "answer": "Login refused: Not authorized"
+  },
+  {
+    "test": "Missing login refused",
+    "passed": true,
+    "time_ns": 1798061783530289000,
+    "answer": "Login refused: Not authorized"
+  },
+  {
+    "test": "Stolen gateway client ID refused",
+    "passed": true,
+    "time_ns": 1798061783586479100,
+    "answer": "Login refused: Not authorized"
+  },
+  {
+    "test": "Viewer may not send Stop",
+    "passed": true,
+    "time_ns": 1798061783610415300,
+    "reply": {
+      "phase": "rejected",
+      "time_ms": 1798061783608,
+      "cmd_id": null,
+      "reason": "Account 'viewer' may not publish here",
+      "client_id": "viewer-a9c5d9be"
+    }
+  },
+  {
+    "test": "Broken JSON rejected",
+    "passed": false,
+    "time_ns": 1798061783614102700,
+    "reply": {
+      "phase": "rejected",
+      "time_ms": 1798061783608,
+      "cmd_id": null,
+      "reason": "Account 'viewer' may not publish here",
+      "client_id": "viewer-a9c5d9be"
+    }
+  },
+  {
+    "test": "Command without an ID rejected",
+    "passed": false,
+    "time_ns": 1798061783629494700,
+    "reply": {
+      "phase": "rejected",
+      "time_ms": 1798061783612,
+      "cmd_id": null,
+      "reason": "Malformed: Invalid JSON: expected value at line 1 column 1"
+    }
+  },
+  {
+    "test": "Text instead of a number rejected",
+    "passed": false,
+    "time_ns": 1798061783633348400,
+    "reply": {
+      "phase": "rejected",
+      "time_ms": 1798061783616,
+      "cmd_id": null,
+      "reason": "Malformed: cmd_id: Field required"
+    }
+  },
+  {
+    "test": "Start before Configure rejected",
+    "passed": true,
+    "time_ns": 1798061783635817900,
+    "phases": [
+      {
+        "phase": "delivery",
+        "time_ms": 1798061783634,
+        "cmd_id": 16,
+        "action": "start"
+      },
+      {
+        "phase": "rejected",
+        "time_ms": 1798061783635,
+        "cmd_id": 16,
+        "reason": "Configure before Start",
+        "action": "start"
+      }
+    ]
+  },
+  {
+    "test": "Configure: three separate phases",
+    "passed": true,
+    "time_ns": 1798061783752280800,
+    "phases": [
+      {
+        "phase": "delivery",
+        "time_ms": 1798061783637,
+        "cmd_id": 17,
+        "action": "configure"
+      },
+      {
+        "phase": "acceptance",
+        "time_ms": 1798061783637,
+        "cmd_id": 17,
+        "action": "configure"
+      },
+      {
+        "phase": "completion",
+        "time_ms": 1798061783751,
+        "cmd_id": 17,
+        "action": "configure",
+        "result": "success",
+        "state": "Idle",
+        "duplicate": false
+      }
+    ]
+  },
+  {
+    "test": "Repeated Start runs once",
+    "passed": true,
+    "time_ns": 1798061783769711400,
+    "first": [
+      {
+        "phase": "delivery",
+        "time_ms": 1798061783754,
+        "cmd_id": 18,
+        "action": "start"
+      },
+      {
+        "phase": "acceptance",
+        "time_ms": 1798061783754,
+        "cmd_id": 18,
+        "action": "start"
+      },
+      {
+        "phase": "completion",
+        "time_ms": 1798061783767,
+        "cmd_id": 18,
+        "action": "start",
+        "result": "success",
+        "state": "Running",
+        "duplicate": false
+      }
+    ],
+    "repeated": [
+      {
+        "phase": "delivery",
+        "time_ms": 1798061783768,
+        "cmd_id": 18,
+        "action": "start"
+      },
+      {
+        "phase": "completion",
+        "time_ms": 1798061783768,
+        "cmd_id": 18,
+        "action": "start",
+        "result": "success",
+        "state": "Running",
+        "duplicate": true
+      }
+    ]
+  },
+  {
+    "test": "Pause and Resume",
+    "passed": true,
+    "time_ns": 1798061783802858400
+  },
+  {
+    "test": "Batch started over MQTT completes with correct verdicts",
+    "passed": true,
+    "time_ns": 1798061786495339800,
+    "batch_id": 3117329144,
+    "accepted": 6,
+    "rejected": 2
+  },
+  {
+    "test": "Viewer saw live status up to completion",
+    "passed": true,
+    "time_ns": 1798061787695720500,
+    "updates": 14
+  },
+  {
+    "test": "Stop aborts a running batch",
+    "passed": true,
+    "time_ns": 1798061787937094600,
+    "phases": [
+      {
+        "phase": "delivery",
+        "time_ms": 1798061787779,
+        "cmd_id": 31,
+        "action": "stop"
+      },
+      {
+        "phase": "acceptance",
+        "time_ms": 1798061787779,
+        "cmd_id": 31,
+        "action": "stop"
+      },
+      {
+        "phase": "completion",
+        "time_ms": 1798061787913,
+        "cmd_id": 31,
+        "action": "stop",
+        "result": "success",
+        "state": "Idle",
+        "duplicate": false
+      }
+    ]
+  },
+  {
+    "test": "HTTP still works",
+    "passed": true,
+    "time_ns": 1798061787939510800
+  }
+]

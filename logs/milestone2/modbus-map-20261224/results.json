@@ -1,0 +1,54 @@
+[
+  {
+    "test": "Status is 0 before the first write",
+    "passed": true
+  },
+  {
+    "test": "16-byte record: 13 registers, status 1, same record returned",
+    "passed": true
+  },
+  {
+    "test": "64-byte record: 37 registers, status 1, same record returned",
+    "passed": true
+  },
+  {
+    "test": "128-byte record: 69 registers, status 1, same record returned",
+    "passed": true
+  },
+  {
+    "test": "Corrupted record: write succeeds, status 2, old result cleared",
+    "passed": true
+  },
+  {
+    "test": "Unsupported function 0x06 gives exception 01",
+    "passed": true
+  },
+  {
+    "test": "Reading the request block gives exception 02",
+    "passed": true
+  },
+  {
+    "test": "Reading past address 169 gives exception 02",
+    "passed": true
+  },
+  {
+    "test": "Writing the result block gives exception 02",
+    "passed": true
+  },
+  {
+    "test": "Writing 12 registers gives exception 03",
+    "passed": true
+  },
+  {
+    "test": "Reading 71 registers gives exception 03",
+    "passed": true
+  },
+  {
+    "test": "A new connection cannot read the old result",
+    "passed": true
+  },
+  {
+    "test": "Wrong unit ID closes the connection",
+    "passed": true
+  }
+]

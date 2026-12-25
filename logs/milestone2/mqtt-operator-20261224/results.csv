@@ -1,0 +1,18 @@
+test,passed,time_ns
+Operator and viewer log in,True,1798061818512306800
+Wrong password refused,True,1798061818548770100
+Unknown account refused,True,1798061818550422100
+Missing login refused,True,1798061818561649600
+Stolen gateway client ID refused,True,1798061818597226900
+Viewer may not send Stop,True,1798061818633973100
+Broken JSON rejected,True,1798061818638963500
+Command without an ID rejected,True,1798061818642383800
+Text instead of a number rejected,True,1798061818647252100
+Start before Configure rejected,True,1798061818650082000
+Configure: three separate phases,True,1798061818678187300
+Repeated Start runs once,True,1798061818696276800
+Pause and Resume,True,1798061818728595700
+Batch started over MQTT completes with correct verdicts,True,1798061821522322800
+Viewer saw live status up to completion,True,1798061822722709400
+Stop aborts a running batch,True,1798061822863679700
+HTTP still works,True,1798061822876862400

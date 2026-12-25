@@ -1,0 +1,30 @@
+[
+  {
+    "test": "The gateway disappears halfway: B keeps its firmware",
+    "passed": true,
+    "time_ns": 1798081196536565800,
+    "running": {
+      "version": "1.1.0",
+      "slot": 0,
+      "returned": false
+    }
+  },
+  {
+    "test": "B is reset halfway: B keeps its firmware",
+    "passed": true,
+    "time_ns": 1798081236323498000,
+    "running": {
+      "version": "1.1.0",
+      "slot": 0,
+      "returned": false
+    }
+  },
+  {
+    "test": "A batch of 20 is correct afterwards",
+    "passed": true,
+    "time_ns": 1798081244750136500,
+    "parts": 20,
+    "outcome": "Completed",
+    "fault": null
+  }
+]

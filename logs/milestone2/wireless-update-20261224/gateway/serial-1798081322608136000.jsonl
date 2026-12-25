@@ -1,0 +1,57 @@
+{"time_ns": 1798081322814467400, "monotonic_ns": 1114407338072500, "event": "rx", "atr_hex": "0000000053460016040a5738e6c8f3491100000000000003d20000000c00b6a4"}
+{"time_ns": 1798081322814619400, "monotonic_ns": 1114407338224300, "event": "stale_part", "boot_id": 173488358, "batch_id": 3371387153, "part_id": 978}
+{"time_ns": 1798081323314569800, "monotonic_ns": 1114407838174800, "event": "rx", "atr_hex": "0000000053470016040a5738e6c8f3491100000000000003d20000000c00f310"}
+{"time_ns": 1798081323314644300, "monotonic_ns": 1114407838249200, "event": "stale_part", "boot_id": 173488358, "batch_id": 3371387153, "part_id": 978}
+{"time_ns": 1798081323334251400, "monotonic_ns": 1114407857856700, "event": "rx", "atr_hex": "000000005348001201010a5738e6c8f349110000000c0000044a9150"}
+{"time_ns": 1798081323334327700, "monotonic_ns": 1114407857932600, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "RUNNING", "produced": 12}
+{"time_ns": 1798081323334652000, "monotonic_ns": 1114407858257700, "event": "tx", "wire_hex": "c00000000000000005060a5738e604a9c0"}
+{"time_ns": 1798081323342530700, "monotonic_ns": 1114407866136000, "event": "tx", "wire_hex": "c00000000000010016020a5738e60000044ec8f34911050000000000000000e47ac0"}
+{"time_ns": 1798081323342573500, "monotonic_ns": 1114407866178500, "event": "command_requested", "cmd_id": 1102, "operation": "stop", "batch_id": 3371387153}
+{"time_ns": 1798081323349825400, "monotonic_ns": 1114407873430600, "event": "rx", "atr_hex": "000000005349000c030a5738e60000044e010001ae9a"}
+{"time_ns": 1798081323349899500, "monotonic_ns": 1114407873504500, "event": "delivery", "cmd_id": 1102, "result": "OK", "state": "RUNNING"}
+{"time_ns": 1798081323352527100, "monotonic_ns": 1114407876132200, "event": "rx", "atr_hex": "00000000534a000c030a5738e60000044e02000114ef"}
+{"time_ns": 1798081323352580200, "monotonic_ns": 1114407876185200, "event": "acceptance", "cmd_id": 1102, "result": "OK", "state": "RUNNING"}
+{"time_ns": 1798081323355327000, "monotonic_ns": 1114407878931800, "event": "rx", "atr_hex": "00000000534b000c030a5738e60000044e0300009d02"}
+{"time_ns": 1798081323355357400, "monotonic_ns": 1114407878962200, "event": "completion", "cmd_id": 1102, "result": "OK", "state": "IDLE"}
+{"time_ns": 1798081323355404500, "monotonic_ns": 1114407879009800, "event": "batch_aborted", "batch_id": 3371387153}
+{"time_ns": 1798081323367876600, "monotonic_ns": 1114407891481600, "event": "rx", "atr_hex": "00000000534c001201000a5738e6c8f349110000000c0000044ea68d"}
+{"time_ns": 1798081323367925200, "monotonic_ns": 1114407891530000, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081323890090900, "monotonic_ns": 1114408413696500, "event": "tx", "wire_hex": "c00000000000020005060a5738e68b0fc0"}
+{"time_ns": 1798081324334454000, "monotonic_ns": 1114408858059400, "event": "rx", "atr_hex": "00000000534d001201000a5738e6c8f349110000000c0000044e737b"}
+{"time_ns": 1798081324334558700, "monotonic_ns": 1114408858163600, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081324390665100, "monotonic_ns": 1114408914270400, "event": "tx", "wire_hex": "c00000000000030005060a5738e6ccdcc0"}
+{"time_ns": 1798081324941067100, "monotonic_ns": 1114409464672600, "event": "tx", "wire_hex": "c00000000000040005060a5738e60bc4c0"}
+{"time_ns": 1798081325334160100, "monotonic_ns": 1114409857765200, "event": "rx", "atr_hex": "00000000534e001201000a5738e6c8f349110000000c0000044e1d40"}
+{"time_ns": 1798081325334232500, "monotonic_ns": 1114409857837300, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081325453594500, "monotonic_ns": 1114409977200200, "event": "tx", "wire_hex": "c00000000000050005060a5738e64c17c0"}
+{"time_ns": 1798081325990050300, "monotonic_ns": 1114410513656000, "event": "tx", "wire_hex": "c00000000000060005060a5738e68462c0"}
+{"time_ns": 1798081326334170800, "monotonic_ns": 1114410857776200, "event": "rx", "atr_hex": "00000000534f001201000a5738e6c8f349110000000c0000044ec8b6"}
+{"time_ns": 1798081326334352900, "monotonic_ns": 1114410857957800, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081326502813600, "monotonic_ns": 1114411026419300, "event": "tx", "wire_hex": "c00000000000070005060a5738e6c3b1c0"}
+{"time_ns": 1798081327057668900, "monotonic_ns": 1114411581274500, "event": "tx", "wire_hex": "c00000000000080005060a5738e61a73c0"}
+{"time_ns": 1798081327334160400, "monotonic_ns": 1114411857765600, "event": "rx", "atr_hex": "000000005350001201000a5738e6c8f349110000000c0000044e808d"}
+{"time_ns": 1798081327334222800, "monotonic_ns": 1114411857827600, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081327570081700, "monotonic_ns": 1114412093687300, "event": "tx", "wire_hex": "c00000000000090005060a5738e65da0c0"}
+{"time_ns": 1798081328074506000, "monotonic_ns": 1114412598111700, "event": "tx", "wire_hex": "c000000000000a0005060a5738e695d5c0"}
+{"time_ns": 1798081328333983300, "monotonic_ns": 1114412857588300, "event": "rx", "atr_hex": "000000005351001201000a5738e6c8f349110000000c0000044e557b"}
+{"time_ns": 1798081328334027700, "monotonic_ns": 1114412857632500, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081328620013700, "monotonic_ns": 1114413143619400, "event": "tx", "wire_hex": "c000000000000b0005060a5738e6d206c0"}
+{"time_ns": 1798081329151415300, "monotonic_ns": 1114413675021200, "event": "tx", "wire_hex": "c000000000000c0005060a5738e6151ec0"}
+{"time_ns": 1798081329334013300, "monotonic_ns": 1114413857618700, "event": "rx", "atr_hex": "000000005352001201000a5738e6c8f349110000000c0000044e3b40"}
+{"time_ns": 1798081329334087400, "monotonic_ns": 1114413857692200, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081329686383500, "monotonic_ns": 1114414209988700, "event": "tx", "wire_hex": "c000000000000d0005060a5738e652cdc0"}
+{"time_ns": 1798081330190847000, "monotonic_ns": 1114414714452400, "event": "tx", "wire_hex": "c000000000000e0005060a5738e69ab8c0"}
+{"time_ns": 1798081330334124900, "monotonic_ns": 1114414857730100, "event": "rx", "atr_hex": "000000005353001201000a5738e6c8f349110000000c0000044eeeb6"}
+{"time_ns": 1798081330334212200, "monotonic_ns": 1114414857817100, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081330738888300, "monotonic_ns": 1114415262493600, "event": "tx", "wire_hex": "c000000000000f0005060a5738e6dd6bc0"}
+{"time_ns": 1798081331291042400, "monotonic_ns": 1114415814647600, "event": "tx", "wire_hex": "c00000000000100005060a5738e6391dc0"}
+{"time_ns": 1798081331334075400, "monotonic_ns": 1114415857680700, "event": "rx", "atr_hex": "000000005354001201000a5738e6c8f349110000000c0000044ee736"}
+{"time_ns": 1798081331334152900, "monotonic_ns": 1114415857757800, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081331823342700, "monotonic_ns": 1114416346948100, "event": "tx", "wire_hex": "c00000000000110005060a5738e67ecec0"}
+{"time_ns": 1798081332334201700, "monotonic_ns": 1114416857807000, "event": "tx", "wire_hex": "c00000000000120005060a5738e6b6bbc0"}
+{"time_ns": 1798081332334452100, "monotonic_ns": 1114416858057100, "event": "rx", "atr_hex": "000000005355001201000a5738e6c8f349110000000c0000044e32c0"}
+{"time_ns": 1798081332334495400, "monotonic_ns": 1114416858100300, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081332856530000, "monotonic_ns": 1114417380135200, "event": "tx", "wire_hex": "c00000000000130005060a5738e6f168c0"}
+{"time_ns": 1798081333333954000, "monotonic_ns": 1114417857559000, "event": "rx", "atr_hex": "000000005356001201000a5738e6c8f349110000000c0000044e5cfb"}
+{"time_ns": 1798081333334012600, "monotonic_ns": 1114417857617400, "event": "status", "boot_id": 173488358, "batch_id": 3371387153, "state": "IDLE", "produced": 12}
+{"time_ns": 1798081333388292600, "monotonic_ns": 1114417911897700, "event": "tx", "wire_hex": "c00000000000140005060a5738e63670c0"}

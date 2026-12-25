@@ -1,0 +1,5 @@
+{"time_ns": 1798061783525522100, "kind": "login", "reason": "Wrong username or password", "username": "operator", "client_id": "operator-5b24f944", "address": "192.168.1.47", "topic": null}
+{"time_ns": 1798061783527579100, "kind": "login", "reason": "Wrong username or password", "username": "intruder", "client_id": "intruder-4fae423c", "address": "192.168.1.47", "topic": null}
+{"time_ns": 1798061783529406500, "kind": "login", "reason": "Login without a username", "username": "", "client_id": "-ef585aea", "address": "192.168.1.47", "topic": null}
+{"time_ns": 1798061783584154100, "kind": "login", "reason": "Client ID belongs to account 'production-gateway'", "username": "viewer", "client_id": "production-gateway", "address": "192.168.1.47", "topic": null}
+{"time_ns": 1798061783607631900, "kind": "publish", "reason": "Account 'viewer' may not publish here", "username": "viewer", "client_id": "viewer-a9c5d9be", "address": "192.168.1.47", "topic": "mct431/operator/command"}

@@ -1,0 +1,927 @@
+INFO:     Started server process [34460]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50106 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+Connected: boot=2633902619, state=FAULT, batch=171899406
+Station FAULT. Use stop to abort, then configure a new batch.
+cmd 116: delivery OK
+cmd 116: acceptance OK
+cmd 116: completion OK
+INFO:     127.0.0.1:50107 - "POST /api/connect HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50111 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 117: delivery OK
+cmd 117: acceptance OK
+cmd 117: completion OK
+INFO:     127.0.0.1:50112 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50113 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 118: delivery OK
+cmd 118: acceptance OK
+cmd 118: completion OK
+INFO:     127.0.0.1:50114 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50115 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50116 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50117 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50118 - "GET /api/status HTTP/1.1" 200 OK
+Part 106: produced #1
+INFO:     127.0.0.1:50119 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50120 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50121 - "GET /api/status HTTP/1.1" 200 OK
+Part 107: produced #2
+INFO:     127.0.0.1:50122 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50123 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50124 - "GET /api/status HTTP/1.1" 200 OK
+Part 108: produced #3
+INFO:     127.0.0.1:50125 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50126 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50127 - "GET /api/status HTTP/1.1" 200 OK
+Part 109: produced #4
+INFO:     127.0.0.1:50128 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50129 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50130 - "GET /api/status HTTP/1.1" 200 OK
+Part 110: produced #5
+INFO:     127.0.0.1:50131 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50132 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50133 - "GET /api/status HTTP/1.1" 200 OK
+Part 111: produced #6
+INFO:     127.0.0.1:50134 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50135 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50136 - "GET /api/status HTTP/1.1" 200 OK
+Part 112: produced #7
+INFO:     127.0.0.1:50137 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50138 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50139 - "GET /api/status HTTP/1.1" 200 OK
+Part 113: produced #8
+INFO:     127.0.0.1:50140 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50141 - "GET /api/status HTTP/1.1" 200 OK
+Part 114: produced #9
+INFO:     127.0.0.1:50142 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50143 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50144 - "GET /api/status HTTP/1.1" 200 OK
+Part 115: produced #10
+INFO:     127.0.0.1:50145 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50146 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50148 - "GET /api/status HTTP/1.1" 200 OK
+Part 116: produced #11
+INFO:     127.0.0.1:50149 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50150 - "GET /api/status HTTP/1.1" 200 OK
+Part 117: produced #12 (production finished; inspection not implemented)
+INFO:     127.0.0.1:50151 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50152 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 131: delivery OK
+cmd 131: acceptance OK
+cmd 131: completion OK
+INFO:     127.0.0.1:50155 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50156 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 132: delivery OK
+cmd 132: acceptance OK
+cmd 132: completion OK
+INFO:     127.0.0.1:50157 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50158 - "GET /api/status HTTP/1.1" 200 OK
+Part 118: produced #1
+INFO:     127.0.0.1:50159 - "GET /api/status HTTP/1.1" 200 OK
+Part 119: produced #2
+INFO:     127.0.0.1:50160 - "GET /api/status HTTP/1.1" 200 OK
+Part 120: produced #3
+INFO:     127.0.0.1:50161 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50162 - "GET /api/status HTTP/1.1" 200 OK
+Part 121: produced #4
+INFO:     127.0.0.1:50163 - "GET /api/status HTTP/1.1" 200 OK
+Part 122: produced #5
+INFO:     127.0.0.1:50164 - "GET /api/status HTTP/1.1" 200 OK
+Part 123: produced #6
+INFO:     127.0.0.1:50165 - "GET /api/status HTTP/1.1" 200 OK
+Part 124: produced #7
+INFO:     127.0.0.1:50166 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50167 - "GET /api/status HTTP/1.1" 200 OK
+Part 125: produced #8
+INFO:     127.0.0.1:50168 - "GET /api/status HTTP/1.1" 200 OK
+Part 126: produced #9
+INFO:     127.0.0.1:50169 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50170 - "GET /api/status HTTP/1.1" 200 OK
+Part 127: produced #10
+INFO:     127.0.0.1:50171 - "GET /api/status HTTP/1.1" 200 OK
+Part 128: produced #11
+INFO:     127.0.0.1:50172 - "GET /api/status HTTP/1.1" 200 OK
+Part 129: produced #12 (production finished; inspection not implemented)
+INFO:     127.0.0.1:50173 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50174 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50175 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50176 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50177 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50178 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50179 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50180 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50181 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51162 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51163 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51164 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51165 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51166 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51167 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51168 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51169 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51170 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51171 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51172 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51173 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51174 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51175 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51176 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51177 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51178 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51179 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51180 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51181 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51182 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51183 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51184 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51185 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51186 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51187 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51188 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51189 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51190 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51191 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51192 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51193 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51194 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51195 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51196 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 145: delivery OK
+cmd 145: acceptance OK
+cmd 145: completion OK
+INFO:     127.0.0.1:51197 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51198 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 146: delivery OK
+cmd 146: acceptance OK
+cmd 146: completion OK
+INFO:     127.0.0.1:51199 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51200 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51201 - "GET /api/status HTTP/1.1" 200 OK
+Part 130: produced #1
+INFO:     127.0.0.1:51202 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51203 - "GET /api/status HTTP/1.1" 200 OK
+Part 131: produced #2
+INFO:     127.0.0.1:51204 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51205 - "GET /api/status HTTP/1.1" 200 OK
+Part 132: produced #3
+INFO:     127.0.0.1:51206 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51207 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 149: delivery OK
+cmd 149: acceptance OK
+cmd 149: completion OK
+INFO:     127.0.0.1:51208 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51209 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51210 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51211 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 150: delivery OK
+cmd 150: acceptance OK
+cmd 150: completion OK
+INFO:     127.0.0.1:51212 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51213 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51214 - "GET /api/status HTTP/1.1" 200 OK
+Part 133: produced #4
+INFO:     127.0.0.1:51215 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51216 - "GET /api/status HTTP/1.1" 200 OK
+Part 134: produced #5
+INFO:     127.0.0.1:51217 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51218 - "GET /api/status HTTP/1.1" 200 OK
+Part 135: produced #6
+INFO:     127.0.0.1:51219 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51220 - "GET /api/status HTTP/1.1" 200 OK
+Part 136: produced #7
+INFO:     127.0.0.1:51221 - "GET /api/status HTTP/1.1" 200 OK
+Part 137: produced #8
+INFO:     127.0.0.1:51222 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51223 - "GET /api/status HTTP/1.1" 200 OK
+Part 138: produced #9
+INFO:     127.0.0.1:51224 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51226 - "GET /api/status HTTP/1.1" 200 OK
+Part 139: produced #10
+INFO:     127.0.0.1:51227 - "GET /api/status HTTP/1.1" 200 OK
+Part 140: produced #11
+INFO:     127.0.0.1:51228 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51229 - "GET /api/status HTTP/1.1" 200 OK
+Part 141: produced #12
+INFO:     127.0.0.1:51230 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51231 - "GET /api/status HTTP/1.1" 200 OK
+Part 142: produced #13
+INFO:     127.0.0.1:51232 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51233 - "GET /api/status HTTP/1.1" 200 OK
+Part 143: produced #14
+INFO:     127.0.0.1:51234 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51235 - "GET /api/status HTTP/1.1" 200 OK
+Part 144: produced #15
+INFO:     127.0.0.1:51236 - "GET /api/status HTTP/1.1" 200 OK
+Part 145: produced #16
+INFO:     127.0.0.1:51237 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51238 - "GET /api/status HTTP/1.1" 200 OK
+Part 146: produced #17
+INFO:     127.0.0.1:51239 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51240 - "GET /api/status HTTP/1.1" 200 OK
+Part 147: produced #18
+INFO:     127.0.0.1:51241 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51242 - "GET /api/status HTTP/1.1" 200 OK
+Part 148: produced #19
+INFO:     127.0.0.1:51243 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51244 - "GET /api/status HTTP/1.1" 200 OK
+Part 149: produced #20 (production finished; inspection not implemented)
+INFO:     127.0.0.1:51245 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51246 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51247 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51248 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51249 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51251 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51252 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51253 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51254 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51255 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51256 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51257 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51258 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51259 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51260 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51261 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51262 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51263 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51264 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51265 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51266 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51267 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51268 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51269 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51270 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51271 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51272 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51273 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 169: delivery OK
+cmd 169: acceptance OK
+cmd 169: completion OK
+INFO:     127.0.0.1:51274 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51275 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 170: delivery OK
+cmd 170: acceptance OK
+cmd 170: completion OK
+INFO:     127.0.0.1:51276 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51277 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51278 - "GET /api/status HTTP/1.1" 200 OK
+Part 150: produced #1
+INFO:     127.0.0.1:51279 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51280 - "GET /api/status HTTP/1.1" 200 OK
+Part 151: produced #2
+INFO:     127.0.0.1:51281 - "GET /api/status HTTP/1.1" 200 OK
+Part 152: produced #3
+INFO:     127.0.0.1:51282 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51283 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 173: delivery OK
+cmd 173: acceptance OK
+cmd 173: completion OK
+INFO:     127.0.0.1:51284 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51285 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51286 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51287 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 174: delivery OK
+cmd 174: acceptance OK
+cmd 174: completion OK
+INFO:     127.0.0.1:51288 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51289 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 175: delivery OK
+cmd 175: acceptance OK
+cmd 175: completion OK
+INFO:     127.0.0.1:51290 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51291 - "GET /api/status HTTP/1.1" 200 OK
+Part 153: produced #1
+INFO:     127.0.0.1:51292 - "GET /api/status HTTP/1.1" 200 OK
+Part 154: produced #2
+INFO:     127.0.0.1:51293 - "GET /api/status HTTP/1.1" 200 OK
+Part 155: produced #3
+Connection stopped: Inspection queue full; documented policy is Fault
+INFO:     127.0.0.1:51294 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51295 - "POST /api/command-id HTTP/1.1" 200 OK
+Connected: boot=2633902619, state=FAULT, batch=3369653712
+Station FAULT. Use stop to abort, then configure a new batch.
+cmd 177: delivery OK
+cmd 177: acceptance OK
+cmd 177: completion OK
+INFO:     127.0.0.1:51296 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51297 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51298 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 178: delivery OK
+cmd 178: acceptance OK
+cmd 178: completion OK
+INFO:     127.0.0.1:51299 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51300 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 179: delivery OK
+cmd 179: acceptance OK
+cmd 179: completion OK
+INFO:     127.0.0.1:51301 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51302 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51303 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51304 - "GET /api/status HTTP/1.1" 200 OK
+Part 157: produced #1
+INFO:     127.0.0.1:51305 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51306 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51307 - "GET /api/status HTTP/1.1" 200 OK
+Part 158: produced #2
+INFO:     127.0.0.1:51308 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51309 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51310 - "GET /api/status HTTP/1.1" 200 OK
+Part 159: produced #3
+INFO:     127.0.0.1:51311 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51312 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51313 - "GET /api/status HTTP/1.1" 200 OK
+Part 160: produced #4
+INFO:     127.0.0.1:51314 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51315 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "GET /api/status HTTP/1.1" 200 OK
+Part 161: produced #5
+INFO:     127.0.0.1:51317 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51318 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51320 - "GET /api/status HTTP/1.1" 200 OK
+Part 162: produced #6
+INFO:     127.0.0.1:51321 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51322 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51323 - "GET /api/status HTTP/1.1" 200 OK
+Part 163: produced #7
+INFO:     127.0.0.1:51324 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51325 - "GET /api/status HTTP/1.1" 200 OK
+Part 164: produced #8
+INFO:     127.0.0.1:51326 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51327 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51328 - "GET /api/status HTTP/1.1" 200 OK
+Part 165: produced #9
+INFO:     127.0.0.1:51329 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51330 - "GET /api/status HTTP/1.1" 200 OK
+Part 166: produced #10
+INFO:     127.0.0.1:51331 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51332 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51333 - "GET /api/status HTTP/1.1" 200 OK
+Part 167: produced #11
+INFO:     127.0.0.1:51334 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51335 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51336 - "GET /api/status HTTP/1.1" 200 OK
+Part 168: produced #12 (production finished; inspection not implemented)
+INFO:     127.0.0.1:51337 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51338 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51339 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51340 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51341 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51342 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51343 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51344 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51345 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51346 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51347 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51348 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51349 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51350 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51351 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51352 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51353 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51354 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51355 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51356 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51357 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51358 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51359 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51360 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51361 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51362 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51363 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51364 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51365 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51366 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51367 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51368 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51369 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50071 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50074 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:50071 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50071 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+Connected: boot=2633902619, state=IDLE, batch=832203165
+cmd 192: delivery OK
+cmd 192: acceptance OK
+cmd 192: completion OK
+INFO:     127.0.0.1:50071 - "POST /api/connect HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63295 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63299 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:63295 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63295 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+Connected: boot=2633902619, state=IDLE, batch=832203165
+cmd 193: delivery OK
+cmd 193: acceptance OK
+cmd 193: completion OK
+INFO:     127.0.0.1:63295 - "POST /api/connect HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63295 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 194: delivery OK
+cmd 194: acceptance OK
+cmd 194: completion OK
+INFO:     127.0.0.1:63295 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63295 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 195: delivery OK
+cmd 195: acceptance OK
+cmd 195: completion OK
+INFO:     127.0.0.1:63295 - "POST /api/command HTTP/1.1" 200 OK
+Part 169: produced #1
+Part 170: produced #2
+Part 171: produced #3 (production finished; inspection not implemented)
+INFO:     127.0.0.1:63317 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+Connected: boot=2633902619, state=IDLE, batch=943025621
+cmd 199: delivery OK
+cmd 199: acceptance OK
+cmd 199: completion OK
+INFO:     127.0.0.1:63318 - "POST /api/connect HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63322 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 200: delivery OK
+cmd 200: acceptance OK
+cmd 200: completion OK
+INFO:     127.0.0.1:63323 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63324 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 201: delivery OK
+cmd 201: acceptance OK
+cmd 201: completion OK
+INFO:     127.0.0.1:63325 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63326 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63327 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63328 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63329 - "GET /api/status HTTP/1.1" 200 OK
+Part 172: produced #1
+INFO:     127.0.0.1:63330 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63331 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63332 - "GET /api/status HTTP/1.1" 200 OK
+Part 173: produced #2
+INFO:     127.0.0.1:63333 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63334 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63335 - "GET /api/status HTTP/1.1" 200 OK
+Part 174: produced #3
+INFO:     127.0.0.1:63336 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63337 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63338 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63339 - "GET /api/status HTTP/1.1" 200 OK
+Part 175: produced #4
+INFO:     127.0.0.1:63340 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63341 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63342 - "GET /api/status HTTP/1.1" 200 OK
+Part 176: produced #5
+INFO:     127.0.0.1:63343 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63344 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63345 - "GET /api/status HTTP/1.1" 200 OK
+Part 177: produced #6
+INFO:     127.0.0.1:63346 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63347 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63348 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63349 - "GET /api/status HTTP/1.1" 200 OK
+Part 178: produced #7
+INFO:     127.0.0.1:63350 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63351 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63352 - "GET /api/status HTTP/1.1" 200 OK
+Part 179: produced #8
+INFO:     127.0.0.1:63353 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63354 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63355 - "GET /api/status HTTP/1.1" 200 OK
+Part 180: produced #9
+INFO:     127.0.0.1:63356 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63357 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63358 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63359 - "GET /api/status HTTP/1.1" 200 OK
+Part 181: produced #10
+INFO:     127.0.0.1:63360 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63361 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63362 - "GET /api/status HTTP/1.1" 200 OK
+Part 182: produced #11
+INFO:     127.0.0.1:63363 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63365 - "GET /api/status HTTP/1.1" 200 OK
+Part 183: produced #12 (production finished; inspection not implemented)
+INFO:     127.0.0.1:63366 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63367 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63368 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63369 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63370 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63371 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63372 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 214: delivery OK
+cmd 214: acceptance OK
+cmd 214: completion OK
+INFO:     127.0.0.1:63373 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63374 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 215: delivery OK
+cmd 215: acceptance OK
+cmd 215: completion OK
+INFO:     127.0.0.1:63375 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63376 - "GET /api/status HTTP/1.1" 200 OK
+Part 184: produced #1
+INFO:     127.0.0.1:63377 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63378 - "GET /api/status HTTP/1.1" 200 OK
+Part 185: produced #2
+INFO:     127.0.0.1:63379 - "GET /api/status HTTP/1.1" 200 OK
+Part 186: produced #3
+INFO:     127.0.0.1:63380 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63381 - "GET /api/status HTTP/1.1" 200 OK
+Part 187: produced #4
+INFO:     127.0.0.1:63382 - "GET /api/status HTTP/1.1" 200 OK
+Part 188: produced #5
+INFO:     127.0.0.1:63383 - "GET /api/status HTTP/1.1" 200 OK
+Part 189: produced #6
+INFO:     127.0.0.1:63384 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63385 - "GET /api/status HTTP/1.1" 200 OK
+Part 190: produced #7
+INFO:     127.0.0.1:63386 - "GET /api/status HTTP/1.1" 200 OK
+Part 191: produced #8
+INFO:     127.0.0.1:63387 - "GET /api/status HTTP/1.1" 200 OK
+Part 192: produced #9
+INFO:     127.0.0.1:63388 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63389 - "GET /api/status HTTP/1.1" 200 OK
+Part 193: produced #10
+INFO:     127.0.0.1:63390 - "GET /api/status HTTP/1.1" 200 OK
+Part 194: produced #11
+INFO:     127.0.0.1:63391 - "GET /api/status HTTP/1.1" 200 OK
+Part 195: produced #12 (production finished; inspection not implemented)
+INFO:     127.0.0.1:63392 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63393 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63394 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63395 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63396 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63397 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63398 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63399 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63400 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63401 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63402 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63403 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63404 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63405 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63406 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63407 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63408 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63409 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63410 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63411 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63412 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63413 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63414 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63415 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63416 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63417 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63418 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 228: delivery OK
+cmd 228: acceptance OK
+cmd 228: completion OK
+INFO:     127.0.0.1:63419 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63420 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 229: delivery OK
+cmd 229: acceptance OK
+cmd 229: completion OK
+INFO:     127.0.0.1:63421 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63422 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63423 - "GET /api/status HTTP/1.1" 200 OK
+Part 196: produced #1
+INFO:     127.0.0.1:63424 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63425 - "GET /api/status HTTP/1.1" 200 OK
+Part 197: produced #2
+INFO:     127.0.0.1:63426 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63427 - "GET /api/status HTTP/1.1" 200 OK
+Part 198: produced #3
+INFO:     127.0.0.1:63428 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63429 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 232: delivery OK
+cmd 232: acceptance OK
+cmd 232: completion OK
+INFO:     127.0.0.1:63430 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63431 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63432 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63433 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 233: delivery OK
+cmd 233: acceptance OK
+cmd 233: completion OK
+INFO:     127.0.0.1:63434 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63435 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63436 - "GET /api/status HTTP/1.1" 200 OK
+Part 199: produced #4
+INFO:     127.0.0.1:63437 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63438 - "GET /api/status HTTP/1.1" 200 OK
+Part 200: produced #5
+INFO:     127.0.0.1:63439 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63440 - "GET /api/status HTTP/1.1" 200 OK
+Part 201: produced #6
+INFO:     127.0.0.1:63441 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63442 - "GET /api/status HTTP/1.1" 200 OK
+Part 202: produced #7
+INFO:     127.0.0.1:63443 - "GET /api/status HTTP/1.1" 200 OK
+Part 203: produced #8
+INFO:     127.0.0.1:63444 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63445 - "GET /api/status HTTP/1.1" 200 OK
+Part 204: produced #9
+INFO:     127.0.0.1:63446 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63447 - "GET /api/status HTTP/1.1" 200 OK
+Part 205: produced #10
+INFO:     127.0.0.1:63448 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63449 - "GET /api/status HTTP/1.1" 200 OK
+Part 206: produced #11
+INFO:     127.0.0.1:63450 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63451 - "GET /api/status HTTP/1.1" 200 OK
+Part 207: produced #12
+INFO:     127.0.0.1:63452 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63453 - "GET /api/status HTTP/1.1" 200 OK
+Part 208: produced #13
+INFO:     127.0.0.1:63454 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63455 - "GET /api/status HTTP/1.1" 200 OK
+Part 209: produced #14
+INFO:     127.0.0.1:63456 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63457 - "GET /api/status HTTP/1.1" 200 OK
+Part 210: produced #15
+INFO:     127.0.0.1:63458 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63459 - "GET /api/status HTTP/1.1" 200 OK
+Part 211: produced #16
+INFO:     127.0.0.1:63460 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63461 - "GET /api/status HTTP/1.1" 200 OK
+Part 212: produced #17
+INFO:     127.0.0.1:63462 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63463 - "GET /api/status HTTP/1.1" 200 OK
+Part 213: produced #18
+INFO:     127.0.0.1:63464 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63465 - "GET /api/status HTTP/1.1" 200 OK
+Part 214: produced #19
+INFO:     127.0.0.1:63466 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63467 - "GET /api/status HTTP/1.1" 200 OK
+Part 215: produced #20 (production finished; inspection not implemented)
+INFO:     127.0.0.1:63468 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63469 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63470 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63471 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63472 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63473 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63474 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63475 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63476 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63477 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63478 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63479 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63480 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63481 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63482 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63483 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63484 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63485 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63486 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63487 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63488 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63489 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63490 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63491 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63492 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63493 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63494 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63495 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63496 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63497 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63498 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63499 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63500 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63501 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63502 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63503 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63504 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63505 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63506 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63507 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63508 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63509 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63510 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63511 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63512 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63513 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63514 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63515 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63516 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63517 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63518 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63519 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63520 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63521 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63522 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63523 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63524 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63525 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63526 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63527 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63528 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63529 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63530 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63531 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63532 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63533 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63534 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63535 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63536 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63537 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63538 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63539 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63540 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63541 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63542 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63543 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63544 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63545 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63546 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63547 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63548 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63549 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 252: delivery OK
+cmd 252: acceptance OK
+cmd 252: completion OK
+INFO:     127.0.0.1:63550 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63551 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 253: delivery OK
+cmd 253: acceptance OK
+cmd 253: completion OK
+INFO:     127.0.0.1:63552 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63553 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63554 - "GET /api/status HTTP/1.1" 200 OK
+Part 216: produced #1
+INFO:     127.0.0.1:63555 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63556 - "GET /api/status HTTP/1.1" 200 OK
+Part 217: produced #2
+INFO:     127.0.0.1:63557 - "GET /api/status HTTP/1.1" 200 OK
+Part 218: produced #3
+INFO:     127.0.0.1:63558 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63559 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 256: delivery OK
+cmd 256: acceptance OK
+cmd 256: completion OK
+INFO:     127.0.0.1:63560 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63561 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63562 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63563 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 257: delivery OK
+cmd 257: acceptance OK
+cmd 257: completion OK
+INFO:     127.0.0.1:63564 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63565 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 258: delivery OK
+cmd 258: acceptance OK
+cmd 258: completion OK
+INFO:     127.0.0.1:63566 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63567 - "GET /api/status HTTP/1.1" 200 OK
+Part 219: produced #1
+INFO:     127.0.0.1:63568 - "GET /api/status HTTP/1.1" 200 OK
+Part 220: produced #2
+INFO:     127.0.0.1:63569 - "GET /api/status HTTP/1.1" 200 OK
+Part 221: produced #3
+INFO:     127.0.0.1:63570 - "GET /api/status HTTP/1.1" 200 OK
+Connection stopped: Inspection queue full; documented policy is Fault
+INFO:     127.0.0.1:63571 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63572 - "POST /api/command-id HTTP/1.1" 200 OK
+Connected: boot=2633902619, state=FAULT, batch=1198768038
+Station FAULT. Use stop to abort, then configure a new batch.
+cmd 260: delivery OK
+cmd 260: acceptance OK
+cmd 260: completion OK
+INFO:     127.0.0.1:63573 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63574 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63575 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 261: delivery OK
+cmd 261: acceptance OK
+cmd 261: completion OK
+INFO:     127.0.0.1:63576 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 262: delivery OK
+cmd 262: acceptance OK
+cmd 262: completion OK
+INFO:     127.0.0.1:63578 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63579 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63580 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63581 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63582 - "GET /api/status HTTP/1.1" 200 OK
+Part 223: produced #1
+INFO:     127.0.0.1:63583 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63584 - "GET /api/status HTTP/1.1" 200 OK
+Part 224: produced #2
+INFO:     127.0.0.1:63585 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63586 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63587 - "GET /api/status HTTP/1.1" 200 OK
+Part 225: produced #3
+INFO:     127.0.0.1:63588 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63589 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63590 - "GET /api/status HTTP/1.1" 200 OK
+Part 226: produced #4
+INFO:     127.0.0.1:63591 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63592 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63593 - "GET /api/status HTTP/1.1" 200 OK
+Part 227: produced #5
+INFO:     127.0.0.1:63594 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63595 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63596 - "GET /api/status HTTP/1.1" 200 OK
+Part 228: produced #6
+INFO:     127.0.0.1:63597 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63598 - "GET /api/status HTTP/1.1" 200 OK
+Part 229: produced #7
+INFO:     127.0.0.1:63599 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63600 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63601 - "GET /api/status HTTP/1.1" 200 OK
+Part 230: produced #8
+INFO:     127.0.0.1:63602 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63603 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63604 - "GET /api/status HTTP/1.1" 200 OK
+Part 231: produced #9
+INFO:     127.0.0.1:63605 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63606 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63607 - "GET /api/status HTTP/1.1" 200 OK
+Part 232: produced #10
+INFO:     127.0.0.1:63608 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63609 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63610 - "GET /api/status HTTP/1.1" 200 OK
+Part 233: produced #11
+INFO:     127.0.0.1:63611 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63612 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63613 - "GET /api/status HTTP/1.1" 200 OK
+Part 234: produced #12 (production finished; inspection not implemented)
+INFO:     127.0.0.1:63614 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63615 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63616 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63617 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54134 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52398 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "WebSocket /ws/status" [accepted]
+INFO:     127.0.0.1:52398 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:52398 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62160 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62164 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62165 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:62164 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62164 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58651 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62480 - "WebSocket /ws/status" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:58651 - "GET /api/setup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58651 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53556 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 275: delivery OK
+cmd 275: acceptance OK
+cmd 275: completion OK
+INFO:     127.0.0.1:53556 - "POST /api/command HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53556 - "POST /api/command-id HTTP/1.1" 200 OK
+cmd 276: delivery OK
+cmd 276: acceptance OK
+cmd 276: completion OK
+INFO:     127.0.0.1:53556 - "POST /api/command HTTP/1.1" 200 OK
+Part 235: produced #1
+Part 236: produced #2
+Part 237: produced #3
+Part 238: produced #4
+Part 239: produced #5
+Part 240: produced #6
+Part 241: produced #7
+Part 242: produced #8
+Part 243: produced #9
+Part 244: produced #10
+Part 245: produced #11
+Part 246: produced #12
+Part 247: produced #13
+Part 248: produced #14
+Part 249: produced #15
+Part 250: produced #16
+Part 251: produced #17
+Part 252: produced #18
+Part 253: produced #19
+Part 254: produced #20
+Part 255: produced #21
+Part 256: produced #22
+Part 257: produced #23
+Part 258: produced #24
+Part 259: produced #25
+Part 260: produced #26
+Part 261: produced #27
+Part 262: produced #28
+Part 263: produced #29
+Part 264: produced #30
+Part 265: produced #31
+Part 266: produced #32
+Part 267: produced #33
+Part 268: produced #34
+Part 269: produced #35
+Part 270: produced #36
+Part 271: produced #37
+Part 272: produced #38
+Part 273: produced #39
+Part 274: produced #40
+Part 275: produced #41
+Part 276: produced #42
+Part 277: produced #43
+Part 278: produced #44
+Part 279: produced #45 (production finished; inspection not implemented)
+INFO:     127.0.0.1:53499 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65263 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65271 - "GET /api/status HTTP/1.1" 200 OK

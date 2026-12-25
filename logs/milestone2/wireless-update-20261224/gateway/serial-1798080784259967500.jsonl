@@ -1,0 +1,14 @@
+{"time_ns": 1798080784348095200, "monotonic_ns": 1113868871700300, "event": "rx", "atr_hex": "000000005030001201000a5738e62b5e834100000014000003890c25"}
+{"time_ns": 1798080784348228300, "monotonic_ns": 1113868871833100, "event": "status", "boot_id": 173488358, "batch_id": 727614273, "state": "IDLE", "produced": 20}
+{"time_ns": 1798080784348620200, "monotonic_ns": 1113868872225300, "event": "tx", "wire_hex": "c00000000000000005060a5738e604a9c0"}
+{"time_ns": 1798080784401848900, "monotonic_ns": 1113868925453900, "event": "tx", "wire_hex": "c00000000000010016020a5738e60000039e2b5e8341050000000000000000d3a0c0"}
+{"time_ns": 1798080784402295300, "monotonic_ns": 1113868925900400, "event": "command_requested", "cmd_id": 926, "operation": "stop", "batch_id": 727614273}
+{"time_ns": 1798080784409075400, "monotonic_ns": 1113868932680400, "event": "rx", "atr_hex": "000000005031000c030a5738e60000039e01000047f3"}
+{"time_ns": 1798080784409118200, "monotonic_ns": 1113868932723000, "event": "delivery", "cmd_id": 926, "result": "OK", "state": "IDLE"}
+{"time_ns": 1798080784412031200, "monotonic_ns": 1113868935636200, "event": "rx", "atr_hex": "000000005032000c030a5738e60000039e020000fd86"}
+{"time_ns": 1798080784412061900, "monotonic_ns": 1113868935666700, "event": "acceptance", "cmd_id": 926, "result": "OK", "state": "IDLE"}
+{"time_ns": 1798080784414711700, "monotonic_ns": 1113868938316600, "event": "rx", "atr_hex": "000000005033000c030a5738e60000039e030000644a"}
+{"time_ns": 1798080784414739900, "monotonic_ns": 1113868938344700, "event": "completion", "cmd_id": 926, "result": "OK", "state": "IDLE"}
+{"time_ns": 1798080784414797500, "monotonic_ns": 1113868938402400, "event": "batch_aborted", "batch_id": 727614273}
+{"time_ns": 1798080784415518900, "monotonic_ns": 1113868939123800, "event": "rx", "atr_hex": "000000005034001201000a5738e62b5e8341000000140000039e0948"}
+{"time_ns": 1798080784415548600, "monotonic_ns": 1113868939153400, "event": "status", "boot_id": 173488358, "batch_id": 727614273, "state": "IDLE", "produced": 20}

@@ -1,0 +1,52 @@
+[
+  {
+    "test": "A sensor failure stops the batch",
+    "passed": true,
+    "time_ns": 1798086395522181000,
+    "seconds": 0.2,
+    "fault": "The sensor of ESP32 B failed, so B went to sleep"
+  },
+  {
+    "test": "B sleeps, checks the sensor after waking, and sleeps again",
+    "passed": true,
+    "time_ns": 1798086438179981700,
+    "awake_s": [
+      6.2,
+      5.8
+    ]
+  },
+  {
+    "test": "Nothing is made or inspected while the sensor is broken",
+    "passed": true,
+    "time_ns": 1798086438206327800,
+    "produced": 5,
+    "inspected": 5
+  },
+  {
+    "test": "B is back after the sensor is repaired",
+    "passed": true,
+    "time_ns": 1798086459002095400,
+    "seconds": 20.8
+  },
+  {
+    "test": "The interrupted batch does not continue by itself",
+    "passed": true,
+    "time_ns": 1798086461005085600
+  },
+  {
+    "test": "A new batch of 20 is correct after Stop",
+    "passed": true,
+    "time_ns": 1798086469504832400,
+    "parts": 20,
+    "outcome": "Completed",
+    "fault": null
+  },
+  {
+    "test": "B sends no packet while it sleeps",
+    "passed": true,
+    "time_ns": 1798086471479482300,
+    "sleeps_checked": 3,
+    "packets_while_asleep": 0,
+    "packets_in_total": 253
+  }
+]

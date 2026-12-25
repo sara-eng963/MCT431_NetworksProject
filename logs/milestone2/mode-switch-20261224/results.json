@@ -1,0 +1,217 @@
+[
+  {
+    "test": "Batch in Production mode",
+    "passed": true,
+    "time_ns": 1798064804450444800,
+    "parts": {
+      "17": "PASS",
+      "18": "PASS",
+      "19": "FAIL",
+      "20": "PASS"
+    }
+  },
+  {
+    "test": "Mode cannot change while a batch runs",
+    "passed": true,
+    "time_ns": 1798064804450470600
+  },
+  {
+    "test": "Switch to Benchmarking releases both stations",
+    "passed": true,
+    "time_ns": 1798064804769558400
+  },
+  {
+    "test": "Production command refused while benchmarking",
+    "passed": true,
+    "time_ns": 1798064804799558300
+  },
+  {
+    "test": "USB serial: 500-message fault test",
+    "passed": true,
+    "time_ns": 1798064876074206200,
+    "result": {
+      "protocol": "usb-serial",
+      "payload_bytes": 64,
+      "rate": 50,
+      "faults": true,
+      "time_ms": 1798064816631,
+      "status": "completed",
+      "sent": 498,
+      "on_time": 498,
+      "late": 0,
+      "lost": 0,
+      "median_ms": 16.024250000000002,
+      "p95_ms": 16.4252,
+      "jitter_ms": 0.14815734406438633,
+      "goodput_bytes_s": 3109.345077510757,
+      "invalid": 0,
+      "duplicates": 1,
+      "recovery_s": 0.2696585,
+      "test_id": 41923,
+      "folder": "20261224-002644-usb-serial-064B-50pps-fault"
+    }
+  },
+  {
+    "test": "TCP: 500-message fault test",
+    "passed": true,
+    "time_ns": 1798064876074229400,
+    "result": {
+      "protocol": "tcp",
+      "payload_bytes": 64,
+      "rate": 50,
+      "faults": true,
+      "time_ms": 1798064828319,
+      "status": "completed",
+      "sent": 498,
+      "on_time": 498,
+      "late": 0,
+      "lost": 0,
+      "median_ms": 5.7471499999999995,
+      "p95_ms": 15.2599,
+      "jitter_ms": 3.438075855130785,
+      "goodput_bytes_s": 3112.432827377456,
+      "invalid": 0,
+      "duplicates": 1,
+      "recovery_s": 0.260646,
+      "test_id": 27427,
+      "folder": "20261224-002656-tcp-064B-50pps-fault"
+    }
+  },
+  {
+    "test": "UDP: 500-message fault test",
+    "passed": true,
+    "time_ns": 1798064876074234400,
+    "result": {
+      "protocol": "udp",
+      "payload_bytes": 64,
+      "rate": 50,
+      "faults": true,
+      "time_ms": 1798064840083,
+      "status": "completed",
+      "sent": 498,
+      "on_time": 498,
+      "late": 0,
+      "lost": 0,
+      "median_ms": 4.6608,
+      "p95_ms": 11.5804,
+      "jitter_ms": 2.6291665995975855,
+      "goodput_bytes_s": 3113.791797882399,
+      "invalid": 0,
+      "duplicates": 1,
+      "recovery_s": 0.2573849,
+      "test_id": 30618,
+      "folder": "20261224-002708-udp-064B-50pps-fault"
+    }
+  },
+  {
+    "test": "MQTT QoS 0: 500-message fault test",
+    "passed": true,
+    "time_ns": 1798064876074238700,
+    "result": {
+      "protocol": "mqtt-q0",
+      "payload_bytes": 64,
+      "rate": 50,
+      "faults": true,
+      "time_ms": 1798064852036,
+      "status": "completed",
+      "sent": 498,
+      "on_time": 498,
+      "late": 0,
+      "lost": 0,
+      "median_ms": 11.25055,
+      "p95_ms": 18.8486,
+      "jitter_ms": 2.867475050301811,
+      "goodput_bytes_s": 3071.4793435449164,
+      "invalid": 0,
+      "duplicates": 1,
+      "recovery_s": 0.397066,
+      "test_id": 52556,
+      "folder": "20261224-002720-mqtt-q0-064B-50pps-fault"
+    }
+  },
+  {
+    "test": "MQTT QoS 1: 500-message fault test",
+    "passed": true,
+    "time_ns": 1798064876074242400,
+    "result": {
+      "protocol": "mqtt-q1",
+      "payload_bytes": 64,
+      "rate": 50,
+      "faults": true,
+      "time_ms": 1798064864011,
+      "status": "completed",
+      "sent": 498,
+      "on_time": 498,
+      "late": 0,
+      "lost": 0,
+      "median_ms": 13.15775,
+      "p95_ms": 20.3486,
+      "jitter_ms": 3.1198531187122738,
+      "goodput_bytes_s": 3067.7239919289755,
+      "invalid": 0,
+      "duplicates": 1,
+      "recovery_s": 0.411236,
+      "test_id": 41592,
+      "folder": "20261224-002732-mqtt-q1-064B-50pps-fault"
+    }
+  },
+  {
+    "test": "Modbus TCP: 500-message fault test",
+    "passed": true,
+    "time_ns": 1798064876074246100,
+    "result": {
+      "protocol": "modbus-tcp",
+      "payload_bytes": 64,
+      "rate": 50,
+      "faults": true,
+      "time_ms": 1798064875717,
+      "status": "completed",
+      "sent": 498,
+      "on_time": 498,
+      "late": 0,
+      "lost": 0,
+      "median_ms": 7.8992,
+      "p95_ms": 17.7176,
+      "jitter_ms": 3.8619173038229375,
+      "goodput_bytes_s": 3110.805097285276,
+      "invalid": 0,
+      "duplicates": 1,
+      "recovery_s": 0.2649979,
+      "test_id": 44196,
+      "folder": "20261224-002744-modbus-tcp-064B-50pps-fault"
+    }
+  },
+  {
+    "test": "Every protocol gave one result",
+    "passed": true,
+    "time_ns": 1798064876074250100
+  },
+  {
+    "test": "Stop ends a test",
+    "passed": true,
+    "time_ns": 1798064878391514900,
+    "seconds": 0.25
+  },
+  {
+    "test": "Page fits a phone screen",
+    "passed": true,
+    "time_ns": 1798064878597914500
+  },
+  {
+    "test": "Batch after returning to Production mode",
+    "passed": true,
+    "time_ns": 1798064880819849500,
+    "parts": {
+      "21": "PASS",
+      "22": "PASS",
+      "23": "FAIL",
+      "24": "PASS"
+    }
+  },
+  {
+    "test": "No errors in the page",
+    "passed": true,
+    "time_ns": 1798064880912815100,
+    "errors": []
+  }
+]

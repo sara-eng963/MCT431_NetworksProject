@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "case": "inspection_faster",
+      "passed": true,
+      "batch_id": 638582277,
+      "produced": 12,
+      "accepted": 10,
+      "rejected": 2
+    },
+    {
+      "case": "production_faster_with_room",
+      "passed": true,
+      "batch_id": 3009995894,
+      "produced": 12,
+      "accepted": 8,
+      "rejected": 4
+    },
+    {
+      "case": "pause_resume",
+      "passed": true,
+      "batch_id": 1516171953,
+      "produced": 20,
+      "accepted": 17,
+      "rejected": 3
+    },
+    {
+      "case": "stop_aborts",
+      "passed": true,
+      "batch_id": 3912168349
+    },
+    {
+      "case": "queue_full_fault",
+      "passed": true,
+      "batch_id": 2138069555,
+      "fault": "Inspection queue full; documented policy is Fault"
+    },
+    {
+      "case": "recovered_batch_new_rule",
+      "passed": true,
+      "batch_id": 1029794383,
+      "produced": 12,
+      "accepted": 9,
+      "rejected": 3
+    }
+  ],
+  "websocket_errors": []
+}

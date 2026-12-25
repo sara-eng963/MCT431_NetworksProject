@@ -1,0 +1,35 @@
+Masked Wireshark captures
+
+Files ending in "-masked.pcapng" are copies of the original captures with the same
+number of packets, times and lengths. Only two things were replaced with "x"
+characters of the same length: the local MQTT password of ESP B and the name of
+our cloud broker. Wireshark may report a wrong checksum on those few packets if
+checksum validation is on. The README files refer to the original names without
+"-masked". The originals are kept on the gateway PC.
+
+encrypted-tcp-20261224/internet-link-failed/relay-masked.pcapng
+encrypted-tcp-20261224/internet-link/relay-masked.pcapng
+relay-20261224/first-attempt/relay-masked.pcapng
+relay-20261224/relay-annotated-masked.pcapng
+relay-20261224/relay-masked.pcapng
+sleep-mode-20261224/benchmark-tcp-masked.pcapng
+sleep-mode-20261224/first-attempt/idle-tcp-masked.pcapng
+sleep-mode-20261224/idle-tcp-masked.pcapng
+sleep-mode-20261224/older-features/internet-link/relay-masked.pcapng
+sleep-mode-20261224/on-1.3.2/sensor-tcp-masked.pcapng
+sleep-mode-20261224/second-attempt/idle-tcp-masked.pcapng
+sleep-mode-20261224/second-attempt/sensor-relay-masked.pcapng
+sleep-mode-20261224/second-attempt/sensor-tcp-masked.pcapng
+sleep-mode-20261224/sensor-relay-masked.pcapng
+sleep-mode-20261224/sensor-tcp-annotated-masked.pcapng
+sleep-mode-20261224/sensor-tcp-masked.pcapng
+two-networks-20261224/first-hotspot/relay-masked.pcapng
+two-networks-20261224/laptop-network-loss/outage-masked.pcapng
+two-networks-20261224/phone-hotspot/off-and-on/outage-annotated-masked.pcapng
+two-networks-20261224/phone-hotspot/off-and-on/outage-masked.pcapng
+two-networks-20261224/phone-hotspot/relay-annotated-masked.pcapng
+two-networks-20261224/phone-hotspot/relay-masked.pcapng
+two-networks-20261224/relay-annotated-masked.pcapng
+two-networks-20261224/relay-masked.pcapng
+wireless-update-20261224/older-features/internet-link/relay-masked.pcapng
+wireless-update-20261224/send-relay-masked.pcapng

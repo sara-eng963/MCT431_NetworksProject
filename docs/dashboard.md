@@ -36,7 +36,7 @@ Start batch sends the batch settings first when the stations do not have them ye
 - The track is "Local Forecast - Elevator" by Kevin MacLeod (incompetech.com), Creative Commons Attribution.
   Its license asks for this credit, so also name it in the report.
 - When B falls asleep, the page plays a built-in tune. To use another sound, put `sleep.mp3` in
-  `Gateway/static/sounds/`. Sound files stay off GitHub, so copy them when the gateway moves to another PC.
+  `Gateway/static/sounds/`. The two sound files are in the repository.
 - Browsers allow sound only after the first click on the page.
 
 ## Sign-in

@@ -1,0 +1,48 @@
+[
+  {
+    "test": "Gateway refuses: Firmware of station A",
+    "passed": true,
+    "time_ns": 1798080709484686000,
+    "answer": "This firmware is for \"production_esp\", not for station B"
+  },
+  {
+    "test": "Gateway refuses: One changed bit in the file",
+    "passed": true,
+    "time_ns": 1798080709515790200,
+    "answer": "This firmware file is damaged or incomplete"
+  },
+  {
+    "test": "Gateway refuses: A file that is not firmware",
+    "passed": true,
+    "time_ns": 1798080709543234600,
+    "answer": "This is not an ESP32 firmware file. Choose firmware.bin"
+  },
+  {
+    "test": "B itself refuses: firmware of station A",
+    "passed": true,
+    "time_ns": 1798080709726369800,
+    "answer": "ESP32 B refused the file: it is not made for this station"
+  },
+  {
+    "test": "B itself refuses: one changed bit in the file",
+    "passed": true,
+    "time_ns": 1798080724815722400,
+    "answer": "ESP32 B refused the file: it is damaged"
+  },
+  {
+    "test": "B itself refuses an update while it inspects a part",
+    "passed": true,
+    "time_ns": 1798080724867028200,
+    "answer": "ESP32 B is inspecting a part, or the link is not encrypted"
+  },
+  {
+    "test": "B still runs the same firmware",
+    "passed": true,
+    "time_ns": 1798080726421692200,
+    "running": {
+      "version": "1.1.0",
+      "slot": 0,
+      "returned": false
+    }
+  }
+]

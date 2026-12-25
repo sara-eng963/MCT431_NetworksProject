@@ -1,0 +1,72 @@
+[
+  {
+    "time": 0.64,
+    "source": "ESP32 B",
+    "text": "{\"setup_required\":true,\"saved_network\":true}"
+  },
+  {
+    "time": 6.95,
+    "source": "ESP32 B",
+    "text": "{\"ip\":\"172.20.10.2\",\"port\":9000}"
+  },
+  {
+    "time": 12.82,
+    "source": "ESP32 B",
+    "text": "{\"event\":\"relay_session_started\"}"
+  },
+  {
+    "time": 17.34,
+    "source": "Gateway",
+    "text": "Batch running. Turn B's network OFF now"
+  },
+  {
+    "time": 147.49,
+    "source": "ESP32 B",
+    "text": "{\"event\":\"relay_session_ended\"}"
+  },
+  {
+    "time": 151.05,
+    "source": "Gateway",
+    "text": "Fault: Inspector status is stale; produced 137, inspected 133"
+  },
+  {
+    "time": 156.07,
+    "source": "Gateway",
+    "text": "5 s later: produced 137, still Fault"
+  },
+  {
+    "time": 156.07,
+    "source": "Gateway",
+    "text": "Turn B's network ON again"
+  },
+  {
+    "time": 178.2,
+    "source": "ESP32 B",
+    "text": "{\"ip\":\"172.20.10.2\",\"port\":9000}"
+  },
+  {
+    "time": 200.67,
+    "source": "ESP32 B",
+    "text": "{\"event\":\"relay_session_started\"}"
+  },
+  {
+    "time": 201.0,
+    "source": "Gateway",
+    "text": "Stop accepted after 3 refusals; state Idle"
+  },
+  {
+    "time": 205.03,
+    "source": "Gateway",
+    "text": "New batch: Completed, verdicts correct"
+  },
+  {
+    "time": 208.04,
+    "source": "Check",
+    "text": "B lost and rejoined its network: True; laptop still on another network: True"
+  },
+  {
+    "time": 208.04,
+    "source": "Result",
+    "text": "PASS"
+  }
+]
